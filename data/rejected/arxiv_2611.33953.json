@@ -3,22 +3,17 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2611.33953",
     "arxiv_id": "2611.33953",
-    "arxiv_version": 1,
+    "arxiv_version": null,
     "inspire_id": "3233739",
     "doi": null,
     "title_en": "PINN-Slicer: Exploiting Rotational Symmetry to Solve the Photon Orbit Equation Around a Black Hole",
     "abstract_en": "Physics-Informed Neural Networks (PINNs) typically struggle with long-horizon domains, often requiring the network to be retrained as the domain grows. We present PINN-Slicer, a method for second-order autonomous ordinary differential equations, $\\ddot{u} = G(u, \\dot{u})$, which exploits the invariance of this class of equations under translations of the independent variable. A single PINN, embedded within a solution ansatz that enforces the initial conditions explicitly, is trained on a thin slice of the independent variable using Sobol-sampled initial conditions. The PINN is then deployed recursively, slice-by-slice, across the full domain. We demonstrate PINN-Slicer on the nonlinear equation that describes photon orbits around a black hole, and reach a point-by-point root-mean-square error (RMSE) below $10^{-3}$ in $u = r_s/r$ (the inverse radial coordinate in units of the Schwarzschild radius) relative to a finite-difference reference solution. A key advantage of PINN-Slicer is that a single trained network generalizes to any orbital initial condition within the training range, without retraining. In addition, PINN-Slicer can cope with solution domains that may not be known a priori.",
     "authors": [
-      "Claire David",
-      "Tlotlo Oepeng",
-      "Harrison B. Prosper"
+      "David, Claire",
+      "Oepeng, Tlotlo",
+      "Prosper, Harrison B."
     ],
-    "categories": [
-      "cs.CL",
-      "astro-ph.IM",
-      "gr-qc",
-      "physics.comp-ph"
-    ],
+    "categories": [],
     "submitted_at": "2026-11-25T00:00:00Z",
     "updated_at": "2026-11-27T06:15:28.798166Z",
     "document_types": [
@@ -30,21 +25,15 @@
     ],
     "citation_count": 0,
     "citation_count_without_self_citations": 0,
-    "abs_url": "https://arxiv.org/abs/2611.33953v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.33953v1",
+    "abs_url": null,
+    "pdf_url": null,
     "inspire_url": "https://inspirehep.net/literature/3233739",
     "is_update": false,
     "source_provenance": [
       {
-        "source": "arxiv",
-        "record_id": "2611.33953",
-        "fetched_at": "2026-12-01T18:07:40.752443Z",
-        "url": "https://arxiv.org/abs/2611.33953v1"
-      },
-      {
         "source": "inspire",
         "record_id": "3233739",
-        "fetched_at": "2026-12-01T18:07:40.752443Z",
+        "fetched_at": "2026-12-01T23:07:57.382406Z",
         "url": "https://inspirehep.net/literature/3233739"
       }
     ],

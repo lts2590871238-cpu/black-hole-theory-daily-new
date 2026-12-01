@@ -3,19 +3,16 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2611.34332",
     "arxiv_id": "2611.34332",
-    "arxiv_version": 1,
+    "arxiv_version": null,
     "inspire_id": "3233756",
     "doi": null,
     "title_en": "Scaling and Cross-Simulation Generalization of Graph Neural Networks for Cosmic-Web Classification in CAMELS",
     "abstract_en": "Graph-based methods can classify galaxies by their dark-matter cosmic-web environments, but reliability beyond development simulations remains uncertain. Galaxy-formation models alter tracer populations and spatial distributions, potentially shifting graph features. We test how graph neural networks scale with independent training realizations and transfer across hydrodynamical simulations. Using the $z=0$ CAMELS IllustrisTNG, SIMBA and Astrid suites, we label galaxies with $M_\\star>10^9\\,M_\\odot$ as void, sheet, filament or knot from the smoothed cold-dark-matter density field. We represent their spatial distributions as periodic Delaunay graphs with ten geometric descriptors. We compare a multilayer perceptron (MLP) and five graph neural networks (GNNs), including a local graph Transformer, under realization-grouped evaluation. Learning curves increase training data from 10 to 100 realizations, with validation and test boxes fixed. We test every source-to-target suite pairing on 100 unseen realizations per target suite. On this external holdout, the Transformer, GAT+ and EdgeConv reach mean per-realization macro-averaged F1 scores of $0.652$, $0.651$ and $0.642$, against $0.481$ for the MLP. The Transformer outperforms the MLP by 0.171, while the difference between the Transformer and GAT+ is not statistically significant. Voids remain the hardest class. Performance is higher in boxes with more selected galaxies and shorter Delaunay edges. Associations with cosmological and feedback parameters weaken after accounting for galaxy richness and void fraction. Our results benchmark the scaling and cross-simulation transfer of galaxy-graph classifiers, demonstrating the value of neighbourhood information and identifying tracer sampling as an important limitation for dark-matter web inference.",
     "authors": [
-      "Kalash Thakkar",
-      "Unnati Shah"
+      "Thakkar, Kalash",
+      "Shah, Unnati"
     ],
-    "categories": [
-      "astro-ph.CO",
-      "cs.LG"
-    ],
+    "categories": [],
     "submitted_at": "2026-11-25T00:00:00Z",
     "updated_at": "2026-11-27T05:34:18.484067Z",
     "document_types": [
@@ -25,21 +22,15 @@
     "publication_info": [],
     "citation_count": 0,
     "citation_count_without_self_citations": 0,
-    "abs_url": "https://arxiv.org/abs/2611.34332v1",
-    "pdf_url": "https://arxiv.org/pdf/2611.34332v1",
+    "abs_url": null,
+    "pdf_url": null,
     "inspire_url": "https://inspirehep.net/literature/3233756",
     "is_update": false,
     "source_provenance": [
       {
-        "source": "arxiv",
-        "record_id": "2611.34332",
-        "fetched_at": "2026-12-01T18:07:40.752443Z",
-        "url": "https://arxiv.org/abs/2611.34332v1"
-      },
-      {
         "source": "inspire",
         "record_id": "3233756",
-        "fetched_at": "2026-12-01T18:07:40.752443Z",
+        "fetched_at": "2026-12-01T23:07:57.382406Z",
         "url": "https://inspirehep.net/literature/3233756"
       }
     ],
