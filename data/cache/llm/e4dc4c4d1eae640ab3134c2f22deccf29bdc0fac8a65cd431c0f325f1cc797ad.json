@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 8,
+    "methodological_rigor": 14,
+    "novelty": 9,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 51,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文研究窄带脉冲星计时中的频率依赖剖面演化与子带优化，属于脉冲星计时数组（PTA）方法学范畴；采用模拟剖面、BIC与F-score进行定量比较，方法清晰，但偏技术性、理论深度有限，属新近预印本，引用情况中性。",
+  "title_zh": "窄带脉冲星计时中频率依赖脉冲轮廓演化的最优子带划分建模",
+  "abstract_zh": "频率依赖（FD）参数被广泛用于高精度窄带脉冲星计时，以解释由于在宽射电频段上本征频率依赖的脉冲轮廓演化所造成的表观延迟。此类参数对应于射电频率对数多项式的系数，虽然它们能使计时残差白化，但这些参数本身可能吸收诸如由电离星际介质（IISM）引起的色散延迟等延迟。我们的目标是研究在脉冲星计时中通过适当的模板制作与子带优化技术来潜在消除对FD参数需求的方案。我们研究两种不同的模板生成方案——频率平均与频率分辨——用于估计脉冲到达时间（ToA），并对在300$-$500 MHz射电频段上演化的模拟脉冲轮廓进行定量测试。这些测试利用贝叶斯信息准则（BIC）与F-score，考察计时模型中FD参数拟合在两种模板下随子带数目变化的统计显著性。我们的结果作为原理性验证表明，频率分辨模板本身即可缓解由轮廓频率演化引起的计时延迟。频率平均模板则可通过审慎的子带划分达到类似程度的补偿，前提是子带数目根据单个脉冲星中轮廓演化的性质与幅度进行最优选择。",
+  "keywords_en": [
+    "pulsar timing",
+    "frequency-dependent parameters",
+    "subbanding",
+    "template generation",
+    "timing residuals",
+    "Bayesian Information Criterion"
+  ],
+  "keywords_zh": [
+    "脉冲星计时",
+    "频率依赖参数",
+    "子带划分",
+    "模板生成",
+    "计时残差",
+    "贝叶斯信息准则"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-01T11:56:19.264854Z"
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": false,
+  "primary_topic": "holography_condensed_matter",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 8,
+    "methodological_rigor": 12,
+    "novelty": 9,
+    "clarity": 8,
+    "metadata_quality": 4,
+    "community_signal": 0,
+    "other": 2
+  },
+  "total_score": 43,
+  "reject_reason_zh": "该工作是关于在经典与量子计算机上利用复制技巧测量MERA态的Rényi纠缠熵的全息测量方案，属于量子信息与凝聚态/全息数值方法，而非独立联络、Palatini形式或其他修改引力理论。第一阶段的general_relativity_foundations候选主题仅因'因果结构'的高权重命中而误触发，与本文的MERA因果锥无关。",
+  "selection_reason_zh": "",
+  "title_zh": "基于复制的经典与量子计算机上Rényi纠缠熵的全息测量方案",
+  "abstract_zh": "多尺度纠缠重整化拟设（MERA）被认为能够高效刻画强关联量子多体系统的低能态，并且可以利用张量Trotter化在量子计算机上以与系统尺寸无关的量子比特数实现。本工作描述了利用复制技巧在经典计算机和量子计算机上测量MERA态的双分Rényi纠缠熵的技术。MERA的因果结构使得全息Rényi测量成为可能，其中整数阶熵由子系统边界的因果锥张量网络边缘处重整化位点上的循环移位算符的期望值确定。在量子计算机上，对于任意Rényi阶数，测量都可以利用费米子傅里叶变换和宇称控制的通量算符来实现。对于Rényi-2熵，简单的Hadamard门与CNOT门电路即可满足需要，并且我们描述了针对Rényi-3和Rényi-4熵的类似定制电路。我们证实了相较于态层析以及采用均匀局域Pauli测量的经典阴影，基于复制的方案具有时间复杂度优势。",
+  "keywords_en": [
+    "MERA",
+    "Rényi entanglement entropy",
+    "replica trick",
+    "holographic measurement",
+    "quantum computers",
+    "tensor networks",
+    "causal cone",
+    "classical shadows"
+  ],
+  "keywords_zh": [
+    "MERA",
+    "Rényi纠缠熵",
+    "复制技巧",
+    "全息测量",
+    "量子计算机",
+    "张量网络",
+    "因果锥",
+    "经典阴影"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-01T11:56:44.796799Z"
+}
