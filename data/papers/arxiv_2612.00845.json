@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.00845",
+    "arxiv_id": "2612.00845",
+    "arxiv_version": 1,
+    "inspire_id": null,
+    "doi": "10.3390/universe12120361",
+    "title_en": "Spectral Physics-Informed Neural Networks for Excited Quasinormal Modes of Black Holes",
+    "abstract_en": "We investigate the application of the spectral physics-informed neural networks to the computation of black hole quasinormal frequencies (QNFs) with emphasis on the excited modes. Traditional physics-informed neural networks (PINNs) architectures identify the fundamental mode robustly but face significant difficulties for finding the overtones. We explored several regularization strategies to overcome this limitation, and we propose a validation protocol by which we consider a frequency valid only when it appears reproducibly across independent runs. We then use a spectral PINN formulation based on Chebyshev polynomials, in which the only trainable parameters are the complex coefficients of the expansion and the frequency itself. Using an anticollapse term and sigmoid barriers acting on the components of $ω$, to test the usefulness of the spectral PINNs, we apply the methodology to the Poschl-Teller potential, to gravitational perturbations of the Schwarzschild black hole, and to the Klein--Gordon field in the dimensionally reduced BTZ black hole. Using a few tens of trainable parameters and requiring no prior knowledge of the frequencies sought, we reproduce six excited frequencies of the first system to machine precision, the first four frequencies of the second, and ten consecutive frequencies of the third. Spectral PINNs are therefore a promising alternative for computing excited QNFs. We identify spectral bias as the main limitation of the method, which points to the need for new strategies able to reach higher excited modes.",
+    "authors": [
+      "Brandon Cerón Vega",
+      "Alfredo López-Ortega"
+    ],
+    "categories": [
+      "gr-qc"
+    ],
+    "submitted_at": "2026-12-01T03:28:22Z",
+    "updated_at": "2026-12-01T03:28:22Z",
+    "document_types": [],
+    "journal_ref": "Universe 2026, 12(12), 361",
+    "publication_info": [],
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.00845v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.00845v1",
+    "inspire_url": null,
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.00845",
+        "fetched_at": "2026-12-02T18:18:24.704360Z",
+        "url": "https://arxiv.org/abs/2612.00845v1"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "general_relativity_foundations"
+    ],
+    "high_weight_hits": [],
+    "medium_weight_hits": [
+      "gravitational perturbation",
+      "quasinormal mode"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 20
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "general_relativity_foundations",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 12,
+      "methodological_rigor": 14,
+      "novelty": 11,
+      "clarity": 8,
+      "metadata_quality": 7,
+      "community_signal": 1,
+      "other": 5
+    },
+    "total_score": 58,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该工作聚焦于用谱物理信息神经网络计算黑洞准正规模（尤其是激发态），属于广义相对论基础中黑洞微扰与准正规模频谱计算的方法学研究；提出了可重复性验证协议与正则化策略，并在Pöschl-Teller势、Schwarzschild黑洞引力微扰和BTZ黑洞Klein-Gordon场三个系统上验证，结果具体且可检验。方法新颖、叙述清晰，但主题偏计算方法而非引力理论结构，理论深度有限，且为极新预印本，引用信号中性。",
+    "title_zh": "用于黑洞激发准正规模的谱物理信息神经网络",
+    "abstract_zh": "我们研究了谱物理信息神经网络在计算黑洞准正规模频率（QNFs）中的应用，重点放在激发模式上。传统物理信息神经网络（PINNs）架构能够稳健地识别基模，但在寻找泛音（overtones）时面临显著困难。我们探索了若干正则化策略以克服这一局限，并提出了一种验证协议：只有当某一频率在独立运行中可重复出现时，我们才认为该频率有效。随后我们采用基于Chebyshev多项式的谱PINN表述，其中唯一可训练的参数是展开式的复系数以及频率本身。使用反坍缩项（anticollapse term）和作用于$\\omega$各分量的sigmoid势垒，为检验谱PINNs的实用性，我们将该方法应用于Pöschl-Teller势、Schwarzschild黑洞的引力微扰以及维度约化BTZ黑洞中的Klein--Gordon场。使用数十个可训练参数且不要求对所寻求频率有任何先验知识，我们以机器精度重现了第一个系统的六个激发频率、第二个系统的前四个频率以及第三个系统的十个连续频率。因此，谱PINNs是计算激发QNFs的一种有前景的替代方法。我们指出谱偏差是该方法的主要局限，这表明需要能够达到更高激发模式的新策略。",
+    "keywords_en": [
+      "physics-informed neural networks",
+      "spectral methods",
+      "Chebyshev polynomials",
+      "quasinormal modes",
+      "black hole perturbations",
+      "excited modes",
+      "Schwarzschild black hole",
+      "BTZ black hole",
+      "Pöschl-Teller potential",
+      "spectral bias"
+    ],
+    "keywords_zh": [
+      "物理信息神经网络",
+      "谱方法",
+      "Chebyshev多项式",
+      "准正规模",
+      "黑洞微扰",
+      "激发模式",
+      "Schwarzschild黑洞",
+      "BTZ黑洞",
+      "Pöschl-Teller势",
+      "谱偏差"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-02T18:21:24.536282Z"
+  },
+  "published_at": "2026-12-02T18:21:24.536881Z"
+}

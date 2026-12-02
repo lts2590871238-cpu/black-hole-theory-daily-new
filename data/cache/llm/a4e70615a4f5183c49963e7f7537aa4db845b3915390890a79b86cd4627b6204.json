@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "black_hole_thermodynamics",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 15,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 61,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文提出惯性替换法（IRM）以处理加速反射镜产生的Bogoliubov积分，属于模拟霍金辐射与黑洞热力学范畴；方法包含扰动界推导、解析解验证以及与PIC模拟轨迹的应用，方法学信号较强，适合点击阅读。",
+  "title_zh": "一种从模拟黑洞计算粒子产生的新方法",
+  "abstract_zh": "对加速反射镜产生粒子的精确预测对于解读即将开展的模拟霍金辐射实验至关重要，然而对于实际轨迹，相关的Bogoliubov积分通常在解析上无法处理。我们引入惯性替换法（IRM），这是一个混合的解析-数值框架，通过用惯性延拓替换轨迹的渐近尾部，将无限域上的Bogoliubov积分约化为有限域问题。这允许将数值计算限制在有限的加速区域，并从渐近段得到受控的边界贡献。我们推导了IRM所诱发偏差的微扰界，提供了精度估计和分段指导。该方法在具有已知解析解的轨迹上得到验证，并应用于由粒子网格（PIC）模拟得到的、与计划中的AnaBHEL实验相关的全数值Chen--Mourou等离子体反射镜轨迹。我们的结果表明，在IRM框架内，有限加速区域中的特征射线追踪映射足以捕捉粒子数谱的整体形状，而结果对进一步纳入渐近尾部不敏感。这提示了一种关于运动反射镜在加速运动下产生粒子的更局域的视角，而非将其视为时空详细整体结构的结果。此外，这些结果确立了IRM作为研究实际模拟引力系统中粒子产生的一个可靠且适用的计算框架。",
+  "keywords_en": [
+    "analog black hole",
+    "Hawking radiation",
+    "moving mirrors",
+    "Bogoliubov transformation",
+    "particle creation",
+    "plasma mirror",
+    "Chen-Mourou trajectory",
+    "Inertial Replacement Method"
+  ],
+  "keywords_zh": [
+    "模拟黑洞",
+    "霍金辐射",
+    "运动反射镜",
+    "Bogoliubov变换",
+    "粒子产生",
+    "等离子体反射镜",
+    "Chen-Mourou轨迹",
+    "惯性替换法"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-02T18:21:11.174833Z"
+}
