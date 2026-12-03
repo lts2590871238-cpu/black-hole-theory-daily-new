@@ -5,7 +5,7 @@
     "canonical_key": "arxiv:2612.04153",
     "arxiv_id": "2612.04153",
     "arxiv_version": 1,
-    "inspire_id": null,
+    "inspire_id": "3237100",
     "doi": null,
     "title_en": "State-space modeling and Bayesian inference for pulsar timing data with CARMA processes",
     "abstract_en": "Pulsar timing array analyses commonly model stochastic signals as Gaussian processes using truncated Fourier representations. In such approaches, the computational cost of the likelihood grows quadratically with the number of Fourier frequencies which itself must increase with the observation time, and the spectral shape is typically assumed to be a power law to limit the dimensionality of the model. In this work, we propose to model the time-correlated components of the timing residuals as Gaussian Continuous-time AutoRegressive Moving Average (CARMA) processes. These can be cast as linear-Gaussian state-space models, for which the likelihood is evaluated with a Kalman filter at a cost linear in the number of observations. In this state-space framework, we demonstrate how to account for the main components of pulsar timing data, including epoch-correlated white noise, (chromatic) red noise, and timing-model errors, the latter being marginalised exactly by using a diffuse initialisation of the Kalman filter. The CARMA orders and parameters are recovered with a product-space Markov Chain Monte Carlo sampler that explores the model orders together with the other noise parameters, using parallel tempering. On simulated datasets, we test the recovery of white noise parameters together with the injected CARMA components and prove the flexibility of CARMA models by recovering Gaussian processes with power-law spectra. The method is released as an open-source Python package with a C backend, to fasten the Kalman filter recursion. We view the state-space formulation as a promising alternative to the standard Gaussian-process pipelines.",
@@ -18,23 +18,31 @@
       "astro-ph.HE",
       "gr-qc"
     ],
-    "submitted_at": "2026-12-02T16:50:06Z",
-    "updated_at": "2026-12-02T16:50:06Z",
-    "document_types": [],
+    "submitted_at": "2026-12-02T00:00:00Z",
+    "updated_at": "2026-12-03T08:47:29.116591Z",
+    "document_types": [
+      "article"
+    ],
     "journal_ref": null,
     "publication_info": [],
-    "citation_count": null,
-    "citation_count_without_self_citations": null,
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
     "abs_url": "https://arxiv.org/abs/2612.04153v1",
     "pdf_url": "https://arxiv.org/pdf/2612.04153v1",
-    "inspire_url": null,
+    "inspire_url": "https://inspirehep.net/literature/3237100",
     "is_update": false,
     "source_provenance": [
       {
         "source": "arxiv",
         "record_id": "2612.04153",
-        "fetched_at": "2026-12-03T04:16:54.614942Z",
+        "fetched_at": "2026-12-03T11:46:33.940692Z",
         "url": "https://arxiv.org/abs/2612.04153v1"
+      },
+      {
+        "source": "inspire",
+        "record_id": "3237100",
+        "fetched_at": "2026-12-03T11:46:33.940692Z",
+        "url": "https://inspirehep.net/literature/3237100"
       }
     ],
     "is_demo": false

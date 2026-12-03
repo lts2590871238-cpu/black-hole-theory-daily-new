@@ -5,7 +5,7 @@
     "canonical_key": "arxiv:2612.03520",
     "arxiv_id": "2612.03520",
     "arxiv_version": 1,
-    "inspire_id": null,
+    "inspire_id": "3236962",
     "doi": null,
     "title_en": "Train Once, Refit Many: Free-Spectrum Normalizing Flows for Rapid Multi-Model Inference of Stochastic Gravitational-Wave Backgrounds with Pulsar Timing Arrays",
     "abstract_en": "Bayesian comparison of nanohertz stochastic gravitational-wave backgrounds (SGWBs) becomes expensive when each astrophysical or cosmological spectrum requires an independent inference calculation. Our previous pulsar-timing-array (PTA) normalizing-flow analysis accelerated model-specific inference, but its SGWB parameter block was tied to a fixed two-parameter spectral interface. Here we generalize that implementation to configurable multi-parameter spectra and use it to train a single 30-bin free-spectrum flow. For a ten-pulsar subset of the NANOGrav 15-year wideband data, the flow jointly infers 30 SGWB amplitudes and 20 intrinsic red-noise parameters. The resulting 30 frequency-bin posteriors are converted with \\ceffyl\\ into a factorized spectral likelihood and refitted to canonical supermassive-black-hole-binary, power-law, scalar-induced-gravitational-wave, and first-order-phase-transition spectra without model-specific retraining. The free-spectrum flow yields a mean binwise Hellinger distance of $\\overline{H}_{\\rm 10P} = 0.2569$ ($\\simeq 0.26$) from the corresponding ten-pulsar MCMC result. The subsequent refits retain the principal posterior structures and the broad weak-evidence landscape obtained from ten-pulsar MCMC-seeded free-spectrum refits. Over the tested range, the 30-parameter free spectrum exhibits nearly the same measured per-epoch scaling with residual count as a two-parameter power law. This train-once, refit-many strategy makes the expensive learned spectral inference reusable across compatible SGWB models.",
@@ -18,23 +18,31 @@
       "astro-ph.CO",
       "gr-qc"
     ],
-    "submitted_at": "2026-12-02T09:49:29Z",
-    "updated_at": "2026-12-02T09:49:29Z",
-    "document_types": [],
+    "submitted_at": "2026-12-02T00:00:00Z",
+    "updated_at": "2026-12-03T08:38:43.062538Z",
+    "document_types": [
+      "article"
+    ],
     "journal_ref": null,
     "publication_info": [],
-    "citation_count": null,
-    "citation_count_without_self_citations": null,
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
     "abs_url": "https://arxiv.org/abs/2612.03520v1",
     "pdf_url": "https://arxiv.org/pdf/2612.03520v1",
-    "inspire_url": null,
+    "inspire_url": "https://inspirehep.net/literature/3236962",
     "is_update": false,
     "source_provenance": [
       {
         "source": "arxiv",
         "record_id": "2612.03520",
-        "fetched_at": "2026-12-03T04:16:54.614942Z",
+        "fetched_at": "2026-12-03T11:46:33.940692Z",
         "url": "https://arxiv.org/abs/2612.03520v1"
+      },
+      {
+        "source": "inspire",
+        "record_id": "3236962",
+        "fetched_at": "2026-12-03T11:46:33.940692Z",
+        "url": "https://inspirehep.net/literature/3236962"
       }
     ],
     "is_demo": false
