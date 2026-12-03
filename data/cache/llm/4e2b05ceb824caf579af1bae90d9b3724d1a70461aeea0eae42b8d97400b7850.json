@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "black_hole_thermodynamics",
+  "secondary_topics": [
+    "modified_gravity"
+  ],
+  "scores": {
+    "theory_depth": 26,
+    "methodological_rigor": 17,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 8,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 77,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文系统研究磁单极-双子Simpson-Visser黑洞反弹的热力学（Wald熵与集合熵、第一定律、二阶涨落修正热容、Ruppeiner几何与相变拓扑）以及扰动动力学（阴影、Lyapunov指数、稀疏度、准正规模与回声），理论层次丰富，方法上结合解析推导与Chebyshev谱方法并辅以WKB与时域积分交叉验证，属于黑洞热力学核心主题；年龄仅2天，零引用为中性，不影响评分。",
+  "title_zh": "磁双子Simpson-Visser黑洞的涨落修正热力学、热力学拓扑与铃宕",
+  "abstract_zh": "我们研究了广义相对论与非线性电动力学及幽灵标量场耦合所得的磁双子Simpson-Visser黑洞反弹的热力学与微扰动力学，其面积函数 Σ2 = r2 + q2_e + q2_m 仅通过 Q2 = q2_e + q2_m 依赖于电荷，并且在 Q < 2M 时为正规黑洞、在 Q > 2M 时为可穿越虫洞。Wald熵 S0 = 4πM2 对电荷不敏感，且因缺少一个功项而不满足第一定律，该因子 W = Σh/rh 我们追溯到物质拉格朗日量的参数依赖性；与Hawking温度共轭的集合熵 S1 = π[rhΣh + Q2 arcsinh(rh/Q)] 依赖于电荷，在喉处为零，并满足 M = 2THS1 + ΦQQ。基于 S1 的二阶热涨落给出修正热容 Cc = C(1−β1/2S1−β2/S2_1)−β1，在喉附近打开一个不稳定窗口，使原本平坦的Ruppeiner几何发生弯曲，并在窗口边缘处增加一个折叠缺陷，同时保留两个类Reissner-Nordström平衡态；该折叠使系统从 W0+ 类转移到 W1− 类，但其位置恰在修正量为量级一之处，因此类的改变并非预言。阴影半径为Schwarzschild值，而Lyapunov指数与稀疏度 η = ηSchW2_h 则不是。标量与电磁检验场准正规模由Chebyshev谱方法得到，并用WKB与时域积分检验，结果表明电荷延长了铃宕而不产生不稳定性；在转变之外，虫洞产生回声，其间距在 Q→2M+ 时发散。",
+  "keywords_en": [
+    "dyonic Simpson-Visser black bounce",
+    "black hole thermodynamics",
+    "Wald entropy",
+    "thermal fluctuations",
+    "Ruppeiner geometry",
+    "thermodynamic topology",
+    "quasinormal modes",
+    "ringdown",
+    "echoes",
+    "nonlinear electrodynamics",
+    "phantom scalar field"
+  ],
+  "keywords_zh": [
+    "磁双子Simpson-Visser黑洞反弹",
+    "黑洞热力学",
+    "Wald熵",
+    "热涨落",
+    "Ruppeiner几何",
+    "热力学拓扑",
+    "准正规模",
+    "铃宕",
+    "回声",
+    "非线性电动力学",
+    "幽灵标量场"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-03T22:10:09.595619Z"
+}
