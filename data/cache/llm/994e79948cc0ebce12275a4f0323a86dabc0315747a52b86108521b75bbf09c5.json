@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "modified_gravity",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 17,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 5,
+    "community_signal": 1,
+    "other": 5
+  },
+  "total_score": 69,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该论文研究对数型f(T)远平行引力模型的晚期宇宙学动力学，并利用超新星、宇宙钟和BAO数据进行MCMC观测约束，属于修改引力理论范畴，理论推导与观测分析结合较完整，值得进一步阅读。",
+  "title_zh": "对数型$f(T)$引力模型的晚期动力学与观测约束",
+  "abstract_zh": "我们研究由$f(T) = -2Λ\\left[\\log_γ(1 - λT)\\right]^{n}$给出、其中$γ= 2 - λT$的对数型远平行引力模型的晚期宇宙学动力学，该模型被构造为幂律挠率修正的光滑重求和，并在$n = 0$时恢复$Λ\\mathrm{CDM}$极限。对真空解的解析考察表明，物理上可接受的de Sitter态严格存在于$n < 1/2$的情况下。将质量标度固定为$λ= 10^{-6}$，并通过当前闭合条件$E(0) = 1$自洽地确定$Λ$，我们采用向量化Newton-Raphson方法数值求解修改后的Friedmann方程，并利用Pantheon+ Ia型超新星、Moresco宇宙钟和DESI DR2重子声学振荡数据，通过马尔可夫链蒙特卡洛（MCMC）分析约束参数空间。纳入SH0ES造父变星校准得到$n = -0.416^{+0.12}_{-0.098}$和$H_0 = 73.71 \\pm 0.31\\;\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$，驱动宇宙加速（$q_0 \\simeq -0.60$），其有效几何暗能量部门表现出持续的类幽灵（phantom）状态方程。反之，移除造父变星校准量并对超新星绝对星等$M_B$边缘化，会将挠率参数反转为$n = 0.339^{+0.058}_{-0.032}$（$H_0 = 62.6^{+1.9}_{-1.7}\\;\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$），使有效暗能量转向类精质（quintessence）区域。通过Akaike和贝叶斯信息准则（$\\mathrm{AIC}$和$\\mathrm{BIC}$）进行的模型选择表明，当包含本地造父变星锚定时，对$f(T)$引力具有决定性统计证据（$Δ\\mathrm{AIC} = -19.12$，$Δ\\mathrm{BIC} = -13.66$），而在未校准数据集中，$Λ\\mathrm{CDM}$被决定性地偏好。",
+  "keywords_en": [
+    "f(T) gravity",
+    "teleparallel gravity",
+    "logarithmic model",
+    "cosmological constraints",
+    "MCMC",
+    "dark energy",
+    "Hubble tension",
+    "model selection"
+  ],
+  "keywords_zh": [
+    "f(T)引力",
+    "远平行引力",
+    "对数模型",
+    "宇宙学约束",
+    "MCMC",
+    "暗能量",
+    "哈勃张力",
+    "模型选择"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-04T02:35:12.833580Z"
+}
