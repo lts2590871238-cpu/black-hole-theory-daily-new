@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 69,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文聚焦未来脉冲星计时阵（PTA）中连续引力波与随机引力波背景的联合分离，提出基于Fe统计量的降维似然方法，并系统讨论了脉冲星项引起的参数偏差及缓解方案，属于PTA数据分析方法学工作，与主题高度相关，值得点入细读。",
+  "title_zh": "面向未来脉冲星计时阵中个体信号与随机背景的高效分离",
+  "abstract_zh": "来自超大质量黑洞双星（SMBHBs）的引力波背景（GWB）是借助即将开展的脉冲星计时阵（PTA）观测最有希望探测到的信号之一。在未来平方公里阵列（SKA）的PTA数据集里，来自单个较响的SMBHBs的多条连续引力波（CGWs）可能与随机GWB共存。由于CGWs的存在会使随机GWB的参数估计产生偏差，因此联合刻画CGWs与随机GWB是未来PTA观测的关键挑战。然而，由于CGWs参数数目庞大，这需要高维参数估计。本文基于Fe统计量提出一种用于同时搜索的降维似然表述，该表述只对包含地球项的CGWs和GWB建模，从而实现高效的贝叶斯推断。作为概念验证，我们首先将该方法应用于仅含地球项CGW的简单模拟数据集，并证明该似然能够成功地将CGW与GWB区分开。随后我们分析了包含CGW脉冲星项的模拟数据集，发现其贡献在很大程度上被吸收进噪声成分，导致持续的参数偏差，尤其是在GWB的估计中，即使纳入大量脉冲星也是如此。作为一种可能的补救措施，我们提出加入一个共同的非相关红噪声成分，并发现这样做可以缓解该偏差。我们的结果表明，尽管在同时搜索中必须谨慎处理脉冲星项，Fe统计量仍是未来PTA分析中一种计算高效且有效的工具。",
+  "keywords_en": [
+    "pulsar timing array",
+    "gravitational wave background",
+    "continuous gravitational waves",
+    "Fe-statistic",
+    "Bayesian inference",
+    "supermassive black hole binaries"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵",
+    "引力波背景",
+    "连续引力波",
+    "Fe统计量",
+    "贝叶斯推断",
+    "超大质量黑洞双星"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-04T18:12:57.248672Z"
+}

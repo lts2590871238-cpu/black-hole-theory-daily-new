@@ -4,22 +4,18 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.04153",
     "arxiv_id": "2612.04153",
-    "arxiv_version": 1,
+    "arxiv_version": null,
     "inspire_id": "3237100",
     "doi": null,
     "title_en": "State-space modeling and Bayesian inference for pulsar timing data with CARMA processes",
     "abstract_en": "Pulsar timing array analyses commonly model stochastic signals as Gaussian processes using truncated Fourier representations. In such approaches, the computational cost of the likelihood grows quadratically with the number of Fourier frequencies which itself must increase with the observation time, and the spectral shape is typically assumed to be a power law to limit the dimensionality of the model. In this work, we propose to model the time-correlated components of the timing residuals as Gaussian Continuous-time AutoRegressive Moving Average (CARMA) processes. These can be cast as linear-Gaussian state-space models, for which the likelihood is evaluated with a Kalman filter at a cost linear in the number of observations. In this state-space framework, we demonstrate how to account for the main components of pulsar timing data, including epoch-correlated white noise, (chromatic) red noise, and timing-model errors, the latter being marginalised exactly by using a diffuse initialisation of the Kalman filter. The CARMA orders and parameters are recovered with a product-space Markov Chain Monte Carlo sampler that explores the model orders together with the other noise parameters, using parallel tempering. On simulated datasets, we test the recovery of white noise parameters together with the injected CARMA components and prove the flexibility of CARMA models by recovering Gaussian processes with power-law spectra. The method is released as an open-source Python package with a C backend, to fasten the Kalman filter recursion. We view the state-space formulation as a promising alternative to the standard Gaussian-process pipelines.",
     "authors": [
-      "Hippolyte Quelquejay Leclere",
-      "Luc de Montella"
+      "Leclere, Hippolyte Quelquejay",
+      "de Montella, Luc"
     ],
-    "categories": [
-      "astro-ph.IM",
-      "astro-ph.HE",
-      "gr-qc"
-    ],
+    "categories": [],
     "submitted_at": "2026-12-02T00:00:00Z",
-    "updated_at": "2026-12-03T08:47:29.116591Z",
+    "updated_at": "2026-12-04T17:54:50.953103Z",
     "document_types": [
       "article"
     ],
@@ -27,21 +23,15 @@
     "publication_info": [],
     "citation_count": 0,
     "citation_count_without_self_citations": 0,
-    "abs_url": "https://arxiv.org/abs/2612.04153v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.04153v1",
+    "abs_url": null,
+    "pdf_url": null,
     "inspire_url": "https://inspirehep.net/literature/3237100",
     "is_update": false,
     "source_provenance": [
       {
-        "source": "arxiv",
-        "record_id": "2612.04153",
-        "fetched_at": "2026-12-03T11:46:33.940692Z",
-        "url": "https://arxiv.org/abs/2612.04153v1"
-      },
-      {
         "source": "inspire",
         "record_id": "3237100",
-        "fetched_at": "2026-12-03T11:46:33.940692Z",
+        "fetched_at": "2026-12-04T18:09:50.130528Z",
         "url": "https://inspirehep.net/literature/3237100"
       }
     ],
@@ -72,25 +62,39 @@
     "secondary_topics": [],
     "scores": {
       "theory_depth": 12,
-      "methodological_rigor": 17,
-      "novelty": 12,
+      "methodological_rigor": 16,
+      "novelty": 11,
       "clarity": 9,
       "metadata_quality": 6,
       "community_signal": 0,
-      "other": 7
+      "other": 5
     },
-    "total_score": 63,
+    "total_score": 59,
     "reject_reason_zh": "",
-    "selection_reason_zh": "该文提出用CARMA过程与线性高斯状态空间模型（卡尔曼滤波）处理脉冲星计时数据，并将计时模型误差通过扩散初始化精确边缘化，同时用乘积空间MCMC与并行回火联合探索模型阶数与噪声参数；方法细节完整、模拟验证与开源实现明确，属于脉冲星计时阵列方法学工作，值得点击阅读。",
-    "title_zh": "脉冲星计时数据的CARMA过程状态空间建模与贝叶斯推断",
-    "abstract_zh": "脉冲星计时阵列分析通常将随机信号建模为使用截断傅里叶表示的高斯过程。在这类方法中，似然计算的计算成本随傅里叶频率数目呈二次增长，而频率数目本身必须随观测时间增加而增加，并且谱形状通常被假定为幂律以限制模型的维度。在本工作中，我们提出将计时残差中时间相关的分量建模为高斯连续时间自回归滑动平均（CARMA）过程。这些过程可以转化为线性高斯状态空间模型，其似然通过卡尔曼滤波以随观测数目线性增长的成本进行评估。在此状态空间框架中，我们演示了如何考虑脉冲星计时数据的主要成分，包括与历元相关的白噪声、（色散的）红噪声以及计时模型误差，后者通过使用卡尔曼滤波的扩散初始化被精确边缘化。CARMA阶数与参数通过乘积空间马尔可夫链蒙特卡洛采样器恢复，该采样器使用并行回火同时探索模型阶数与其他噪声参数。在模拟数据集上，我们检验了白噪声参数与注入的CARMA分量的恢复，并通过恢复具有幂律谱的高斯过程证明了CARMA模型的灵活性。该方法作为开源Python包发布，带有C后端以加速卡尔曼滤波递推。我们认为状态空间表述是标准高斯过程流程的一个有前景的替代方案。",
-    "keywords_en": [],
-    "keywords_zh": [],
+    "selection_reason_zh": "该文针对脉冲星计时阵数据分析，提出以CARMA过程与线性高斯状态空间模型替代截断傅里叶高斯过程表示，并用卡尔曼滤波将似然计算降为线性复杂度，同时处理历元相关白噪声、红噪声与计时模型误差，方法清晰且附开源实现；属于PTA噪声建模的方法学工作，值得进一步阅读。",
+    "title_zh": "基于CARMA过程的脉冲星计时数据状态空间建模与贝叶斯推断",
+    "abstract_zh": "脉冲星计时阵分析通常将随机信号建模为使用截断傅里叶表示的高斯过程。在这类方法中，似然的计算代价随傅里叶频率数目呈二次增长，而频率数目本身必须随观测时间增加，且谱形状通常被假定为幂律以限制模型维度。在本工作中，我们提出将计时残差中时间相关的分量建模为高斯连续时间自回归滑动平均（CARMA）过程。这些过程可被表述为线性高斯状态空间模型，其似然通过卡尔曼滤波进行求值，代价随观测数目呈线性增长。在这一状态空间框架中，我们演示了如何考虑脉冲星计时数据的主要成分，包括历元相关白噪声、（色散）红噪声以及计时模型误差，后者通过使用卡尔曼滤波的扩散初始化被精确边缘化。CARMA阶数与参数通过乘积空间马尔可夫链蒙特卡洛采样器恢复，该采样器使用并行回火同时探索模型阶数与其他噪声参数。在模拟数据集上，我们检验了白噪声参数与注入的CARMA分量的恢复，并通过恢复具有幂律谱的高斯过程证明了CARMA模型的灵活性。该方法以一个带有C后端的开源Python软件包形式发布，以加速卡尔曼滤波递推。我们认为状态空间表述是标准高斯过程流程的一个有前景的替代方案。",
+    "keywords_en": [
+      "pulsar timing array",
+      "CARMA process",
+      "state-space model",
+      "Kalman filter",
+      "Bayesian inference",
+      "red noise"
+    ],
+    "keywords_zh": [
+      "脉冲星计时阵",
+      "CARMA过程",
+      "状态空间模型",
+      "卡尔曼滤波",
+      "贝叶斯推断",
+      "红噪声"
+    ],
     "translation_warning": "",
     "model": "deepseek:deepseek-v4-flash",
     "prompt_version": "curation-2026-11-13.1",
     "schema_version_used": "curation-schema-1.0",
-    "created_at": "2026-12-03T04:18:18.010343Z"
+    "created_at": "2026-12-04T18:12:48.372260Z"
   },
   "published_at": "2026-12-03T04:18:18.010806Z"
 }

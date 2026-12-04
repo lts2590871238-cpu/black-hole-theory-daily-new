@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 60,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文面向脉冲星计时阵列，提出一次训练、多次重拟合的归一化流方法，以快速对多种随机引力波背景谱模型进行推断；方法可复用、验证对照明确，属于pta方向读者值得进一步阅读的工作。",
+  "title_zh": "一次训练、多次重拟合：用于脉冲星计时阵列随机引力波背景快速多模型推断的自由谱归一化流",
+  "abstract_zh": "当每个天体物理或宇宙学谱都需要独立的推断计算时，对纳赫兹随机引力波背景（SGWBs）的贝叶斯比较会变得昂贵。我们此前基于脉冲星计时阵列（PTA）的归一化流分析加速了特定模型的推断，但其SGW B参数块受限于固定的双参数谱接口。这里我们将该实现推广到可配置的多参数谱，并用其训练单个30-bin自由谱流。对于NANOGrav 15年宽带数据的十脉冲星子集，该流联合推断30个SGW B振幅和20个内禀红噪声参数。所得30个频段后验通过\\ceffyl转换为因子化谱似然，并在无需模型特定重新训练的情况下重拟合到典型超大质量黑洞双星、幂律、标量诱导引力波和一阶相变谱。该自由谱流相对对应的十脉冲星MCMC结果给出逐频段平均Hellinger距离$\\overline{H}_{\\rm 10P} = 0.2569$（$\\simeq 0.26$）。随后的重拟合保留了主要后验结构以及由十脉冲星MCMC种子自由谱重拟合获得的宽泛弱证据景观。在测试范围内，30参数自由谱表现出与双参数幂律几乎相同的、随残差数目变化的实测每历元标度。这种“一次训练、多次重拟合”的策略使得昂贵的已学习谱推断可在相容的SGW B模型间复用。",
+  "keywords_en": [
+    "pulsar timing array",
+    "stochastic gravitational-wave background",
+    "normalizing flows",
+    "Bayesian inference",
+    "free spectrum",
+    "NANOGrav"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "随机引力波背景",
+    "归一化流",
+    "贝叶斯推断",
+    "自由谱",
+    "NANOGrav"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-04T18:12:54.436312Z"
+}
