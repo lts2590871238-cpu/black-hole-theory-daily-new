@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "modified_gravity",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 16,
+    "methodological_rigor": 17,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 1,
+    "other": 6
+  },
+  "total_score": 66,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该工作针对修改引力非线性物质功率谱构建神经网络代理模型，显著降低重复似然评估成本，并以独立验证集、合成数据MCMC、超范围测试与三项应用进行检验，方法链条完整、检验较充分，对修改引力模型无关重构具有直接实用价值，值得点击阅读。",
+  "title_zh": "用于重构的修改引力非线性效应物质功率谱代理模型",
+  "abstract_zh": "引入修改引力（MG）的非线性信息可为MG模型的模型无关重构带来更强的约束能力。然而，使用$\\texttt{MGCAMB}$+$\\texttt{ReACT}$计算非线性物质功率谱在重复的似然评估中代价高昂，这限制了对高维参数空间的探索。在本工作中，我们为非线性修正$R_{\\mathrm{MG}}(k,z)=P_{\\mathrm{MG}}^{\\mathrm{NL}}(k,z)/P_{\\mathrm{MG}}^{\\mathrm{L}}(k,z)$构建了一个神经网络代理模型，该模型使用$\\texttt{CosmoPower}$、基于209772条成功计算得到的光谱进行训练，并通过代表性光谱、独立验证集、使用合成数据的MCMC测试以及超范围测试进行验证。对于$\\Lambda$CDM和中等强度的MG非线性修正，代理模型给出的功率谱与参考预测量在所考虑的全部尺度范围内一致到$1.5\\%$以内。对于极端的非线性情形，在$k<1\\,\\mathrm{Mpc}^{-1}$时保持同样的精度。在独立验证集上，平均残差接近零，$k<0.5\\,\\mathrm{Mpc}^{-1}$时$2\\sigma$离散度低于$1\\%$，更小尺度上约为$2\\%$。合成数据的MCMC分析在后验不确定度范围内恢复了输入的$\\Lambda$CDM宇宙学以及所重构的MG函数的广义相对论极限，这支持了在所考虑的合成数据配置下代理模型结果的自洽性。超范围点的测试进一步支持这一结论，其$2\\sigma$区域延伸至约$4\\%$。我们还展示了三项应用：利用$R_{\\mathrm{MG}}$区分线性功率谱几乎简并的模型；将代理模型用于当前测光巡天$3\\times2$pt似然的理论预言；以及利用主成分分析对DESI+CSST的约束进行预测。",
+  "keywords_en": [
+    "modified gravity",
+    "nonlinear matter power spectrum",
+    "neural network emulator",
+    "CosmoPower",
+    "MGCAMB",
+    "ReACT",
+    "model-independent reconstruction",
+    "principal component analysis"
+  ],
+  "keywords_zh": [
+    "修改引力",
+    "非线性物质功率谱",
+    "神经网络代理模型",
+    "CosmoPower",
+    "MGCAMB",
+    "ReACT",
+    "模型无关重构",
+    "主成分分析"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-04T05:35:09.248400Z"
+}
