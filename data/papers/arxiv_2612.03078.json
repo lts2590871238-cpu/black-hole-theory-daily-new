@@ -4,15 +4,17 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.03078",
     "arxiv_id": "2612.03078",
-    "arxiv_version": null,
+    "arxiv_version": 1,
     "inspire_id": "3236905",
     "doi": null,
     "title_en": "A Dynamical Origin of Radial Acceleration Relations",
     "abstract_en": "We set up the Radial Acceleration Relations (RAR) for spiral galaxies where the nonbaryonic effects are sourced by anisotropic stresses in the Einstein equations. The analysis builds upon a set of newly found exact galactic solutions reflecting asymptotically flat rotation curves. Notably, this framework does not require the existence of any universal acceleration scale, in contrast with some of the modified gravity approaches (e.g. MOND). The RAR obtained for a small value of the averaged equation of state parameter is shown to be consistent with observations. The cases of the non-ideal dust and Einstein cluster spacetime are presented as candidate examples. Further, we find that any model attempting to solve the `dark matter' problem based on a traceless effective 4D energy-momentum tensor, such as Braneworld gravity, is incompatible with RAR.",
     "authors": [
-      "Sengupta, Sandipan"
+      "Sandipan Sengupta"
     ],
-    "categories": [],
+    "categories": [
+      "gr-qc"
+    ],
     "submitted_at": "2026-12-02T00:00:00Z",
     "updated_at": "2026-12-04T17:39:48.264348Z",
     "document_types": [
@@ -22,15 +24,21 @@
     "publication_info": [],
     "citation_count": 0,
     "citation_count_without_self_citations": 0,
-    "abs_url": null,
-    "pdf_url": null,
+    "abs_url": "https://arxiv.org/abs/2612.03078v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.03078v1",
     "inspire_url": "https://inspirehep.net/literature/3236905",
     "is_update": false,
     "source_provenance": [
       {
+        "source": "arxiv",
+        "record_id": "2612.03078",
+        "fetched_at": "2026-12-05T04:26:36.350200Z",
+        "url": "https://arxiv.org/abs/2612.03078v1"
+      },
+      {
         "source": "inspire",
         "record_id": "3236905",
-        "fetched_at": "2026-12-04T18:09:50.130528Z",
+        "fetched_at": "2026-12-05T04:26:36.350200Z",
         "url": "https://inspirehep.net/literature/3236905"
       }
     ],
@@ -56,40 +64,44 @@
     "primary_topic": "modified_gravity",
     "secondary_topics": [],
     "scores": {
-      "theory_depth": 20,
+      "theory_depth": 22,
       "methodological_rigor": 13,
-      "novelty": 11,
-      "clarity": 7,
-      "metadata_quality": 5,
+      "novelty": 12,
+      "clarity": 8,
+      "metadata_quality": 4,
       "community_signal": 0,
       "other": 5
     },
-    "total_score": 61,
+    "total_score": 64,
     "reject_reason_zh": "",
-    "selection_reason_zh": "论文提出在爱因斯坦方程中由各向异性应力产生非重子效应，从而构建螺旋星系的径向加速度关系（RAR），并与MOND等修改引力方案进行对比，属于修改引力范畴，且给出了与观测一致的候选模型及对Braneworld引力的排除性结论，理论深度与新颖性尚可，值得进一步阅读。",
+    "selection_reason_zh": "论文在爱因斯坦方程框架内以各向异性应力为星系旋转曲线建模，提出无需普适加速度尺度的径向加速度关系，属于修改引力/暗物质替代方案的范畴；文本给出了明确的解析解与观测一致性论证，并给出对无迹有效能动张量模型的排除结论，理论深度与新颖性尚可，值得进一步阅读。",
     "title_zh": "径向加速度关系的动力学起源",
-    "abstract_zh": "我们为螺旋星系建立径向加速度关系（RAR），其中非重子效应由爱因斯坦方程中的各向异性应力提供。该分析基于一组新发现的、反映渐近平坦旋转曲线的精确星系解。值得注意的是，与某些修改引力方案（例如MOND）不同，该框架不要求存在任何普适加速度标度。对于较小的平均状态方程参数值，所得到的RAR被证明与观测一致。文中给出了非理想尘埃和爱因斯坦簇时空作为候选示例。此外，我们发现，任何基于无迹有效四维能量-动量张量来解决“暗物质”问题的模型（例如膜世界引力）都与RAR不相容。",
+    "abstract_zh": "我们为旋涡星系建立径向加速度关系（RAR），其中非重子效应由爱因斯坦方程中的各向异性应力所提供。该分析建立在一组新近发现的、反映渐近平直旋转曲线的精确星系解之上。值得注意的是，与某些修改引力方法（例如 MOND）不同，该框架不要求存在任何普适加速度尺度。对于较小的平均状态方程参数取值，所得到的 RAR 被证明与观测一致。文中给出非理想尘埃和爱因斯坦星团时空作为候选示例。此外，我们发现，任何基于无迹的有效四维能量-动量张量来求解“暗物质”问题的模型（例如膜世界引力）都与 RAR 不相容。",
     "keywords_en": [
       "radial acceleration relation",
+      "spiral galaxies",
       "anisotropic stress",
       "modified gravity",
       "MOND",
-      "galactic rotation curves",
-      "Braneworld gravity"
+      "Einstein cluster",
+      "dark matter",
+      "exact solutions"
     ],
     "keywords_zh": [
       "径向加速度关系",
+      "旋涡星系",
       "各向异性应力",
       "修改引力",
       "MOND",
-      "星系旋转曲线",
-      "膜世界引力"
+      "爱因斯坦星团",
+      "暗物质",
+      "精确解"
     ],
     "translation_warning": "",
     "model": "deepseek:deepseek-v4-flash",
     "prompt_version": "curation-2026-11-13.1",
     "schema_version_used": "curation-schema-1.0",
-    "created_at": "2026-12-04T18:13:10.395165Z"
+    "created_at": "2026-12-03T04:18:49.703878Z"
   },
   "published_at": "2026-12-03T04:18:49.704367Z"
 }

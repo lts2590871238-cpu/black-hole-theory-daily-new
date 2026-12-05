@@ -4,16 +4,20 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.03520",
     "arxiv_id": "2612.03520",
-    "arxiv_version": null,
+    "arxiv_version": 1,
     "inspire_id": "3236962",
     "doi": null,
     "title_en": "Train Once, Refit Many: Free-Spectrum Normalizing Flows for Rapid Multi-Model Inference of Stochastic Gravitational-Wave Backgrounds with Pulsar Timing Arrays",
-    "abstract_en": "Bayesian comparison of nanohertz stochastic gravitational-wave backgrounds (SGWBs) becomes expensive when each astrophysical or cosmological spectrum requires an independent inference calculation. Our previous pulsar-timing-array (PTA) normalizing-flow analysis accelerated model-specific inference, but its SGWB parameter block was tied to a fixed two-parameter spectral interface. Here we generalize that implementation to configurable multi-parameter spectra and use it to train a single 30-bin free-spectrum flow. For a ten-pulsar subset of the NANOGrav 15-year wideband data, the flow jointly infers 30 SGWB amplitudes and 20 intrinsic red-noise parameters. The resulting 30 frequency-bin posteriors are converted with \\ceffyl into a factorized spectral likelihood and refitted to canonical supermassive-black-hole-binary, power-law, scalar-induced-gravitational-wave, and first-order-phase-transition spectra without model-specific retraining. The free-spectrum flow yields a mean binwise Hellinger distance of $\\overline{H}_{\\rm 10P} = 0.2569$ ($\\simeq 0.26$) from the corresponding ten-pulsar MCMC result. The subsequent refits retain the principal posterior structures and the broad weak-evidence landscape obtained from ten-pulsar MCMC-seeded free-spectrum refits. Over the tested range, the 30-parameter free spectrum exhibits nearly the same measured per-epoch scaling with residual count as a two-parameter power law. This train-once, refit-many strategy makes the expensive learned spectral inference reusable across compatible SGWB models.",
+    "abstract_en": "Bayesian comparison of nanohertz stochastic gravitational-wave backgrounds (SGWBs) becomes expensive when each astrophysical or cosmological spectrum requires an independent inference calculation. Our previous pulsar-timing-array (PTA) normalizing-flow analysis accelerated model-specific inference, but its SGWB parameter block was tied to a fixed two-parameter spectral interface. Here we generalize that implementation to configurable multi-parameter spectra and use it to train a single 30-bin free-spectrum flow. For a ten-pulsar subset of the NANOGrav 15-year wideband data, the flow jointly infers 30 SGWB amplitudes and 20 intrinsic red-noise parameters. The resulting 30 frequency-bin posteriors are converted with \\ceffyl\\ into a factorized spectral likelihood and refitted to canonical supermassive-black-hole-binary, power-law, scalar-induced-gravitational-wave, and first-order-phase-transition spectra without model-specific retraining. The free-spectrum flow yields a mean binwise Hellinger distance of $\\overline{H}_{\\rm 10P} = 0.2569$ ($\\simeq 0.26$) from the corresponding ten-pulsar MCMC result. The subsequent refits retain the principal posterior structures and the broad weak-evidence landscape obtained from ten-pulsar MCMC-seeded free-spectrum refits. Over the tested range, the 30-parameter free spectrum exhibits nearly the same measured per-epoch scaling with residual count as a two-parameter power law. This train-once, refit-many strategy makes the expensive learned spectral inference reusable across compatible SGWB models.",
     "authors": [
-      "Lai, Junrong",
-      "Li, Changhong"
+      "Junrong Lai",
+      "Changhong Li"
     ],
-    "categories": [],
+    "categories": [
+      "astro-ph.HE",
+      "astro-ph.CO",
+      "gr-qc"
+    ],
     "submitted_at": "2026-12-02T00:00:00Z",
     "updated_at": "2026-12-04T17:35:25.529861Z",
     "document_types": [
@@ -23,15 +27,21 @@
     "publication_info": [],
     "citation_count": 0,
     "citation_count_without_self_citations": 0,
-    "abs_url": null,
-    "pdf_url": null,
+    "abs_url": "https://arxiv.org/abs/2612.03520v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.03520v1",
     "inspire_url": "https://inspirehep.net/literature/3236962",
     "is_update": false,
     "source_provenance": [
       {
+        "source": "arxiv",
+        "record_id": "2612.03520",
+        "fetched_at": "2026-12-05T04:26:36.350200Z",
+        "url": "https://arxiv.org/abs/2612.03520v1"
+      },
+      {
         "source": "inspire",
         "record_id": "3236962",
-        "fetched_at": "2026-12-04T18:09:50.130528Z",
+        "fetched_at": "2026-12-05T04:26:36.350200Z",
         "url": "https://inspirehep.net/literature/3236962"
       }
     ],
@@ -64,26 +74,28 @@
     "primary_topic": "pta",
     "secondary_topics": [],
     "scores": {
-      "theory_depth": 12,
-      "methodological_rigor": 16,
+      "theory_depth": 8,
+      "methodological_rigor": 17,
       "novelty": 12,
-      "clarity": 9,
-      "metadata_quality": 6,
+      "clarity": 8,
+      "metadata_quality": 5,
       "community_signal": 0,
       "other": 5
     },
-    "total_score": 60,
+    "total_score": 55,
     "reject_reason_zh": "",
-    "selection_reason_zh": "该文面向脉冲星计时阵列，提出一次训练、多次重拟合的归一化流方法，以快速对多种随机引力波背景谱模型进行推断；方法可复用、验证对照明确，属于pta方向读者值得进一步阅读的工作。",
-    "title_zh": "一次训练、多次重拟合：用于脉冲星计时阵列随机引力波背景快速多模型推断的自由谱归一化流",
-    "abstract_zh": "当每个天体物理或宇宙学谱都需要独立的推断计算时，对纳赫兹随机引力波背景（SGWBs）的贝叶斯比较会变得昂贵。我们此前基于脉冲星计时阵列（PTA）的归一化流分析加速了特定模型的推断，但其SGW B参数块受限于固定的双参数谱接口。这里我们将该实现推广到可配置的多参数谱，并用其训练单个30-bin自由谱流。对于NANOGrav 15年宽带数据的十脉冲星子集，该流联合推断30个SGW B振幅和20个内禀红噪声参数。所得30个频段后验通过\\ceffyl转换为因子化谱似然，并在无需模型特定重新训练的情况下重拟合到典型超大质量黑洞双星、幂律、标量诱导引力波和一阶相变谱。该自由谱流相对对应的十脉冲星MCMC结果给出逐频段平均Hellinger距离$\\overline{H}_{\\rm 10P} = 0.2569$（$\\simeq 0.26$）。随后的重拟合保留了主要后验结构以及由十脉冲星MCMC种子自由谱重拟合获得的宽泛弱证据景观。在测试范围内，30参数自由谱表现出与双参数幂律几乎相同的、随残差数目变化的实测每历元标度。这种“一次训练、多次重拟合”的策略使得昂贵的已学习谱推断可在相容的SGW B模型间复用。",
+    "selection_reason_zh": "该文将归一化流谱推断推广为可配置的多参数SGW B谱，训练一次30-bin自由谱流即可复用重构多个SMBHB、幂律、标量诱导及相变谱模型，属于脉冲星计时阵列随机引力波背景推断方法学工作；与十脉冲星MCMC对比给出Hellinger距离等定量验证，并与两参数幂律比较每历元标度，方法细节和局限有交代，值得点击阅读。",
+    "title_zh": "训练一次、多次重构：用于脉冲星计时阵列随机引力波背景快速多模型推断的自由谱归一化流",
+    "abstract_zh": "当每个天体物理或宇宙学谱都需要进行独立的推断计算时，对纳赫兹随机引力波背景（SGWBs）进行贝叶斯比较变得昂贵。我们此前的脉冲星计时阵列（PTA）归一化流分析加速了针对特定模型的推断，但其SGWB参数块被绑定在一个固定的两参数谱接口上。在这里，我们将该实现推广到可配置的多参数谱，并利用它训练单个30-bin自由谱流。对于NANOGrav 15年宽带数据的十脉冲星子集，该流联合推断30个SGWB振幅和20个内禀红噪声参数。由此得到的30个频率bin后验通过\\ceffyl\\转换为一个因子化的谱似然，并在无需针对特定模型重新训练的情况下，重新拟合到典型的超大质量黑洞双星、幂律、标量诱导引力波以及一阶相变谱。自由谱流相对于相应的十脉冲星MCMC结果给出的平均逐bin Hellinger距离为$\\overline{H}_{\\rm 10P} = 0.2569$（$\\simeq 0.26$）。随后的重新拟合保留了主要后验结构，以及从十脉冲星MCMC种子自由谱重新拟合中获得的宽泛弱证据态势。在所测试的范围内，30参数自由谱表现出与两参数幂律几乎相同的、随残差计数变化的实测每历元标度。这种“训练一次、多次重构”的策略使得昂贵的已学习谱推断可在兼容的SGWB模型之间重复使用。",
     "keywords_en": [
-      "pulsar timing array",
+      "pulsar timing arrays",
       "stochastic gravitational-wave background",
       "normalizing flows",
       "Bayesian inference",
       "free spectrum",
-      "NANOGrav"
+      "NANOGrav",
+      "supermassive black hole binaries",
+      "scalar-induced gravitational waves"
     ],
     "keywords_zh": [
       "脉冲星计时阵列",
@@ -91,13 +103,15 @@
       "归一化流",
       "贝叶斯推断",
       "自由谱",
-      "NANOGrav"
+      "NANOGrav",
+      "超大质量黑洞双星",
+      "标量诱导引力波"
     ],
     "translation_warning": "",
     "model": "deepseek:deepseek-v4-flash",
     "prompt_version": "curation-2026-11-13.1",
     "schema_version_used": "curation-schema-1.0",
-    "created_at": "2026-12-04T18:12:54.436312Z"
+    "created_at": "2026-12-03T04:19:05.444110Z"
   },
   "published_at": "2026-12-03T04:19:05.444632Z"
 }
