@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "modified_gravity",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 18,
+    "methodological_rigor": 17,
+    "novelty": 13,
+    "clarity": 9,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 69,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文用卷积神经网络构建 f(R) 引力与有质量中微子宇宙学的场级仿真器，将快速近似模拟升级到近 N 体精度，并给出功率谱与双谱精度、外推误差、GR 极限恢复及加速比等量化结果，属于修改引力方向中方法扎实且具有实用价值的工具型工作，值得点击进一步阅读。",
+  "title_zh": "$f(R)$ 引力与有质量中微子宇宙学的场级仿真器",
+  "abstract_zh": "准确建模非线性引力动力学，对于利用大尺度结构观测约束标准宇宙学模型的各类扩展至关重要。虽然高分辨率 $N$ 体模拟能够提供所需的保真度，但对于分析修改引力（MG）情形所需的大规模系综而言，其计算成本过高而难以承受。我们提出 MG-NECOLA，这是一种基于卷积神经网络的场级仿真器，它以很小的计算代价将快速的近似 MG-PICOLA 模拟提升至接近 $N$ 体的精度。MG-NECOLA 在一套针对 $f(R)$ 引力的 QUIJOTE-MG 模拟上训练，在其训练域内、在波数直到 $k \\simeq 1~h\\, \\mathrm{Mpc}^{-1}$ 的范围内，物质功率谱与双谱均达到接近亚百分比的精度（$\\lesssim 1\\%$）。关键之处在于，尽管该网络是在固定宇宙学、且变化仅局限于修改引力部分的情况下训练的，它仍能稳健地泛化到训练流形之外的宇宙学，误差保持在 10\\% 以下。此外，在标准引力情形下，它成功恢复了广义相对论极限 $Λ$CDM，而未引入虚假的 MG 信号，并且准确捕捉了有质量中微子（$M_ν\\leq 0.4$ eV）引起的功率压低，尽管其训练所用的宇宙学中中微子是无质量的。该流程相对于完整 $N$ 体模拟实现了约 $31 \\times$ 的加速，生成一个高保真实现约需 $16.3$ CPU 小时，而基线约需 $500$ CPU 小时。这种精度与效率之间的取舍使 MG-NECOLA 成为生成下一代星系巡天所需大规模模拟星表中一款强有力的工具。",
+  "keywords_en": [
+    "f(R) gravity",
+    "massive neutrinos",
+    "field-level emulator",
+    "convolutional neural network",
+    "N-body simulations",
+    "matter power spectrum",
+    "bispectrum",
+    "large-scale structure"
+  ],
+  "keywords_zh": [
+    "f(R) 引力",
+    "有质量中微子",
+    "场级仿真器",
+    "卷积神经网络",
+    "N 体模拟",
+    "物质功率谱",
+    "双谱",
+    "大尺度结构"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-07T04:21:43.481521Z"
+}
