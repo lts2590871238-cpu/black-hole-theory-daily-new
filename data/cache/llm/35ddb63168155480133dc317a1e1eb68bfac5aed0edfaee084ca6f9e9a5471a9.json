@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 9,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 62,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文利用Gaia DR3类星体自行这一独立的非脉冲星计时途径，对纳赫兹随机引力波背景给出上限，并给出DR4的预测；方法与系统误差分析（E/B模分解、四极矩采样方差、扫描圈相关系统误差）具有方法学价值，与纳赫兹引力波背景这一主题直接相关，值得点击阅读。",
+  "title_zh": "基于Gaia DR3类星体自行对纳赫兹引力波背景的限界，以及对DR4的预测",
+  "abstract_zh": "天体测量巡天对纳赫兹频率的随机引力波（GW）背景敏感，其系统误差与脉冲星计时阵列的系统误差相互独立。我们利用由\\textit{Gaia}~DR3构建的Quaia星表中$1.3\\times10^{6}$个类星体的自行，来约束该背景的能量密度。我们用自旋为1的调和变换将自行场分解为$E$模和$B$模，并利用如下事实：对背景的响应在四极矩以下没有功率，且在每个多极矩上$E$模与$B$模功率相等。计入四极矩的采样方差后，我们在$95\\%$置信水平下、对$f_c = 1/T = 11.35$~nHz得到$Ω_{\\rm GW} < 1.8 \\times 10^{-1}$和$h_c < 3.3 \\times 10^{-11}$，而以先前分析方式构造的实现四极矩功率的限界给出$0.088$和$0.046$。该限界并非受噪声限制，因为测得的四极矩比统计下限高出$28$倍。我们表明，这一超出在$3.0σ$水平上违反$E$模与$B$模功率相等，且具有在对跖映射下为奇性的图样的宇称，这与沿扫描圈相干出现的误差所预期的一致。同一图样以相同幅度出现在不属于Quaia的\\textit{Gaia}-CRF3类星体中，从而将其定位于天体测量解而非源族群。使用以DR4预发布版本校准的\\textit{Gaia}历元天体测量模拟器，我们预测\\textit{Gaia}~DR4在$5.85$~nHz处达到$σ(Ω_{\\rm GW}) = 2.4 \\times 10^{-4}$的统计灵敏度，而只有将相关系统误差大幅降低才能达到该水平。分析流程公开可得。",
+  "keywords_en": [
+    "nanohertz gravitational-wave background",
+    "Gaia astrometry",
+    "quasar proper motions",
+    "pulsar timing array",
+    "E/B-mode decomposition",
+    "systematics"
+  ],
+  "keywords_zh": [
+    "纳赫兹引力波背景",
+    "Gaia天体测量",
+    "类星体自行",
+    "脉冲星计时阵列",
+    "E/B模分解",
+    "系统误差"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-08T08:19:43.782379Z"
+}

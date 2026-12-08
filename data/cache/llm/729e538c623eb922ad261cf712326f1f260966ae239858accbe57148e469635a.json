@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 8,
+    "methodological_rigor": 15,
+    "novelty": 9,
+    "clarity": 8,
+    "metadata_quality": 8,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 53,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该工作针对脉冲星计时阵列中脉冲轮廓时变引起的系统偏差，提出基于贝叶斯高斯分解并施加相位先验的轮廓域分析方法，利用升级后GMRT在300-500 MHz频段的观测重建PSR J1713+0747的稳定计时轮廓。方法具有物理动机且可推广，对PTA高精度计时有直接参考价值；理论深度有限但观测与方法细节扎实，摘要清晰，元数据较完整。",
+  "title_zh": "基于时间稳定发射成分对脉冲星J1713+0747的轮廓重建与计时",
+  "abstract_zh": "长期脉冲轮廓稳定性的假设是高精度脉冲星计时的基础，也是脉冲星计时阵列实验的根基。然而，若干毫秒脉冲星表现出轮廓的时间变化，这会在脉冲到达时间测量中引入系统偏差并损害计时精度。我们展示了对PSR J1713+0747在低频、300-500 MHz频段的轮廓域分析，使用印度脉冲星计时阵列实验的升级后GMRT观测。我们采用贝叶斯高斯分解框架对频率分辨的脉冲轮廓建模，其中各个高斯成分通过允许适度时间变化的信息性相位先验与持续存在的发射区域相关联。通过追踪分解成分在各观测历元和频率子带上的演化，我们识别出尽管积分脉冲形态发生变化但仍保持精确定位的中心高斯成分。随后我们利用这些中心成分重建带有真实噪声的脉冲轮廓并进行计时分析。我们的方法为缓解脉冲轮廓变化提供了一个具有物理动机的框架，并为从表现出轮廓演化的脉冲星中恢复稳健计时信息提供了一种通用方法学。",
+  "keywords_en": [
+    "pulsar timing array",
+    "pulse profile variability",
+    "millisecond pulsar",
+    "PSR J1713+0747",
+    "Bayesian Gaussian decomposition",
+    "GMRT",
+    "Indian Pulsar Timing Array"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "脉冲轮廓变化",
+    "毫秒脉冲星",
+    "PSR J1713+0747",
+    "贝叶斯高斯分解",
+    "GMRT",
+    "印度脉冲星计时阵列"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-08T08:20:01.054502Z"
+}

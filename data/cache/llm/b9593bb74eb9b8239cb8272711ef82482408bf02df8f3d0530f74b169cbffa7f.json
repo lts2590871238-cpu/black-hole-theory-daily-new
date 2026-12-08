@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "metric_affine_gravity",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 26,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 9,
+    "metadata_quality": 5,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 74,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文直接研究度规仿射引力中投影模式的时间函数构造，通过对体积比幂次 $\\ell$ 的一般化，将梯度不稳定性追溯至 $\\ell=4$ 的任意选择，并给出 $0<\\ell<2$ 的无鬼、无梯度不稳定性条件以及 $\\ell=1$ 的光锥传播条件，属于度规仿射引力核心理论问题，理论深度与针对性较强，值得点击阅读。",
+  "title_zh": "具有动力学时序保护且无梯度不稳定性的度规仿射引力",
+  "abstract_zh": "在此前的工作中，我们引入了施加时序性的度规仿射引力（MAGIC），该模型通过将度规仿射引力的一个投影模式转化为时间函数，在红外区实现了时序保护。然而，在原始模型中，该时间函数的涨落存在梯度不稳定性。本文将该不稳定性追溯到构造中的一个任意选择。具体而言，使投影模式成为类时模式的约束依赖于背景四维体积 $\\sqrt{\\mathfrak{m}}$ 与度规体积 $\\sqrt{-g}$ 之比的一个幂次 $\\ell$，即 $(\\sqrt{\\mathfrak{m}}/\\sqrt{-g})^\\ell$。原始模型取 $\\ell=4$，但该几何构造对任意 $\\ell>0$ 同样适用。在壳上，时序保护部分实际上是一种正压流体，其状态方程参数 $w_{\\rm eff}$ 与声速 $c_s$ 满足 $c_s^2 = w_{\\rm eff} = \\ell/(2-\\ell)$，因此 $\\ell=4$ 给出 $c_s^2=-2$，从而产生梯度不稳定性。当物质不与 $\\mathfrak{m}$ 耦合时，该流体仅在 $0<\\ell<2$ 时无鬼且无梯度不稳定性。要求时间函数的涨落以光速传播，即 $c_s^2=1$，则唯一确定 $\\ell=1$。使原始 MAGIC 实现时序保护的一切性质在该修改下均得以保留，且所得理论也是稳定的。",
+  "keywords_en": [
+    "metric-affine gravity",
+    "chronology protection",
+    "gradient instability",
+    "projective mode",
+    "time function",
+    "barotropic fluid"
+  ],
+  "keywords_zh": [
+    "度规仿射引力",
+    "时序保护",
+    "梯度不稳定性",
+    "投影模式",
+    "时间函数",
+    "正压流体"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-08T08:18:55.582805Z"
+}
