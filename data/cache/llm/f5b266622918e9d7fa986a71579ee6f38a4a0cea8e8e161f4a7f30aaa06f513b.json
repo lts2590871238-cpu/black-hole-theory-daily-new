@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 9,
+    "methodological_rigor": 18,
+    "novelty": 13,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 60,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文针对LISA随机成分分离提出基于Simformer的仿真推断框架，系统放宽高斯噪声、等臂长、瞬变、时变噪声与数据缺口等假设，并引入局部化重要性加权SBC检验；方法学严谨度与新颖性较高，与PTA/随机引力波背景数据分析主题直接相关，值得进一步阅读。",
+  "title_zh": "扩散假设：面向真实LISA随机成分分离的物理感知仿真推断",
+  "abstract_zh": "对激光干涉空间天线（LISA）所观测到的众多源进行同时全局拟合推断，依赖于对其随机成分的精确建模：仪器噪声、银河系前景，以及天体物理或随机引力波背景（SGWB）。诸如非高斯瞬变和数据缺口等现实特征对传统的基于似然的流程构成挑战，这为仿真推断（SBI）增强传统分析创造了机会。本文提出一个用于LISA随机成分分离的SBI框架，其构建于Simformer之上——一个以扩散或流匹配训练的Transformer，它通过物理感知嵌入接收完整的时延干涉测量互谱矩阵。我们在包含强前景和微弱幂律SGWB的模拟11.6天数据集上逐步放宽标准简化假设。在不等臂长和逐链路噪声自由度下，经过重要性重加权后，网络与17维MCMC后验相匹配；全互谱将每条链路的光学计量噪声幅度约束到$1\\%$。当对毛刺或大质量黑洞双星瞬变进行边缘化时，估计误差在瞬变信噪比达到数百时仍保持平稳，而忽略它们则会严重偏置似然拟合。在时变样条噪声水平、现实毛刺率以及长达一天的数据缺口下，后验覆盖率在约$10^4$次模拟中保持名义或保守。我们通过引入一种新颖的、重要性加权的局部化仿真校准检验，在给定观测的局部邻域内测试覆盖率。我们发现，在较简单的情形下，流匹配的校准略优于扩散，并且观察到物理感知模板输入带来适度增益。最后，我们概述了这些网络如何为LISA全局拟合的噪声块和随机块提供初始化。",
+  "keywords_en": [
+    "LISA",
+    "stochastic gravitational wave background",
+    "simulation-based inference",
+    "global fit",
+    "time-delay interferometry",
+    "diffusion model",
+    "flow matching"
+  ],
+  "keywords_zh": [
+    "LISA",
+    "随机引力波背景",
+    "仿真推断",
+    "全局拟合",
+    "时延干涉测量",
+    "扩散模型",
+    "流匹配"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-09T07:45:24.941509Z"
+}

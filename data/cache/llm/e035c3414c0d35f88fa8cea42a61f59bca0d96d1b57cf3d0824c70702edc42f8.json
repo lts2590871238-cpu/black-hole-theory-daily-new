@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "modified_gravity",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 18,
+    "methodological_rigor": 16,
+    "novelty": 9,
+    "clarity": 8,
+    "metadata_quality": 4,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 60,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文在PyBird框架中实现准静态、Vainshtein屏蔽的luminal Horndeski模型（EFTofDE与协变形式）及nDGP的单圈大尺度结构分析，并用法则CMB、BOSS full-shape与DESI DR2 BAO数据约束α_i参数化，另展示cubic Galileon与nDGP管线，属于修改引力主题下的具体理论实现与应用，具备一定的理论深度与方法学严谨性信号，值得点击阅读。",
+  "title_zh": "面向Vainshtein屏蔽Horndeski引力的高效单圈EFTofLSS框架",
+  "abstract_zh": "我们提出了\\texttt{PyBird}的一个扩展，用于修改引力模型的单圈大尺度结构分析。我们实现了对准静态、Vainshtein屏蔽的luminal Horndeski模型（在EFTofDE和协变形式中）以及nDGP的支持，并用直接ODE方法替换Green函数方法，以计算进入微扰核的精确时间依赖函数。新实现提高了计算效率，同时保持与标准方法的数值一致性，并且我们针对$\\alpha_i\\propto\\Omega_{\\rm DE}$参数化，将所得的单圈物质功率谱与$N$体模拟进行了验证。我们将该框架应用于使用Planck CMB、BOSS full-shape和DESI DR2 BAO数据来约束$\\alpha_i \\propto a^3$和$\\alpha_i \\propto \\Omega_{\\rm DE}$参数化，发现full-shape信息收紧了Planck质量跑的约束，而仅BAO数据则不能。我们进一步展示了该管线用于cubic Galileon和nDGP模型，证明其可应用于现象学振幅参数化之外的协变修改引力理论。最后，我们评估了Einstein--de Sitter近似的影响，发现可以以适度的计算成本保留精确的时间依赖，这可能对未来大尺度结构巡天变得相关。",
+  "keywords_en": [
+    "Horndeski gravity",
+    "EFTofLSS",
+    "Vainshtein screening",
+    "nDGP",
+    "one-loop power spectrum",
+    "modified gravity constraints"
+  ],
+  "keywords_zh": [
+    "Horndeski引力",
+    "EFTofLSS",
+    "Vainshtein屏蔽",
+    "nDGP",
+    "单圈功率谱",
+    "修改引力约束"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-09T07:46:15.370880Z"
+}

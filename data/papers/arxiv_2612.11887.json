@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.11887",
+    "arxiv_id": "2612.11887",
+    "arxiv_version": 1,
+    "inspire_id": null,
+    "doi": null,
+    "title_en": "Linear interpolation of many-body quantum states needs a long-range quantum channel",
+    "abstract_en": "Linear interpolation between two quantum states, $ρ(p)=(1-p)ρ_a+pρ_b$, plays a fundamental role in quantum information theory. Here, we revisit this elementary operation from the perspective of many-body physics. We show that, when $ρ_a$ and $ρ_b$ have decaying connected correlations and are locally distinguishable, the mixing parameter $p$ cannot generally be changed by any finite-depth local quantum channel, $ρ(p)\\not\\longrightarrowρ(q)$. Interestingly, this obstruction can arise even when the two endpoint states can be transformed into one another by depth-one local channels. We establish four complementary theorems showing that generic changes of the mixing parameter require quantum channels of depth $Ω(L)$. These results suggest a resource-theoretic interpretation where probabilistic mixing is not generically a free operation under locality constraints. We discuss implications for many-body physics, including local dynamics in first-order phase transitions and the classification of mixed-state quantum phases. We also discuss implications for quantum gravity, where our results suggest a complexity-based resolution of an apparent conflict between the quantum extremal surface formula and the linearity of holographic entanglement entropy.",
+    "authors": [
+      "Ryohei Kobayashi",
+      "Zhi Li",
+      "Beni Yoshida"
+    ],
+    "categories": [
+      "quant-ph",
+      "cond-mat.stat-mech",
+      "hep-th"
+    ],
+    "submitted_at": "2026-12-07T19:00:01Z",
+    "updated_at": "2026-12-07T19:00:01Z",
+    "document_types": [],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.11887v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.11887v1",
+    "inspire_url": null,
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.11887",
+        "fetched_at": "2026-12-09T07:44:04.250120Z",
+        "url": "https://arxiv.org/abs/2612.11887v1"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "black_hole_thermodynamics"
+    ],
+    "high_weight_hits": [
+      "quantum extremal surface"
+    ],
+    "medium_weight_hits": [
+      "entanglement entropy"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 35
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "black_hole_thermodynamics",
+    "secondary_topics": [
+      "holography_condensed_matter"
+    ],
+    "scores": {
+      "theory_depth": 22,
+      "methodological_rigor": 15,
+      "novelty": 12,
+      "clarity": 8,
+      "metadata_quality": 7,
+      "community_signal": 0,
+      "other": 5
+    },
+    "total_score": 69,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "论文从多体物理视角研究量子态线性插值，提出四个互补定理，论证改变混合参数一般需要深度为Ω(L)的量子通道，并讨论一阶相变局域动力学、混合态量子相分类及量子引力中量子极值面公式与全息纠缠熵线性性的矛盾，与黑洞热力学及全息方向相关，理论深度与论证结构较好。",
+    "title_zh": "多体量子态的线性插值需要长程量子通道",
+    "abstract_zh": "两个量子态之间的线性插值，$\\rho(p)=(1-p)\\rho_a+p\\rho_b$，在量子信息理论中起着基础性作用。在这里，我们从多体物理的视角重新审视这一基本操作。我们证明，当$\\rho_a$和$\\rho_b$具有衰减的连通关联并且是局域可区分的时，混合参数$p$一般不能通过任何有限深度的局域量子通道来改变，$\\rho(p)\\not\\longrightarrow\\rho(q)$。有趣的是，即使两个端点态可以通过深度为一的局域通道相互转换，这种阻碍也可能出现。我们建立了四个互补的定理，表明对混合参数的一般性改变需要深度为$\\Omega(L)$的量子通道。这些结果提示了一种资源论解释，即概率性混合在局域性约束下一般不是自由操作。我们讨论了对多体物理的含义，包括一阶相变中的局域动力学以及混合态量子相的分类。我们还讨论了对量子引力的含义，其中我们的结果表明，量子极值面公式与全息纠缠熵的线性性之间表面上的冲突可以通过基于复杂度的方式得到解决。",
+    "keywords_en": [
+      "linear interpolation",
+      "many-body quantum states",
+      "quantum channels",
+      "finite-depth local channels",
+      "mixed-state quantum phases",
+      "first-order phase transitions",
+      "holographic entanglement entropy",
+      "quantum extremal surface"
+    ],
+    "keywords_zh": [
+      "线性插值",
+      "多体量子态",
+      "量子通道",
+      "有限深度局域通道",
+      "混合态量子相",
+      "一阶相变",
+      "全息纠缠熵",
+      "量子极值面"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-09T07:46:32.357128Z"
+  },
+  "published_at": "2026-12-09T07:46:32.357609Z"
+}
