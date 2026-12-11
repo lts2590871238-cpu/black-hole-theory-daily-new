@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 15,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 5,
+    "community_signal": 0,
+    "other": 4
+  },
+  "total_score": 65,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文在Schwarzschild背景下解析计算时域prompt响应的低频贡献，识别出零点处的分支点与沿正虚轴的分支割线这两类新贡献，并给出闭合形式且与数值实验对比验证，理论深度较好、方法清晰；主题属于广义相对论基础中关于Green函数与null infinity传播的研究。",
+  "title_zh": "Schwarzschild背景下的prompt响应II：完整的小频率区间",
+  "abstract_zh": "我们计算了Schwarzschild背景下时域prompt响应的低频贡献，其定义为最先到达零无穷处观测者的Green函数分量。我们给出了该信号的闭合形式，以观测者推迟时间和源位置表示，且对源位置的任意取值均成立。以往文献只计算了prompt的一个贡献，即来自谱平面中$\\omega=0$处极点的、表示为推迟时间多项式的项。我们识别出两个新的贡献。其一是对数幂的有限叠加，其系数为观测者推迟时间的多项式函数，源自$\\omega=0$处的奇异分支点。其二是对数幂与推迟时间的逆幂系数的无限组合，近似于沿整个正虚轴延伸的分支割线的小频率分量。我们用数值实验检验了我们的预言。对于位于中等和较远距离、$r\\gtrsim 50M$的源，我们的预言能准确重现数值prompt响应。对于靠近黑洞的源，我们的模型在接近ringdown起始时间时失去精度；它仅在一个初始时间窗口内有效，而该窗口随源靠近黑洞而收缩。这种更近距离处的不匹配源于忽略了中频和高频贡献，而我们的模型对小频率部分给出了完整且准确的描述。",
+  "keywords_en": [
+    "Schwarzschild black hole",
+    "Green's function",
+    "prompt response",
+    "small frequency regime",
+    "branch cut",
+    "null infinity",
+    "time-domain signal",
+    "ringdown"
+  ],
+  "keywords_zh": [
+    "Schwarzschild黑洞",
+    "Green函数",
+    "prompt响应",
+    "小频率区间",
+    "分支割线",
+    "零无穷",
+    "时域信号",
+    "ringdown"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-11T02:47:26.599995Z"
+}
