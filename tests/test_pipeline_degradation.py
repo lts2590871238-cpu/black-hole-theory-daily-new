@@ -58,3 +58,16 @@ def test_update_stops_when_both_sources_are_unavailable(
             topics,
             curation_client=FakeCurationClient([]),
         )
+
+
+
+def test_pending_queue_survives_fetch_window(tmp_path: Path) -> None:
+    from theory_daily.demo import demo_papers
+    from theory_daily.models import RunReport
+    from theory_daily.pipeline import _load_pending_queue, _queue_pending
+
+    item = demo_papers()[0]
+    _queue_pending(tmp_path, item.paper, item.filter_result, "retry")
+    report = RunReport(started_at=item.published_at)
+    assert _load_pending_queue(tmp_path, report) == [item.paper]
+    assert report.errors == []

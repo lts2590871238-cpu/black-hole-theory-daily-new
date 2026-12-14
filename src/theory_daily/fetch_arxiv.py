@@ -96,10 +96,12 @@ class ArxivClient:
             settings.pipeline.backoff_seconds,
         )
         self.sleeper = sleeper
+        self.warnings: list[str] = []
 
     def fetch(
         self, topics: TopicsConfig, since: datetime
     ) -> tuple[list[RawArxivRecord], list[bytes]]:
+        self.warnings.clear()
         category_query = " OR ".join(f"cat:{category}" for category in topics.allowed_categories)
         # Preserve the original category-wide feed and supplement it with targeted
         # searches so niche gravity papers are not lost behind the global page cap.
@@ -132,18 +134,25 @@ class ArxivClient:
                         timeout=(10, self.settings.pipeline.request_timeout_seconds),
                     )
                     response.raise_for_status()
-                except RequestException:
-                    if query_index == 0 and not raw_pages:
+                    page_records = parse_atom(response.content)
+                except (RequestException, ValueError) as exc:
+                    if not raw_pages:
                         raise
-                    LOGGER.warning(
-                        "arXiv query %s page %s failed; keeping successful pages",
-                        query_index + 1,
-                        page + 1,
-                        exc_info=True,
+                    message = (
+                        f"arXiv query {query_index + 1} page {page + 1} incomplete: "
+                        f"{type(exc).__name__}: {exc}"
                     )
+                    self.warnings.append(message)
+                    LOGGER.warning("%s; retaining successful pages", message)
+                    # Do not multiply requests after rate limiting.
+                    if isinstance(exc, RequestException) and (
+                        exc.response is not None and exc.response.status_code == 429
+                    ):
+                        return sorted(
+                            collected.values(), key=lambda record: record.updated_at, reverse=True
+                        ), raw_pages
                     break
                 raw_pages.append(response.content)
-                page_records = parse_atom(response.content)
                 if not page_records:
                     break
                 for record in page_records:
@@ -161,6 +170,10 @@ class ArxivClient:
                     break
                 if page + 1 < max_pages:
                     self.sleeper(self.settings.pipeline.arxiv_request_interval_seconds)
+                else:
+                    message = f"arXiv query {query_index + 1} reached its page limit before cutoff"
+                    self.warnings.append(message)
+                    LOGGER.warning(message)
             if query_index + 1 < len(queries):
                 self.sleeper(self.settings.pipeline.arxiv_request_interval_seconds)
         return sorted(

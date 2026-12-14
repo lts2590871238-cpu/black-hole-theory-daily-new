@@ -90,6 +90,7 @@ def build_site(
     *,
     output: Path | None = None,
     demo: bool = False,
+    update_status: str | None = None,
 ) -> Path:
     output = output or root / "dist"
     if output.exists():
@@ -108,6 +109,7 @@ def build_site(
         "archive_cutoff": cutoff,
         "archive_count": len(archived),
         "demo": demo,
+        "update_status": update_status,
     }
     _write(
         output / "index.html",

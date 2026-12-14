@@ -12,7 +12,7 @@ from typing import Any
 
 from dateutil.parser import isoparse
 from pydantic import HttpUrl, ValidationError
-from requests import Response, Session
+from requests import RequestException, Response, Session
 
 from theory_daily.config import Settings
 from theory_daily.http_client import build_session
@@ -143,6 +143,7 @@ class InspireClient:
             settings.pipeline.backoff_seconds,
         )
         self.sleeper = sleeper
+        self.warnings: list[str] = []
 
     def _get(self, params: dict[str, Any]) -> Response:
         attempts = self.settings.pipeline.retry_attempts
@@ -165,28 +166,39 @@ class InspireClient:
         raise RuntimeError("unreachable")
 
     def fetch(self, since: datetime) -> tuple[list[RawInspireRecord], list[dict[str, Any]]]:
+        self.warnings.clear()
         records: list[RawInspireRecord] = []
         pages: list[dict[str, Any]] = []
         cutoff = since.date()
         for page in range(1, self.settings.pipeline.max_inspire_pages + 1):
-            response = self._get(
-                {
-                    "sort": "mostrecent",
-                    "size": self.settings.pipeline.inspire_page_size,
-                    "page": page,
-                    "fields": (
-                        "titles,abstracts,authors,collaborations,document_type,arxiv_eprints,dois,"
-                        "citation_count,citation_count_without_self_citations,earliest_date,"
-                        "publication_info,documents"
-                    ),
-                }
-            )
-            payload = response.json()
+            try:
+                response = self._get(
+                    {
+                        "sort": "mostrecent",
+                        "size": self.settings.pipeline.inspire_page_size,
+                        "page": page,
+                        "fields": (
+                            "titles,abstracts,authors,collaborations,document_type,arxiv_eprints,dois,"
+                            "citation_count,citation_count_without_self_citations,earliest_date,"
+                            "publication_info,documents"
+                        ),
+                    }
+                )
+                payload = response.json()
+                hits = payload["hits"]["hits"]
+                if not isinstance(hits, list):
+                    raise ValueError("INSPIRE hits is not a list")
+            except (RequestException, KeyError, TypeError, ValueError) as exc:
+                if not pages:
+                    raise
+                message = f"INSPIRE page {page} incomplete: {type(exc).__name__}: {exc}"
+                self.warnings.append(message)
+                LOGGER.warning("%s; retaining successful pages", message)
+                break
             pages.append(payload)
-            hits = payload.get("hits", {}).get("hits", [])
             if not hits:
                 break
-            stop = False
+            old_records = 0
             for hit in hits:
                 try:
                     record = parse_record(hit)
@@ -205,11 +217,16 @@ class InspireClient:
                     )
                     continue
                 if record.earliest_date < cutoff:
-                    stop = True
+                    old_records += 1
                     continue
                 records.append(record)
-            if stop:
+            # One old hit does not prove that the entire page is old.
+            if old_records == len(hits) or len(hits) < self.settings.pipeline.inspire_page_size:
                 break
+            if page == self.settings.pipeline.max_inspire_pages:
+                message = "INSPIRE reached its page limit before cutoff"
+                self.warnings.append(message)
+                LOGGER.warning(message)
         return records, pages
 
 

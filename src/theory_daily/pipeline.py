@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import os
 import shutil
@@ -112,6 +113,31 @@ def _pending_candidate(root: Path, paper: NormalizedPaper) -> bool:
     return paper.updated_at > previous.paper.updated_at
 
 
+def _load_pending_queue(root: Path, report: RunReport) -> list[NormalizedPaper]:
+    pending: list[NormalizedPaper] = []
+    for path in sorted((root / "data" / "review_queue").glob("*.json")):
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(payload, dict) and "queue_reason" in payload:
+                pending.append(NormalizedPaper.model_validate(payload["paper"]))
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            report.errors.append(f"Invalid pending queue record {path.name}: {exc}")
+    return pending
+
+
+def _queue_pending(
+    root: Path, paper: NormalizedPaper, result: FilterResult, reason: str
+) -> None:
+    write_json(
+        root / "data" / "review_queue" / _filename(paper.canonical_key),
+        {
+            "paper": paper.model_dump(mode="json"),
+            "filter_result": result.model_dump(mode="json"),
+            "queue_reason": reason,
+        },
+    )
+
+
 def update(
     root: Path,
     settings: Settings,
@@ -143,7 +169,9 @@ def update(
         available_sources = 0
         arxiv_records: list[RawArxivRecord] = []
         try:
-            arxiv_records, arxiv_raw_pages = ArxivClient(settings).fetch(topics, since)
+            arxiv_client = ArxivClient(settings)
+            arxiv_records, arxiv_raw_pages = arxiv_client.fetch(topics, since)
+            report.errors.extend(arxiv_client.warnings)
             save_raw_responses(root, arxiv_raw_pages, started)
             report.fetched_arxiv = len(arxiv_records)
             available_sources += 1
@@ -154,7 +182,9 @@ def update(
 
         inspire_records: list[RawInspireRecord] = []
         try:
-            inspire_records, inspire_pages = InspireClient(settings).fetch(since)
+            inspire_client = InspireClient(settings)
+            inspire_records, inspire_pages = inspire_client.fetch(since)
+            report.errors.extend(inspire_client.warnings)
             save_raw_pages(root, inspire_pages, started)
             report.fetched_inspire = len(inspire_records)
             available_sources += 1
@@ -168,7 +198,14 @@ def update(
                 "arXiv and INSPIRE data sources are both unavailable; preserving previous site"
             )
 
-        normalized = [from_arxiv(item, started) for item in arxiv_records]
+        normalized: list[NormalizedPaper] = []
+        for item in arxiv_records:
+            try:
+                normalized.append(from_arxiv(item, started))
+            except (TypeError, ValueError) as exc:
+                message = f"Skipping invalid arXiv record {item.arxiv_id}: {exc}"
+                LOGGER.warning(message)
+                report.errors.append(message)
         for item in inspire_records:
             try:
                 normalized.append(from_inspire(item, started))
@@ -181,6 +218,8 @@ def update(
                 LOGGER.warning(message)
                 report.errors.append(message)
         report.normalized = len(normalized)
+        # Retry unresolved candidates even after they fall outside the fetch window.
+        normalized.extend(_load_pending_queue(root, report))
         merged = deduplicate(normalized)
         report.deduplicated = len(merged)
         write_json(
@@ -228,6 +267,8 @@ def update(
             except Exception as exc:
                 failures += 1
                 report.errors.append(f"{paper.canonical_key}: 评分或翻译失败：{exc}")
+                _queue_pending(root, paper, result, "评分或翻译失败；后续自动重试")
+                report.review_queue += 1
                 continue
             if cached:
                 report.cached_decisions += 1
@@ -246,6 +287,7 @@ def update(
                 write_json(root / "data" / "papers" / filename, published)
                 if current is not None and current.suffix == ".gz":
                     current.unlink()
+                (root / "data" / "review_queue" / filename).unlink(missing_ok=True)
                 report.selected += 1
                 if current is None:
                     report.new_selected += 1
@@ -254,30 +296,31 @@ def update(
                 report.review_queue += 1
             else:
                 write_json(root / "data" / "rejected" / filename, published)
+                (root / "data" / "review_queue" / filename).unlink(missing_ok=True)
                 report.rejected += 1
 
         for paper, result in candidates[runtime.max_llm_papers :]:
             report.review_queue += 1
-            write_json(
-                root / "data" / "review_queue" / _filename(paper.canonical_key),
-                {
-                    "paper": paper.model_dump(mode="json"),
-                    "filter_result": result.model_dump(mode="json"),
-                    "queue_reason": "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理",
-                },
-            )
+            _queue_pending(root, paper, result, "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理")
         if candidates and failures == min(len(candidates), runtime.max_llm_papers):
             raise RuntimeError("本次所有模型评分均失败；为保护上一版站点，本次不构建或部署")
 
         staging = root / "work" / "dist-staging"
-        build_site(root, load_published_papers(root), settings, topics, output=staging)
+        report.status = "degraded" if report.errors else "success"
+        build_site(
+            root, load_published_papers(root), settings, topics,
+            output=staging, update_status=report.status,
+        )
         validation_errors = validate_dist(staging, expected_base_url=settings.site.base_url)
         if validation_errors:
             raise RuntimeError("静态输出验证失败：" + "; ".join(validation_errors))
         _publish_staging(root, staging)
         maintain_retention(root, started)
         completed = datetime.now(UTC)
-        state.last_successful_run = completed
+        # The rolling overlap remains active even if a source was incomplete.
+        # Do not misrepresent a degraded run as a fully successful checkpoint.
+        if not report.errors:
+            state.last_successful_run = completed
         state.latest_site_build = completed
         write_json(root / "data" / "state.json", state)
         report.completed_at = completed

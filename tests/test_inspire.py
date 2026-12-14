@@ -117,3 +117,27 @@ def test_inspire_429_is_retried(settings) -> None:
     records, _pages = client.fetch(datetime(2026, 7, 10, tzinfo=UTC))
     assert session.calls == 2
     assert len(records) == 1
+
+
+
+def test_inspire_keeps_earlier_pages_after_timeout(settings) -> None:
+    from requests import ReadTimeout
+
+    class PartialSession:
+        def __init__(self) -> None:
+            self.calls = 0
+
+        def get(self, *_args: object, **_kwargs: object) -> Response:
+            self.calls += 1
+            if self.calls == 1:
+                return Response(200, {"hits": {"hits": [_hit()]}})
+            raise ReadTimeout("source timed out")
+
+    settings.pipeline.inspire_page_size = 1
+    settings.pipeline.max_inspire_pages = 3
+    client = InspireClient(
+        settings, session=PartialSession(), sleeper=lambda _seconds: None  # type: ignore[arg-type]
+    )
+    records, pages = client.fetch(datetime(2026, 7, 10, tzinfo=UTC))
+    assert len(records) == len(pages) == 1
+    assert any("incomplete" in warning for warning in client.warnings)

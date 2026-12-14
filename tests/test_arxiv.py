@@ -93,6 +93,7 @@ def test_arxiv_keeps_completed_pages_when_a_later_page_times_out(settings, topic
     assert len(records) == 1
     assert len(raw_pages) == 1
     assert session.calls == 2
+    assert any("incomplete" in warning for warning in client.warnings)
 
 
 class FirstPageTimeoutSession:

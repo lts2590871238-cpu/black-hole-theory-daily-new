@@ -25,9 +25,14 @@ jobs:
   update-and-build:
     name: Fetch, verify and build
     runs-on: ubuntu-latest
+    timeout-minutes: 100
+    outputs:
+      artifact_hashes: ${{ steps.manifest.outputs.hashes }}
     steps:
-      - name: Check out repository
+      - name: Check out latest main (including previous data commits)
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -83,12 +88,28 @@ jobs:
           # Preserve curated papers, reusable LLM decisions and audit reports.
           # Large raw fetch snapshots and rejected intermediate results are
           # ephemeral, not new Git history on every scheduled run.
-          git add -A -- data/papers data/cache/llm data/review_queue data/state.json data/reports/*.json
-          git add -u -- data/raw data/normalized data/rejected
+          bash scripts/stage_data.sh
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): daily update $(date -u +%F) [skip ci]"
-            git push
+            git push origin HEAD:main
           fi
+
+      - name: Record exact artifact fingerprints
+        id: manifest
+        run: |
+          python - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+
+          paths = ("index.html", "archive/index.html", "methodology/index.html",
+                   "papers.json", "feed.xml", "static/styles.css", "static/app.js")
+          hashes = {path: hashlib.sha256((Path("dist") / path).read_bytes()).hexdigest()
+                    for path in paths}
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print("hashes=" + json.dumps(hashes, separators=(",", ":")), file=output)
+          PY
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
@@ -115,6 +136,7 @@ jobs:
     name: Publish GitHub Pages
     needs: update-and-build
     runs-on: ubuntu-latest
+    timeout-minutes: 50
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry_1.outputs.page_url || steps.deployment_retry_2.outputs.page_url || steps.deployment_retry_3.outputs.page_url }}
@@ -155,49 +177,46 @@ jobs:
         id: deployment_retry_3
         if: ${{ steps.deployment_retry_2.outcome == 'failure' }}
         uses: actions/deploy-pages@v5
-      - name: Verify live site, feed and fresh data
+      - name: Verify live site, feed and exact artifact
         env:
           SITE_URL: https://lts2590871238-cpu.github.io/black-hole-theory-daily-new/
+          EXPECTED_HASHES: ${{ needs.update-and-build.outputs.artifact_hashes }}
         run: |
           python - <<'PY'
+          import hashlib
           import json
           import os
           import time
           import urllib.request
-          from datetime import datetime, timezone
 
-          site = os.environ['SITE_URL']
-          for attempt in range(1, 9):
+          site = os.environ["SITE_URL"]
+          expected = json.loads(os.environ["EXPECTED_HASHES"])
+          if len(expected) != 7:
+              raise RuntimeError("Missing build fingerprints")
+          for attempt in range(1, 13):
               try:
-                  def get(path):
+                  for path, digest in expected.items():
+                      # Unique query avoids accepting a stale CDN/browser copy.
+                      url = site + path + "?v=" + digest[:16]
                       request = urllib.request.Request(
-                          site + path, headers={'User-Agent': 'TheoryDaily-CI-Health/1.0'}
+                          url, headers={"User-Agent": "TheoryDaily-CI-Health/2.0",
+                                        "Cache-Control": "no-cache"}
                       )
-                      with urllib.request.urlopen(request, timeout=20) as response:
+                      with urllib.request.urlopen(request, timeout=25) as response:
+                          body = response.read()
                           if response.status != 200:
-                              raise RuntimeError(f'{path}: HTTP {response.status}')
-                          return response.read()
-
-                  homepage = get('index.html').decode('utf-8')
-                  if '黑洞与引力理论每日精选' not in homepage:
-                      raise RuntimeError('homepage title missing')
-                  papers = json.loads(get('papers.json'))
-                  if not papers.get('papers') or not papers.get('schema_version'):
-                      raise RuntimeError('published papers missing or invalid')
-                  timestamp = datetime.fromisoformat(
-                      papers['generated_at'].replace('Z', '+00:00')
-                  )
-                  age = (datetime.now(timezone.utc) - timestamp).total_seconds()
-                  if not -300 <= age <= 10800:
-                      raise RuntimeError(f'published data is stale: age={age:.0f}s')
-                  feed = get('feed.xml').decode('utf-8')
-                  if site.rstrip('/') + '/feed.xml' not in feed:
-                      raise RuntimeError('Atom feed link points at the wrong site')
-                  print(f'Live Pages health check passed on attempt {attempt}')
+                              raise RuntimeError(f"{path}: HTTP {response.status}")
+                      if hashlib.sha256(body).hexdigest() != digest:
+                          raise RuntimeError(f"{path}: live content differs from this build")
+                      if path == "papers.json":
+                          papers = json.loads(body)
+                          if not papers.get("papers") or not papers.get("schema_version"):
+                              raise RuntimeError("Published papers missing or invalid")
+                  print(f"Live Pages exact artifact verification passed on attempt {attempt}")
                   break
               except (OSError, KeyError, ValueError, RuntimeError) as exc:
-                  if attempt == 8:
-                      raise RuntimeError(f'Published website validation failed: {exc}') from exc
-                  print(f'Site not ready (attempt {attempt}/8): {exc}')
-                  time.sleep(10)
+                  if attempt == 12:
+                      raise RuntimeError(f"Published website verification failed: {exc}") from exc
+                  print(f"Site not ready (attempt {attempt}/12): {exc}")
+                  time.sleep(15)
           PY
