@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-14T16:24:04.872596Z",
+  "completed_at": "2026-12-14T16:25:21.830574Z",
+  "status": "degraded",
+  "fetched_arxiv": 1001,
+  "fetched_inspire": 800,
+  "normalized": 1801,
+  "deduplicated": 1719,
+  "candidates": 360,
+  "selected": 4,
+  "new_selected": 2,
+  "pending_candidates": 9,
+  "review_queue": 2,
+  "rejected": 1362,
+  "llm_calls": 3,
+  "cached_decisions": 4,
+  "errors": [
+    "arXiv query 1 reached its page limit before cutoff",
+    "INSPIRE reached its page limit before cutoff",
+    "arxiv:2607.07364: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 412 个非空白字符",
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符"
+  ]
+}
