@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 15,
+    "novelty": 13,
+    "clarity": 9,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 61,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文提出仅从脉冲星计时阵的相位测量中提取纳赫兹引力波背景的新形式，结合基于模拟推断与神经循环样条流建模的相位似然，并以注入模拟信号验证谱参数恢复，问题明确、方法具体，属于脉冲星计时阵方向值得进一步阅读的工作。",
+  "title_zh": "不只是相位：仅凭相位探测纳赫兹引力波",
+  "abstract_zh": "在脉冲星计时数据中无歧义地探测引力波背景（GWB）需要一个稳健的探测统计量。脉冲星计时界目前严重依赖基于互相关的“最优统计量”。其设计初衷是避免由未建模的脉冲星红噪声引起的假阳性探测。然而，van Haasteren（2025）近期的研究表明，最优统计量实际上并非最优。此外，最优统计量仍然容易因噪声设定错误而出现假阳性。为防范这一点，分析人员采用相位偏移等准重采样方法，即把复相位随机分配给每个脉冲星的应变测量，从而破坏任何由引力波引起的相关性。受相位偏移概念的启发，我们引入一种完全从相位测量中测量GWB的形式体系。我们认为，该方法对假阳性探测具有稳健性，且无需ad hoc准重采样方法。我们通过在一个简化的脉冲星计时阵数据集模拟表示中注入模拟GWB，测量其振幅和谱指数，来证明该形式体系的可行性。对于这一示例，我们使用基于模拟的推断，并用神经循环样条流对基于相位的似然进行建模。我们表明，使用基于相位的似然可以充分恢复引力波背景信号的谱参数。通过将我们的结果与用最优统计量得到的结果进行比较，我们展示了来自振幅与相位的分辨能力各有多少。",
+  "keywords_en": [
+    "pulsar timing array",
+    "nanohertz gravitational waves",
+    "gravitational-wave background",
+    "optimal statistic",
+    "phase shifts",
+    "simulation-based inference",
+    "normalizing flows"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵",
+    "纳赫兹引力波",
+    "引力波背景",
+    "最优统计量",
+    "相位偏移",
+    "基于模拟的推断",
+    "归一化流"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-14T05:21:53.122639Z"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-14T05:18:52.621375Z",
+  "completed_at": "2026-12-14T05:22:13.012105Z",
+  "status": "degraded",
+  "fetched_arxiv": 1002,
+  "fetched_inspire": 800,
+  "normalized": 1802,
+  "deduplicated": 1768,
+  "candidates": 408,
+  "selected": 52,
+  "new_selected": 28,
+  "pending_candidates": 88,
+  "review_queue": 31,
+  "rejected": 1365,
+  "llm_calls": 41,
+  "cached_decisions": 16,
+  "errors": [
+    "arXiv query 1 reached its page limit before cutoff",
+    "INSPIRE reached its page limit before cutoff",
+    "arxiv:2607.07364: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 412 个非空白字符",
+    "arxiv:2610.41033: 评分或翻译失败：1 validation error for CurationDecision\n  Value error, total_score must equal the score component sum [type=value_error, input_value={'relevant': False, 'prim...: 'curation-schema-1.0'}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.13/v/value_error",
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符"
+  ]
+}
