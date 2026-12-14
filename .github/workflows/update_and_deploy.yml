@@ -66,6 +66,7 @@ jobs:
         run: python -m theory_daily.cli build
 
       - name: Run official daily update
+        id: daily_update
         env:
           LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'openai' }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -91,6 +92,18 @@ jobs:
           bash scripts/stage_data.sh
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): daily update $(date -u +%F) [skip ci]"
+            git push origin HEAD:main
+          fi
+
+      - name: Save retry queue and diagnostic report after a failed update
+        if: ${{ failure() && steps.daily_update.outcome == 'failure' }}
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          bash scripts/stage_data.sh --recovery-only
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): preserve failed update retry queue [skip ci]"
             git push origin HEAD:main
           fi
 

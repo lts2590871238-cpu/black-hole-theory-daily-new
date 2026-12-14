@@ -57,3 +57,28 @@ def test_empty_optional_folders_do_not_fail(tmp_path: Path) -> None:
     _git(tmp_path, "init", "-q")
     _stage(tmp_path)
     assert _git(tmp_path, "diff", "--cached", "--name-only") == ""
+
+
+
+@pytest.mark.skipif(not shutil.which("git") or not shutil.which("bash"), reason="Git/Bash needed")
+def test_recovery_mode_does_not_advance_state(tmp_path: Path) -> None:
+    _git(tmp_path, "init", "-q")
+    names = (
+        "data/state.json",
+        "data/papers/new.json",
+        "data/review_queue/pending.json",
+        "data/cache/llm/cache.json",
+        "data/reports/report.json",
+    )
+    for name in names:
+        path = tmp_path / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text("{}", encoding="utf-8")
+    subprocess.run(
+        ["bash", str(SCRIPT), "--recovery-only"],
+        cwd=tmp_path, check=True, capture_output=True,
+    )
+    assert set(_git(tmp_path, "diff", "--cached", "--name-only").splitlines()) == {
+        "data/review_queue/pending.json", "data/cache/llm/cache.json",
+        "data/reports/report.json",
+    }

@@ -165,6 +165,12 @@ def update(
         since = min(rolling_since, state.last_successful_run - timedelta(hours=6))
     else:
         since = rolling_since
+    # Keep recovery bounded after a long source outage or repeated page limits.
+    # An unresolved queue is independent of this time window.
+    oldest_supported = started - timedelta(days=max(days, 30))
+    if since < oldest_supported:
+        report.errors.append("Incomplete-source recovery window exceeds 30 days; bounded fetch")
+        since = oldest_supported
     try:
         available_sources = 0
         arxiv_records: list[RawArxivRecord] = []
@@ -199,11 +205,11 @@ def update(
             )
 
         normalized: list[NormalizedPaper] = []
-        for item in arxiv_records:
+        for arxiv_item in arxiv_records:
             try:
-                normalized.append(from_arxiv(item, started))
+                normalized.append(from_arxiv(arxiv_item, started))
             except (TypeError, ValueError) as exc:
-                message = f"Skipping invalid arXiv record {item.arxiv_id}: {exc}"
+                message = f"Skipping invalid arXiv record {arxiv_item.arxiv_id}: {exc}"
                 LOGGER.warning(message)
                 report.errors.append(message)
         for item in inspire_records:

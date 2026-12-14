@@ -4,6 +4,17 @@
 # removes the final tracked file. Probe the index and untracked files first.
 set -euo pipefail
 
+if [[ "${1:-}" == "--recovery-only" ]]; then
+    # Failed runs may keep valid cached decisions and pending work, but must
+    # not advance the publication checkpoint or delete prior queue entries.
+    for path in data/cache/llm data/review_queue ':(glob)data/reports/*.json'; do
+        if [[ -n "$(git ls-files -- "$path")" || -n "$(git ls-files --others --exclude-standard -- "$path")" ]]; then
+            git add --ignore-removal -- "$path"
+        fi
+    done
+    exit 0
+fi
+
 for path in data/papers data/cache/llm data/review_queue data/state.json ':(glob)data/reports/*.json'; do
     if [[ -n "$(git ls-files -- "$path")" || -n "$(git ls-files --others --exclude-standard -- "$path")" ]]; then
         git add -A -- "$path"
