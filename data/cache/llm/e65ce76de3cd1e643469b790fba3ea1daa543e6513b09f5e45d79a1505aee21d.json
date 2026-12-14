@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "black_hole_thermodynamics",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 25,
+    "methodological_rigor": 15,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 6,
+    "community_signal": 2,
+    "other": 5
+  },
+  "total_score": 73,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文围绕最小长度正则黑洞的热力学熵、自由能、几何热力学与极端残余端点展开，属于黑洞热力学核心议题，并包含相位结构与可观测判别，理论深度和原创性较强；但引用数缺失，元数据较简略，且内容未超出黑洞热力学的直接范围。",
+  "title_zh": "最小长度 Simpson--Visser 型正则黑洞中的第一定律熵与退化极端残余：几何热力学、相位结构与观测判别",
+  "abstract_zh": "我们构造了一个几何最小长度形变 Schwarzschild 时空的满足第一定律的熵，该时空通过面积半径替换 $R(r)=\\sqrt{r^{2}+\\ell^{2}}$（其中 $r\\in[0,+\\infty)$）以及 $f(R)=1-2M/R$ 得到，其非零 Einstein 张量来源于一种没有经典物质对应物的有效几何流体。对第一定律积分得到 $S=π[r_{h}R_{h}+\\ell^{2}\\ln((r_{h}+R_{h})/\\ell)]$。该式在函数形式上与 Joshi 和 Joshi 独立得到的半经典项一致，但我们基于独立的物理理由固定其边界条件 $S(r_h=0)=0$，并采用它而不是 Bekenstein--Hawking 面积律作为该模型的完整熵，在此基础上构建自由能、几何热力学和模式稳定性分析。由 Helmholtz 自由能 $F(M)$ 支配的蒸发终止于 $M_{\\min}=\\ell/2$，形成此前未被认识的端点：一个退化极端正则黑洞，其中正则中心与二次阶退化 Killing 视界重合，$f\\approx r^{2}/(2\\ell^{2})$，位于面积半径 $\\ell$ 处，且 $T_{H}\\to 0$、$S\\to 0$、$C\\to 0^{+}$，处处曲率有限；我们首次展示其 Penrose--Carter 结构。同一熵（带有 $\\ell$）定义了一个 Legendre 不变的几何热力学（GTD）描述的平衡态空间，其曲率标量在 Davies 型转变 $M^{*}=\\ell/\\sqrt{2}$ 处以及在 $M_{\\min}$ 处独立地发散，这一发散在最小长度黑洞文献中没有对应物，且特定于 $S=0$ 处的真实视界。我们将该残余嵌入 Tsukamoto 定性指出的观测判别中：精确阴影退化与可测量的光子环通量增强 $r_{n}=e^{-2π/a}>e^{-2π}$ 相结合，下一代甚长基线干涉测量可及。",
+  "keywords_en": [
+    "regular black hole",
+    "minimal length",
+    "black hole thermodynamics",
+    "first law of thermodynamics",
+    "geometrothermodynamics",
+    "extremal remnant",
+    "phase transitions",
+    "black hole shadow",
+    "photon ring"
+  ],
+  "keywords_zh": [
+    "正则黑洞",
+    "最小长度",
+    "黑洞热力学",
+    "热力学第一定律",
+    "几何热力学",
+    "极端残余",
+    "相变",
+    "黑洞阴影",
+    "光子环"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-14T10:52:34.304128Z"
+}

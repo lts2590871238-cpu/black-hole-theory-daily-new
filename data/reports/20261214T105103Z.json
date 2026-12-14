@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-14T10:51:03.615279Z",
+  "completed_at": "2026-12-14T10:53:20.312994Z",
+  "status": "degraded",
+  "fetched_arxiv": 1002,
+  "fetched_inspire": 800,
+  "normalized": 1802,
+  "deduplicated": 1731,
+  "candidates": 387,
+  "selected": 29,
+  "new_selected": 13,
+  "pending_candidates": 43,
+  "review_queue": 7,
+  "rejected": 1351,
+  "llm_calls": 27,
+  "cached_decisions": 12,
+  "errors": [
+    "arXiv query 1 reached its page limit before cutoff",
+    "INSPIRE reached its page limit before cutoff",
+    "arxiv:2607.07364: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 412 个非空白字符",
+    "arxiv:2510.24780: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 1 column 1443 [type=json_invalid, input_value='{\"relevant\":false,\"prima...ranslation_warning\":\"\"}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid",
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符",
+    "doi:10.1007/s40509-026-00409-7: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 1 column 2227 [type=json_invalid, input_value='{\"relevant\": true, \"prim...anslation_warning\": \"\"}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+  ]
+}

@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "doi:10.48550/arxiv.2607.06594",
@@ -51,6 +52,46 @@
     "reasons": [],
     "deterministic_score": 25
   },
-  "queue_reason": "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理",
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "general_relativity_foundations",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 14,
+      "methodological_rigor": 10,
+      "novelty": 7,
+      "clarity": 7,
+      "metadata_quality": 6,
+      "community_signal": 0,
+      "other": 5
+    },
+    "total_score": 49,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "论文在轨迹汇几何框架下研究带电粒子回旋运动受短时电脉冲作用后的集体动力学，并明确将其与引力记忆效应类比，涉及膨胀、剪切与转动等汇的几何量演化。内容属于广义相对论基础中的记忆效应与运动学类比讨论，与索引主题匹配；摘要给出了研究问题、方法路径和主要结论，但篇幅较短、缺少具体模型设定与定量细节，且发表时间不长、尚无引用信号，综合评分中等偏低。",
+    "title_zh": "回旋运动中类记忆效应与轨迹运动学",
+    "abstract_zh": "我们研究了在均匀磁场中进行回旋运动的一束带电粒子，在受到短时电脉冲作用时的集体动力学。利用基于轨迹汇演化的几何框架，我们分析了脉冲如何影响一小族轨迹的膨胀、剪切与转动。我们表明，在脉冲消失之后，几何印记依然存在，表现为对瞬态扰动的记忆。与引力记忆效应不同，这种效应并不体现在轨迹的聚焦行为上，而是意味着脉冲前后剪切分量的重构。我们对此给出了直接的解析论证与基于回归的论证。",
+    "keywords_en": [
+      "cyclotron motion",
+      "trajectory congruence",
+      "gravitational memory analogy",
+      "expansion shear rotation",
+      "transient perturbation",
+      "charged particle dynamics"
+    ],
+    "keywords_zh": [
+      "回旋运动",
+      "轨迹汇",
+      "引力记忆类比",
+      "膨胀剪切转动",
+      "瞬态扰动",
+      "带电粒子动力学"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-14T10:53:15.558671Z"
+  },
+  "published_at": "2026-12-14T10:53:15.559083Z"
 }

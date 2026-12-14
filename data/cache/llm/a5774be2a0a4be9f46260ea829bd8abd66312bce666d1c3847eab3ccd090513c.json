@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": false,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 4,
+    "methodological_rigor": 10,
+    "novelty": 6,
+    "clarity": 8,
+    "metadata_quality": 5,
+    "community_signal": 0,
+    "other": 3
+  },
+  "total_score": 36,
+  "reject_reason_zh": "该文研究单边设备无关量子密钥分发的密钥率计算，涉及 NPA 层级扩展与广义熵累积定理，属于量子信息与密码学，与筛选主题（黑洞热力学、脉冲星计时阵列、全息/凝聚态、广义相对论基础以及度规仿射/帕拉蒂尼/修改引力）无关；first_stage 候选标签 black_hole_thermodynamics 仅由“generalized entropy”误匹配产生。",
+  "selection_reason_zh": "",
+  "title_zh": "计算单边设备无关量子密钥分发的密钥率",
+  "abstract_zh": "单边设备无关量子密钥分发的定义性特征是其非对称信任模型，其中只有一方被表征。这一情形在表征设备所能达到的高密钥率与完全设备无关的安全性之间构成了一个有趣的中间地带。在此，我们为该情形下的密钥率计算提供了新工具、方法和基准。为此，我们开发并比较了 NPA 层级的两种扩展，并基于广义熵累积定理推导了针对具有任意设备记忆的一般攻击的有限尺寸安全性界。随后我们研究了多种协议的性能：有无损耗情况下的 BB84 协议、一个 qutrit 互无偏基协议，以及基于 CHSH 和 $I_{3322}$ 等贝尔不等式的协议。我们发现，哪一方被表征的选择可能强烈影响密钥率，令人惊讶的是并不存在普适的排序。因此，我们的工作为计算单边设备无关 QKD 协议的密钥率提供了一个通用工具箱。",
+  "keywords_en": [
+    "one-sided device-independent quantum key distribution",
+    "NPA hierarchy",
+    "finite-size security",
+    "generalized entropy accumulation theorem",
+    "BB84",
+    "Bell inequalities"
+  ],
+  "keywords_zh": [
+    "单边设备无关量子密钥分发",
+    "NPA 层级",
+    "有限尺寸安全性",
+    "广义熵累积定理",
+    "BB84",
+    "贝尔不等式"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-14T10:53:03.480167Z"
+}

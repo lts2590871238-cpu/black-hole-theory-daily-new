@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": false,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 6,
+    "methodological_rigor": 5,
+    "novelty": 7,
+    "clarity": 8,
+    "metadata_quality": 5,
+    "community_signal": 1,
+    "other": 2
+  },
+  "total_score": 34,
+  "reject_reason_zh": "该文研究可编程量子器件的有效相干维度，提出 d-compressibility、d-simulability、d-embeddability 等操作性框架；其“causal structure”指的是变换的因果结构，并非广义相对论/引力理论基础中的因果结构。候选标签仅为 general_relativity_foundations，但主题实质属于量子信息，与所支持的引力与修改引力主题不符，故不相关性较高。",
+  "selection_reason_zh": "",
+  "title_zh": "量子操作的瓶颈维度",
+  "abstract_zh": "可编程量子器件名义上作用于一个希尔伯特空间，其维度随组成单元数量呈指数增长，但噪声的存在使其不太可能在整个庞大的希尔伯特空间上保持相干。那么，这类不完美器件所对应的有效相干量子维度应当是什么？为回答此问题，我们在此引入一个与基无关的操作性框架，对可编程变换施加维度瓶颈。具体而言，我们询问它们所处理的量子信息可以以何种强度被压缩。通过形式化这一想法，我们识别出三种不等价的概念，称为 $d$-compressibility、$d$-simulability 和 $d$-embeddability，它们在用于施加瓶颈的因果结构上有所不同，并构成严格的层级。该框架统一了若干已有概念：量子测量的联合可测量性与可模拟性，以及态集合的绝对维度，均作为特例被恢复。我们以互补基下的噪声量子比特测量来说明该层级，并确定全维数 $n$ 中所有噪声酉信道（即一个噪声通用量子处理器）的集合在何种白噪声阈值下变为 $d$-可压缩、$d$-可模拟和 $d$-可嵌入。这些阈值证实了预期——随着名义维度 $n$ 增大，在整个希尔伯特空间上保持相干变得越来越苛刻。",
+  "keywords_en": [
+    "quantum operations",
+    "effective dimension",
+    "compressibility",
+    "simulability",
+    "embeddability",
+    "noise",
+    "unitary channels",
+    "quantum measurements"
+  ],
+  "keywords_zh": [
+    "量子操作",
+    "有效维度",
+    "可压缩性",
+    "可模拟性",
+    "可嵌入性",
+    "噪声",
+    "酉信道",
+    "量子测量"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-14T10:53:01.415019Z"
+}

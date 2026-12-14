@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "arxiv:2609.07960",
@@ -49,6 +50,48 @@
     "reasons": [],
     "deterministic_score": 25
   },
-  "queue_reason": "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理",
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": false,
+    "primary_topic": "general_relativity_foundations",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 8,
+      "methodological_rigor": 14,
+      "novelty": 11,
+      "clarity": 9,
+      "metadata_quality": 6,
+      "community_signal": 0,
+      "other": 5
+    },
+    "total_score": 53,
+    "reject_reason_zh": "该文讨论 Fourier–Motzkin 消元的冗余不等式去除与变量消元顺序，属于优化与计算科学方法；仅在“因果结构的熵约束”处触及因果结构，并非引力基础或修正引力理论论文，因此不属于索引支持的主题。",
+    "selection_reason_zh": "",
+    "title_zh": "加速 Fourier–Motzkin 消元：冗余去除与变量消元顺序的选择",
+    "abstract_zh": "Fourier–Motzkin 消元法通过一次消去一个变量，计算多面体在坐标子集上投影的不等式描述。它被用于优化和计算机科学的多个领域，也是获得因果结构熵约束的标准方法；其中对潜变量取边缘会产生这种投影。其局限是中间不等式系统的增长：即使投影本身只按单指数增长，中间系统也可能按消去变量数的双指数增长。因此，在实际中该方法的计算开销取决于两个选择：每一步之后如何去除冗余不等式，以及变量的消去顺序。我们对二者都进行了考虑。首先，我们通过一个显式例子表明，Imbert 的冗余检验不能与基于线性规划的冗余去除交错使用。我们进一步表明，如果 Imbert 检验所使用的推导记录在每次使用线性规划之后都重新初始化，则这两种方法可以可靠地结合。随后，我们提出一种选择变量消元顺序的规则，它带来显著的计算优势，但代价是资源使用增加。我们在一些随机多面体上展示了这一优势，与固定顺序下的相同消元相比，该规则将运行时间缩短至原来的 1/6 到 1/25。对于含有超过 250 个不等式和超过 100 个待消去变量的因果结构熵描述，我们的规则使每一步处理的不等式数量比固定顺序低一到两个数量级。",
+    "keywords_en": [
+      "Fourier–Motzkin elimination",
+      "polyhedral projection",
+      "redundancy removal",
+      "variable elimination order",
+      "linear programming",
+      "entropic constraints",
+      "causal structures"
+    ],
+    "keywords_zh": [
+      "Fourier–Motzkin 消元",
+      "多面体投影",
+      "冗余去除",
+      "变量消元顺序",
+      "线性规划",
+      "熵约束",
+      "因果结构"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-14T10:52:36.644559Z"
+  },
+  "published_at": "2026-12-14T10:52:36.645029Z"
 }
