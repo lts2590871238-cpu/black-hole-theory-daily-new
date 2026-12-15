@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 16,
+    "methodological_rigor": 18,
+    "novelty": 12,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 7
+  },
+  "total_score": 68,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文针对 s=±2 的 Bardeen-Press（Teukolsky）方程，在偏心点粒子源下发展时间域间断 Galerkin 求解器，涉及分布源重整化、修正数值通量、移动网格、辐射边界条件与渐近波形提取，并与频域结果达到优于 10^{-10} 的相对误差；方法学与数值严谨性信号较强，虽属数值相对论/引力波建模，但与广义相对论基础及引力场方程求解直接相关，值得进一步阅读。",
+  "title_zh": "用于带偏心点粒子源的 s=+/-2 Bardeen-Press 方程的超收敛间断 Galerkin 求解器",
+  "abstract_zh": "要解释未来空间引力波探测器的信号，需要来自极端质量比旋进（extreme-mass-ratio inspirals）的精确引力波形。我们为 Bardeen-Press 方程（即 $a=0$ 的 Teukolsky 方程）发展了一个时间域间断 Galerkin（DG）求解器，用以模拟一个小黑洞沿偏心轨道绕一个质量大得多的 Schwarzschild 黑洞运动时产生的引力波。将次天体建模为点粒子会引入 Dirac delta 分布的一阶和二阶导数。通过分布意义下的场重定义，可将源项化为 Dirac delta 分布，我们借助修正的数值通量将其纳入计算。我们在 Boyer-Lindquist 坐标中表述该问题，并在一个随粒子自适应的移动网格上演化它。这种处理即使在源的位置也能获得全局谱精度。为获得稳定的演化，我们施加内、外辐射边界条件，以抑制早期 Boyer-Lindquist 求解器中不精确边界处理所伴随的虚假增长。随后，我们使用渐近波形评估核，从有限计算域中恢复未来零无穷远和视界处的信号。我们测试了圆轨道和偏心轨道以及多个谐波模式，得到的能量通量与独立的频域结果一致，相对误差优于 $10^{-10}$。我们还在未来零无穷远处测量的量中观察到超收敛。这些结果表明，该方法可支持引力自力计算，并高效生成极端质量比旋进的精确数值波形。",
+  "keywords_en": [],
+  "keywords_zh": [],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-15T06:52:26.600176Z"
+}

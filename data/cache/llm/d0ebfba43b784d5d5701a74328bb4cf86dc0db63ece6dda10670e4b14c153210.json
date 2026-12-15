@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 15,
+    "methodological_rigor": 18,
+    "novelty": 13,
+    "clarity": 9,
+    "metadata_quality": 4,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 65,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文针对脉冲星计时阵列中 Hellings–Downs 相关信号的探测，提出零分布由数据对称性固定、不依赖噪声模型的相位相干统计量，并系统分析其最优性、零假设累积量、白化影响及在 NANOGrav 15 年数据上的表现与错误率膨胀问题；方法严谨、贡献具体，属于 PTA 探测方法学核心议题，值得点击阅读。",
+  "title_zh": "一种用于脉冲星计时阵列、具有无分布零假设的相位相干统计量及其在 NANOGrav 15 年数据上的应用",
+  "abstract_zh": "对纳赫兹引力波背景的声称依赖于脉冲星之间的 Hellings and Downs 相关模式，而其虚警概率的可靠性仅取决于用于计算该概率的脉冲星噪声模型。我们构造一个探测统计量，其零分布由数据的一种对称性而非噪声模型固定，并将其应用于 NANOGrav 15 年数据。该统计量仅使用计时残差傅里叶系数的相位，是多元空间符号检验在脉冲星计时中的类比。如果各脉冲星相互独立，且每颗脉冲星的系数在独立旋转下不变，则无论噪声谱和幅度分布如何，其零分布都是独立均匀相位的分布。在采用 Hellings and Downs 权重时，它是复高斯相干模型中局部最强大的相位检验，在高斯噪声下相对于互相关统计量的局部效能为 $π^2/16\\simeq0.62$，在重尾噪声下则超过 1；我们给出了其直到四阶的精确零假设累积量。真实计时数据只有在白化之后才满足该对称性；一种考虑秩的白化在噪声模型正确时能恢复该对称性，而在其他情况下仅出现二阶退化。在 NANOGrav 15 年数据上，相位统计量以参考概率 $3\\times10^{-4}$ 至 $6\\times10^{-4}$（$3.2σ$ 至 $3.4σ$）发现 Hellings and Downs 加权相干性，并得到重新估计所有噪声参数的参数化自助法支持。对于从 NANOGrav 噪声后验的 $100$ 个样本中抽取、并以固定噪声模型分析的零数据，最优统计量在 $α=10^{-3}$ 处的虚警率中位数被放大约 $15$ 倍（最高达 $210$ 倍），而相位统计量的虚警率被放大约 $2.5$ 倍（最多 $7$ 倍）。在这些数据中，仅凭相位无法将 Hellings and Downs 模式与单极模式区分开来。",
+  "keywords_en": [
+    "pulsar timing array",
+    "nanohertz gravitational-wave background",
+    "Hellings and Downs correlations",
+    "phase-coherence statistic",
+    "distribution-free null distribution",
+    "NANOGrav 15-year data",
+    "false-alarm rate"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "纳赫兹引力波背景",
+    "Hellings and Downs 相关性",
+    "相位相干统计量",
+    "无分布零假设",
+    "NANOGrav 15 年数据",
+    "虚警率"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-15T06:52:21.932261Z"
+}
