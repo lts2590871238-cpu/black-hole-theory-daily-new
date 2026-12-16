@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.23424",
+    "arxiv_id": "2612.23424",
+    "arxiv_version": 1,
+    "inspire_id": null,
+    "doi": null,
+    "title_en": "Nonlinear Scales in Luminal Horndeski II: Introducing PyREFT",
+    "abstract_en": "Precision tests of gravity with large-scale structure require accurate predictions for the nonlinear matter power spectrum beyond $Λ$CDM. We present PyREFT, a Python implementation of the halo-model reaction framework, which combines spherical collapse and the halo model with one-loop perturbation theory. The reaction calculation is decoupled from its inputs: the background, linear perturbations, and linear power spectrum can be computed internally for benchmark models or supplied externally (e.g., by an Einstein--Boltzmann solver), while the one-loop spectrum can be provided by an external code, supporting both standard perturbation theory (SPT) and the effective field theory of large-scale structure (EFTofLSS). The current implementation targets Vainshtein-screened luminal Horndeski theories in both the EFTofDE and covariant formulations. Comparisons with $N$-body simulations of the cubic Galileon and EFTofDE $α_i\\proptoΩ_{\\rm DE}$ models show agreement at the $1\\%$ level for $k\\lesssim0.4\\,h\\,{\\rm Mpc}^{-1}$ and at the $2\\%$ level for $k\\lesssim0.8\\,h\\,{\\rm Mpc}^{-1}$, with deviations of $3$-$5\\%$ at $k\\sim1$-$3\\,h\\,{\\rm Mpc}^{-1}$.",
+    "authors": [
+      "Dani de Boe",
+      "Stan Verhoeve",
+      "Alessandra Silvestri"
+    ],
+    "categories": [
+      "astro-ph.CO",
+      "astro-ph.IM",
+      "gr-qc"
+    ],
+    "submitted_at": "2026-12-14T23:04:52Z",
+    "updated_at": "2026-12-14T23:04:52Z",
+    "document_types": [],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.23424v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23424v1",
+    "inspire_url": null,
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.23424",
+        "fetched_at": "2026-12-16T04:26:14.601192Z",
+        "url": "https://arxiv.org/abs/2612.23424v1"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "modified_gravity"
+    ],
+    "high_weight_hits": [
+      "horndeski"
+    ],
+    "medium_weight_hits": [
+      "galileon"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 35
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "modified_gravity",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 22,
+      "methodological_rigor": 17,
+      "novelty": 11,
+      "clarity": 8,
+      "metadata_quality": 6,
+      "community_signal": 0,
+      "other": 7
+    },
+    "total_score": 71,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文聚焦于 Vainshtein 屏蔽的 luminal Horndeski 理论，提出 PyREFT 代码以结合球对称坍缩、晕模型与单圈微扰论计算非线性物质功率谱；主题明确属于 modified_gravity，且给出了与 N-body 模拟的定量比较（约1%、2%及3–5%偏差）。论文较新且尚无引用，社区信号不扣分。",
+    "title_zh": "Luminal Horndeski 理论中的非线性尺度 II：介绍 PyREFT",
+    "abstract_zh": "利用大尺度结构对引力进行精确检验，需要获得超出 $Λ$CDM 的非线性物质功率谱的准确预测。我们介绍 PyREFT，这是晕模型反应框架的一个 Python 实现，它将球对称坍缩和晕模型与单圈微扰论结合起来。反应计算与其输入解耦：背景、线性扰动和线性功率谱既可以在内部为基准模型计算，也可以从外部提供（例如由 Einstein--Boltzmann 求解器提供），而单圈谱可由外部代码提供，从而同时支持标准微扰论（SPT）和大尺度结构有效场论（EFTofLSS）。当前实现针对 EFTofDE 和协变表述中的 Vainshtein 屏蔽的 luminal Horndeski 理论。与 cubic Galileon 以及 EFTofDE $α_i\\proptoΩ_{\\rm DE}$ 模型的 $N$-body 模拟比较表明，在 $k\\lesssim0.4\\,h\\,{\\rm Mpc}^{-1}$ 范围内一致到 $1\\%$ 水平，在 $k\\lesssim0.8\\,h\\,{\\rm Mpc}^{-1}$ 范围内一致到 $2\\%$ 水平，而在 $k\\sim1$-$3\\,h\\,{\\rm Mpc}^{-1}$ 处存在 $3$-$5\\%$ 的偏差。",
+    "keywords_en": [
+      "modified gravity",
+      "Horndeski theory",
+      "Vainshtein screening",
+      "nonlinear matter power spectrum",
+      "halo model",
+      "perturbation theory",
+      "large-scale structure"
+    ],
+    "keywords_zh": [
+      "修改引力",
+      "Horndeski 理论",
+      "Vainshtein 屏蔽",
+      "非线性物质功率谱",
+      "晕模型",
+      "微扰论",
+      "大尺度结构"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-16T04:28:08.294561Z"
+  },
+  "published_at": "2026-12-16T04:28:08.294999Z"
+}

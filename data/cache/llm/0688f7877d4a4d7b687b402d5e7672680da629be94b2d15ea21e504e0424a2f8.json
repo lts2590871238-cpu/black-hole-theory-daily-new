@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 16,
+    "novelty": 13,
+    "clarity": 9,
+    "metadata_quality": 5,
+    "community_signal": 2,
+    "other": 6
+  },
+  "total_score": 73,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文在黑 hole 背景上解析推导光子在光子球上的多极引力辐射，指出功率按 1/ℓ 衰减导致对数发散，并给出 Kerr 情形自旋因子的闭式表达、质量粒子的指数截断与对已有同步辐射公式的修正，且结果经高多极数值解检验。与广义相对论基础（较弱场/强场辐射、准正规模与黑 hole 扰动理论）直接相关，理论和解析深度较高，建议点击进一步阅读。",
+  "title_zh": "光子球上一个光子的引力辐射：多极通量与对数发散",
+  "abstract_zh": "一个位于 Schwarzschild 或 Kerr 黑洞圆形零测地线上的无质量粒子以所有多极 $\\ell$ 辐射引力波，其功率仅按 $1/\\ell$ 衰减，因此总瞬时功率呈对数发散。我们以零能量-动量张量为源，从 Zerilli--Regge--Wheeler 和 Teukolsky 方程解析推导出这一结果，并发现辐射到无穷远的功率和黑洞视界吸收的功率都趋于 $\\dot{E}_\\ell\\to g(a)\\,κE^2/(M^2\\ell)$，其中 $E$ 是粒子能量，$M$ 是黑洞质量，$a$ 是其自旋，$κ=0.063653$，$g(a)$ 为自旋因子；对任意自旋，我们以 Kerr 光学球半径 $r_0$ 给出了其闭式 $g=27M^2(r_0-M)/[r_0^2(r_0+3M)]$。$1/\\ell$ 行为有两个原因：光子与准正规模近共振，这阻止了大 $\\ell$ 时的指数抑制；以及无质量粒子特有的源中抵消，这使每个多极的功率相对于一般源减少了 $\\ell^2$ 因子。在领头阶，一半辐射落入黑洞，我们计算了非自旋情形下这一均分的第一阶修正。同一分析描述了靠近光学球轨道上的有质量粒子，其中质量把 $1/\\ell$ 律变为指数截断。我们重现了 Breuer、Ruffini、Tiomno 和 Vishveshwara (1973) 对带质量粒子测地线同步辐射公式的主导偶宇称项，但发现他们的奇宇称项小了四倍。所有结果都与数值解核对，在 Schwarzschild 中直到 $\\ell=12800$，在 Kerr 中直到 $\\ell=800$。",
+  "keywords_en": [
+    "gravitational radiation",
+    "null geodesic",
+    "photon sphere",
+    "multipole expansion",
+    "logarithmic divergence",
+    "quasinormal modes",
+    "black hole perturbation theory",
+    "Kerr black hole"
+  ],
+  "keywords_zh": [
+    "引力辐射",
+    "零测地线",
+    "光子球",
+    "多极展开",
+    "对数发散",
+    "准正规模",
+    "黑洞微扰理论",
+    "Kerr 黑洞"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-16T04:27:34.890772Z"
+}

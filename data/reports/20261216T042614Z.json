@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-16T04:26:14.601192Z",
+  "completed_at": "2026-12-16T04:28:22.124291Z",
+  "status": "degraded",
+  "fetched_arxiv": 1008,
+  "fetched_inspire": 800,
+  "normalized": 1808,
+  "deduplicated": 1781,
+  "candidates": 348,
+  "selected": 24,
+  "new_selected": 20,
+  "pending_candidates": 26,
+  "review_queue": 2,
+  "rejected": 1433,
+  "llm_calls": 24,
+  "cached_decisions": 0,
+  "errors": [
+    "arXiv query 1 reached its page limit before cutoff",
+    "INSPIRE reached its page limit before cutoff",
+    "arxiv:1807.03000: 评分或翻译失败：2 validation errors for LLMDecisionPayload\nmetadata_quality_score_note\n  Extra inputs are not permitted [type=extra_forbidden, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden\ncommunity_signal_score_note\n  Extra inputs are not permitted [type=extra_forbidden, input_value='', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/extra_forbidden",
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符"
+  ]
+}
