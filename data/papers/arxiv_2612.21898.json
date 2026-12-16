@@ -5,7 +5,7 @@
     "canonical_key": "arxiv:2612.21898",
     "arxiv_id": "2612.21898",
     "arxiv_version": 1,
-    "inspire_id": null,
+    "inspire_id": "3242690",
     "doi": null,
     "title_en": "Superconvergent discontinuous Galerkin solver for the s=+/-2 Bardeen-Press equation with eccentric point-particle sources",
     "abstract_en": "Accurate gravitational waveforms from extreme-mass-ratio inspirals are needed to interpret signals from future space-based gravitational wave detectors. We develop a time-domain discontinuous Galerkin (DG) solver for the Bardeen-Press equation (the $a=0$ Teukolsky equation) to model gravitational waves from a small black hole on an eccentric orbit around a much more massive Schwarzschild black hole. Modeling the secondary as a point particle introduces first and second derivatives of the Dirac delta distribution. Distributional field redefinitions reduce the source to a Dirac delta distribution, which we incorporate through a modified numerical flux. We formulate the problem in Boyer-Lindquist coordinates and evolve it on a particle-adapted moving grid. This treatment yields global spectral accuracy even at the source's location. To obtain stable evolutions, we impose inner and outer radiation boundary conditions that suppress the spurious growth associated with inaccurate boundary treatments in earlier Boyer-Lindquist solvers. We then use asymptotic waveform evaluation kernels to recover the signals at null infinity and the horizon from a finite computational domain. We test circular and eccentric orbits and multiple harmonic modes, obtaining energy fluxes that agree with independent frequency-domain results to better than $10^{-10}$ in relative error. We also observe superconvergence in quantities measured at future null infinity. These results suggest that the method could support gravitational self-force calculations and efficient generation of accurate numerical waveforms for extreme-mass-ratio inspirals.",
@@ -21,23 +21,31 @@
       "astro-ph.HE",
       "math.NA"
     ],
-    "submitted_at": "2026-12-14T10:13:07Z",
-    "updated_at": "2026-12-14T10:13:07Z",
-    "document_types": [],
+    "submitted_at": "2026-12-14T00:00:00Z",
+    "updated_at": "2026-12-16T06:42:25.151740Z",
+    "document_types": [
+      "article"
+    ],
     "journal_ref": null,
     "publication_info": [],
-    "citation_count": null,
-    "citation_count_without_self_citations": null,
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
     "abs_url": "https://arxiv.org/abs/2612.21898v1",
     "pdf_url": "https://arxiv.org/pdf/2612.21898v1",
-    "inspire_url": null,
+    "inspire_url": "https://inspirehep.net/literature/3242690",
     "is_update": false,
     "source_provenance": [
       {
         "source": "arxiv",
         "record_id": "2612.21898",
-        "fetched_at": "2026-12-15T06:50:57.102660Z",
+        "fetched_at": "2026-12-16T10:13:52.760020Z",
         "url": "https://arxiv.org/abs/2612.21898v1"
+      },
+      {
+        "source": "inspire",
+        "record_id": "3242690",
+        "fetched_at": "2026-12-16T10:13:52.760020Z",
+        "url": "https://inspirehep.net/literature/3242690"
       }
     ],
     "is_demo": false
