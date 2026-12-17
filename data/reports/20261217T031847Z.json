@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-17T03:18:47.927640Z",
+  "completed_at": "2026-12-17T03:20:40.077887Z",
+  "status": "degraded",
+  "fetched_arxiv": 1012,
+  "fetched_inspire": 800,
+  "normalized": 1812,
+  "deduplicated": 1695,
+  "candidates": 340,
+  "selected": 11,
+  "new_selected": 9,
+  "pending_candidates": 13,
+  "review_queue": 2,
+  "rejected": 1355,
+  "llm_calls": 11,
+  "cached_decisions": 0,
+  "errors": [
+    "arXiv query 1 reached its page limit before cutoff",
+    "INSPIRE reached its page limit before cutoff",
+    "arxiv:2612.22171: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 16 column 739 [type=json_invalid, input_value='{\\n  \"relevant\": true,\\n...slation_warning\": \"\"\\n}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid",
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符"
+  ]
+}

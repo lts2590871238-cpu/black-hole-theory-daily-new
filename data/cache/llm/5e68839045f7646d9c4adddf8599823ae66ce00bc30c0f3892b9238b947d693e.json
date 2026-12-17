@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 16,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 8,
+    "community_signal": 1,
+    "other": 9
+  },
+  "total_score": 66,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文提出并验证了脉冲星计时阵列的相位相干成图框架，能够保留每个天区像素中信号的振幅、相位与偏振，并统一支持随机背景刻画、各向异性搜索和个体源识别；属于 PTA 主题下的实用方法学研究，具有较清晰的问题设定、模拟验证和局限性讨论，适合点击深入阅读。",
+  "title_zh": "基于脉冲星计时阵列的引力波天空相位相干成图的综合框架",
+  "abstract_zh": "我们提出了一种用于脉冲星计时阵列的相位相干成图技术的实用实现，该技术可将引力波天空的完整复偏振状态解析为方向和频率的函数。与标准互相关方法不同，该方法在每个天区像素中保留信号的振幅、相位和偏振。所产生的图构成对数据的紧凑、最小程度处理的总结，可由此在单一统一框架内导出所有后续分析——随机背景的表征、各向异性的搜索以及个体源的识别。我们的实现与既有的脉冲星计时数据分析方法完全兼容。我们通过一系列具有不同阵列配置、噪声性质和信号类型的真实模拟来验证该框架。我们展示了在不同场景下对源振幅和天空位置的稳健恢复，并讨论了偏振泄漏、噪声和方向依赖的阵列灵敏度对天体物理信号恢复的影响。",
+  "keywords_en": [
+    "pulsar timing array",
+    "gravitational-wave sky mapping",
+    "phase-coherent mapping",
+    "polarisation",
+    "stochastic background",
+    "anisotropy",
+    "simulations"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "引力波天空成图",
+    "相位相干成图",
+    "偏振",
+    "随机背景",
+    "各向异性",
+    "模拟"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-17T03:20:06.079558Z"
+}
