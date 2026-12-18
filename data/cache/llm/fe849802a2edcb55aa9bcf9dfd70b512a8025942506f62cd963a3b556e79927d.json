@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 60,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该论文直接面向脉冲星计时阵列（PTA）数据分析的计算瓶颈，提出并比较了基于归一化流的预条件蒙特卡洛采样、并行化架构等加速方法，属于与PTA核心方法学相关的应用研究，值得点击进一步阅读。",
+  "title_zh": "利用归一化流与并行化加速脉冲星计时计算",
+  "abstract_zh": "对脉冲星计时阵（PTA）数据集进行的单脉冲星噪声分析（SPNA）和引力波（GW）搜索，长期受制于因PTA似然景观的高维性和多模态性以及\\newupdate{各种噪声过程}之间的强相关性而产生的计算瓶颈。我们通过在POCOMC包中实现的基于归一化流的预条件蒙特卡洛采样技术，首次将其用于PTA特定计算，旨在解决这一问题，并将所获得的加速效果与广泛使用的PTMCMCSAMPLER和DYNESTY包进行比较。我们进一步考察了在高性能计算（HPC）资源上，通过在使用DYNESTY的PARALLEL_BILBY架构中，将计算并行化到数量递增的通信节点上所获得的加速效果。我们在具有真实长基线的模拟数据集上，通过SPNA和公共红噪声（CRN）分析测试了该加速效果。我们发现PARALLEL_BILBY在并行化方面效率最高，对于空间不相关和Hellings与Downs相关的CRN搜索，分别使用16个节点达到约10分钟和约30分钟的运行时。POCOMC在单节点SPNA中表现更优，并可通过并行化获得进一步提升。PTMCMCSAMPLER被发现效率最低。我们预期POCOMC对于SPNA将非常重要，同时也能在可管理的时间跨度内执行集合层面的GW搜索，而无需任何GPU或大规模并行架构支持。这些结果对于数据量不断增长以及需要纳入更复杂模型（否则由于相关计算成本而无法触及）的持续需求具有长远影响。",
+  "keywords_en": [],
+  "keywords_zh": [],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-18T07:16:34.528594Z"
+}
