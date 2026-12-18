@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-18T10:47:15.321202Z",
+  "completed_at": "2026-12-18T10:48:18.623228Z",
+  "status": "failed",
+  "fetched_arxiv": 1010,
+  "fetched_inspire": 800,
+  "normalized": 1810,
+  "deduplicated": 1754,
+  "candidates": 344,
+  "selected": 25,
+  "new_selected": 18,
+  "pending_candidates": 27,
+  "review_queue": 1,
+  "rejected": 1411,
+  "llm_calls": 0,
+  "cached_decisions": 26,
+  "errors": [
+    "arXiv query 1 reached its page limit before cutoff",
+    "INSPIRE reached its page limit before cutoff",
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符",
+    "静态输出验证失败：invalid Atom feed XML: not well-formed (invalid token): line 2, column 3758"
+  ]
+}
