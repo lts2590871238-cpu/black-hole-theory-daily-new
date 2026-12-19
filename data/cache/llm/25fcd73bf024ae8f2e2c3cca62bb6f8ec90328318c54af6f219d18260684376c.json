@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 24,
+    "methodological_rigor": 17,
+    "novelty": 10,
+    "clarity": 8,
+    "metadata_quality": 6,
+    "community_signal": 2,
+    "other": 5
+  },
+  "total_score": 72,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文研究广义相对论自作用力方法在双体双曲散射中的应用，推导了一阶保守自作用力对散射角的修正，并发展了基于Hertz势、Teukolsky方程及跳跃条件的数值计算方案；包含标量场和Teukolsky演化实现、数值不稳定性及变量变换的讨论。主题属于广义相对论基础与数值相对论方法，方法细节和适用范围描述充分，值得点击阅读。",
+  "title_zh": "双曲黑洞相遇中的自作用力",
+  "abstract_zh": "自作用力方法可用于计算双体双曲相遇中的散射角，按质量比（假定很小）逐阶展开，但不依赖弱场近似。这反过来可为正在进行的通过有效单体描述或其他方法构建广义相对论双体动力学的精确描述的努力提供信息。现有的自作用力方法在很大程度上专门针对束缚的旋进轨道。本文推导了散射角的一阶保守自作用力修正，展示其与近期后闵可夫斯基结果的一致性，并发展了一种可高效处理散射轨道的（数值）自作用力计算技术。在该方法中，度规扰动由满足（逐模式的）某一非齐次Teukolsky方程的Hertz势重建。该表述中的关键要素是Hertz势（的各个多极模式）沿小天体轨道世界线必须满足的某些跳跃条件。我们给出了这些跳跃条件对于Schwarzschild时空中任意测地轨道的闭式表达式。为开始发展数值基础设施，开发了一个Schwarzschild背景上的（1+1D）标量场演化代码。随后，计算了散射角的保守标量自作用力修正结果。我们接着构建了Schwarzschild背景上的Teukolsky演化代码。由于Teukolsky方程在视界和零无穷处的非物理齐次解被数值误差激发，这会产生数值不稳定的解。这可以通过变换到类Regge-Wheeler场变量来解决。随后，我们给出了该方法在Schwarzschild中圆轨道和散射轨道上的完整数值实现。",
+  "keywords_en": [
+    "self-force",
+    "hyperbolic encounter",
+    "scattering angle",
+    "Teukolsky equation",
+    "Hertz potential",
+    "Schwarzschild spacetime",
+    "effective-one-body",
+    "post-Minkowskian"
+  ],
+  "keywords_zh": [
+    "自作用力",
+    "双曲相遇",
+    "散射角",
+    "Teukolsky方程",
+    "Hertz势",
+    "Schwarzschild时空",
+    "有效单体",
+    "后闵可夫斯基"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-19T15:08:52.338740Z"
+}

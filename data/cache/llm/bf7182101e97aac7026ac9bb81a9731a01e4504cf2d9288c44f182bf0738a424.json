@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 8,
+    "methodological_rigor": 15,
+    "novelty": 10,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 54,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文将 IllustrisTNG 模拟、核心冲刷半解析模型与 logistic 回归结合，估计局部核星系中超大质量双黑洞的存在概率，并明确讨论其对脉冲星计时阵列波段的贡献，属于 PTA 主题下的天体物理应用研究；问题清晰、方法链条完整、有可用于观测筛选的结论，但理论深度有限，且纯模拟与半解析建模带来一定外推不确定性。",
+  "title_zh": "局域核星系中超大质量双黑洞的几率估计",
+  "abstract_zh": "超大质量双黑洞（SMBHBs）预期是大质量星系并合的产物，但在邻近星系中识别双黑洞仍然具有挑战性。我们将 IllustrisTNG 中模拟的大质量星系组装历史与半解析的核心冲刷模型相结合，把可观测的核星系性质与在 z=0 时宿主束缚 SMBHB 的概率联系起来。我们(i)使用由观测驱动的星系恒星质量函数构造核星系族群，(ii)通过动力学摩擦、恒星硬化和引力波辐射来建模双黑洞演化，(iii)使用五个可观测预测变量进行 logistic 回归：恒星质量亏损、恒星质量、中心密度、中心速度弥散和有效半径。所得模型在模拟系统上表现良好，达到伪-$R^2$ 为 $0.51\\pm0.03$、准确率 $0.95\\pm0.01$、精确率 $0.92\\pm0.03$ 和召回率 $0.82\\pm0.04$。未并合的双黑洞通常较为紧凑，间距峰值接近 0.3 pc，但只有 $\\sim0.3\\%$ 在脉冲星计时阵列波段辐射。将模型应用于观测到的核星系，我们识别出八个更可能而非不可能宿主 SMBHBs 的邻近星系。在这八个宿主候选体中，我们指出 Messier 86（NGC 4406）是一个尤为可能的例子，它此前也曾通过独立手段被类似地识别，因此值得未来后续观测。",
+  "keywords_en": [
+    "supermassive black hole binaries",
+    "galaxy mergers",
+    "core galaxies",
+    "pulsar timing array",
+    "IllustrisTNG",
+    "semi-analytic modeling",
+    "logistic regression"
+  ],
+  "keywords_zh": [
+    "超大质量双黑洞",
+    "星系并合",
+    "核星系",
+    "脉冲星计时阵列",
+    "IllustrisTNG",
+    "半解析建模",
+    "logistic 回归"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-19T15:09:15.825158Z"
+}

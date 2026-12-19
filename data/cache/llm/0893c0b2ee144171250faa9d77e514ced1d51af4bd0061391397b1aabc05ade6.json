@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": false,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 10,
+    "methodological_rigor": 12,
+    "novelty": 8,
+    "clarity": 8,
+    "metadata_quality": 5,
+    "community_signal": 0,
+    "other": 3
+  },
+  "total_score": 46,
+  "reject_reason_zh": "该文虽在候选主题中被标记为广义相对论基础，但其内容属于量子计算与因果结构的过程矩阵模型，聚焦计算复杂性（NP、BQP、唯一汇点定向），并非关于引力理论、时空基础或度规-仿射/帕拉蒂尼/修改引力的研究。与索引的引力主题不相关。",
+  "selection_reason_zh": "主题不匹配：因果结构在此指量子运算的无定序过程矩阵，属于量子计算复杂性，而非引力或时空基础。",
+  "title_zh": "不确定因果结构下可以计算什么？",
+  "abstract_zh": "当操作不必遵循确定的因果顺序时，量子计算会变得更强大吗？我们在Oreshkov等人（Nature Communications, 2012）的过程矩阵形式体系中研究这一问题，该形式体系允许量子操作在没有固定全局顺序的情况下连接。在计算模型中，量子电路简洁地描述一个过程矩阵，算法可以访问其生成的通道，计算成本由生成电路的大小衡量。我们在两种情形下给出了多项式时间算法。第一，一般的过程矩阵计算足以求解$\\textbf{NP}$中的每一个问题。我们算法所使用的有效过程满足Araújo等人（Quantum, 2017）的纯化公设，并且其生成的通道是幺正的，尽管其生成电路不是。第二，在要求过程矩阵本身为纯的情况下，我们给出了唯一汇点定向的多项式时间算法，这是一个刻画优化中若干长期存在的计算问题的通用问题。我们的幺正生成器被显式且高效地构造出来。假设唯一汇点定向没有量子多项式时间算法，我们的结果表明，在过程矩阵形式体系内，不确定因果序可以提供超出$\\textbf{BQP}$的计算能力，即使在保持幺正性的情况下也是如此。",
+  "keywords_en": [
+    "indefinite causal order",
+    "process matrix formalism",
+    "quantum computational complexity",
+    "unique-sink orientation",
+    "NP",
+    "BQP"
+  ],
+  "keywords_zh": [
+    "不确定因果序",
+    "过程矩阵形式体系",
+    "量子计算复杂性",
+    "唯一汇点定向",
+    "NP",
+    "BQP"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-19T15:08:00.277716Z"
+}

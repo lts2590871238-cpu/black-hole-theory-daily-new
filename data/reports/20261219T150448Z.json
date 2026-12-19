@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-19T15:04:48.814202Z",
+  "completed_at": "2026-12-19T15:09:41.052712Z",
+  "status": "degraded",
+  "fetched_arxiv": 1296,
+  "fetched_inspire": 1502,
+  "normalized": 2798,
+  "deduplicated": 2348,
+  "candidates": 348,
+  "selected": 51,
+  "new_selected": 0,
+  "pending_candidates": 244,
+  "review_queue": 191,
+  "rejected": 2002,
+  "llm_calls": 55,
+  "cached_decisions": 0,
+  "errors": [
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符",
+    "arxiv:2610.40781: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 415 个非空白字符",
+    "arxiv:2610.40548: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 1 column 1380 [type=json_invalid, input_value='{\"relevant\": true, \"prim...anslation_warning\": \"\"}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid",
+    "arxiv:2609.17436: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 1 column 1758 [type=json_invalid, input_value='{\"relevant\":false,\"prima...ranslation_warning\":\"\"}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid",
+    "arxiv:2505.17220: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 460 个非空白字符"
+  ]
+}

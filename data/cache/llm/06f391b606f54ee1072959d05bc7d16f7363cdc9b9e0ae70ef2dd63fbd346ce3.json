@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 15,
+    "novelty": 12,
+    "clarity": 9,
+    "metadata_quality": 7,
+    "community_signal": 2,
+    "other": 7
+  },
+  "total_score": 64,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文提出针对脉冲星计时阵数据的快速、可扩展贝叶斯推断框架，属于pta主题；方法具有明确的技术创新（坐标变换加HMC采样）和可复现的量化基准（约15分钟GPU对比months CPU集群），与索引主题相关且具备较高实用价值。",
+  "title_zh": "一种用于脉冲星计时数据超快引力波分析的新框架",
+  "abstract_zh": "脉冲星计时阵数据分析的计算代价很高，限制了可研究的模型复杂度。随着脉冲星计时数据集及其相应模型规模与复杂度的增长，更快且可扩展的推断方法至关重要。在本文中，我们通过在傅里叶系数空间中采样而非对其进行解析边缘化，来加速脉冲星计时分析。此前研究表明，傅里叶空间会诱导复杂的、高维的后验几何，通常难以从中采样。我们表明，在适当的坐标变换下，傅里叶系数近似服从标准正态分布，并可使用哈密顿蒙特卡洛方案高效采样。在该坐标变换下，对于规模和复杂度与NANOGrav 15年发布数据相当的数据集，新方法可在NVIDIA GeForce RTX 3090 GPU上约15分钟内，为包括脉冲星间相关、随机信号和确定性信号在内的一系列模型生成收敛的后验分布。相比之下，传统的脉冲星计时分析软件\\texttt{ENTERPRISE}在CPU集群上需要数月的计算，才能分析相同联合随机与确定性模型下的可比数据集。",
+  "keywords_en": [
+    "pulsar timing array",
+    "gravitational waves",
+    "Hamiltonian Monte Carlo",
+    "Bayesian inference",
+    "Fourier coefficients",
+    "NANOGrav",
+    "GPU acceleration"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵",
+    "引力波",
+    "哈密顿蒙特卡洛",
+    "贝叶斯推断",
+    "傅里叶系数",
+    "NANOGrav",
+    "GPU加速"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-19T15:08:08.817480Z"
+}
