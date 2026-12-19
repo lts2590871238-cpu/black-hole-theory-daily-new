@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.29371",
+    "arxiv_id": "2612.29371",
+    "arxiv_version": null,
+    "inspire_id": "3244625",
+    "doi": null,
+    "title_en": "The Thermodynamic Value of Prediction with Quantum Memory",
+    "abstract_en": "The second law of thermodynamics links a classical agent's predictive information to its ability to extract work. To investigate this connection in the quantum regime, we model the agent as a transducer that sequentially processes correlated quantum systems and can retain quantum information in memory. For transducers that thermalize their outputs, we show that, in units of $k_{\\mathrm{B}}T$, the gain in mean work value over optimal memoryless processing equals the quantum predictive information retained in memory, while the gap to the quantum optimum equals the quantum predictive information lost. The mean work value, given by the time-averaged decrease in nonequilibrium free energy, admits two operational interpretations involving learning followed by a single work-extraction step and sequential work extraction from parallel source-transducer pairs. For a source encoding a symmetric binary Markov chain in nonorthogonal pure qubit states, we analytically derive the optimal mean work value achievable with classical memory. This optimum is attained by an adaptive Bayesian strategy that maximizes predictive information about the next input at each step. We also find that one bit of classical memory suffices to attain this optimum. Finally, we show that delaying the measurements of this one-bit strategy by a single step allows a one-qubit transducer to outperform every finite classical-memory transducer, even though the source's temporal correlations arise entirely from classical dynamics.",
+    "authors": [
+      "Gerhold, Franz",
+      "Fiderer, Lukas J."
+    ],
+    "categories": [],
+    "submitted_at": "2026-12-17T00:00:00Z",
+    "updated_at": "2026-12-19T06:26:12.237133Z",
+    "document_types": [
+      "article"
+    ],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
+    "abs_url": null,
+    "pdf_url": null,
+    "inspire_url": "https://inspirehep.net/literature/3244625",
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "inspire",
+        "record_id": "3244625",
+        "fetched_at": "2026-12-19T13:06:42.033762Z",
+        "url": "https://inspirehep.net/literature/3244625"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "black_hole_thermodynamics"
+    ],
+    "high_weight_hits": [],
+    "medium_weight_hits": [
+      "free energy",
+      "second law"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 20
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "black_hole_thermodynamics",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 17,
+      "methodological_rigor": 15,
+      "novelty": 13,
+      "clarity": 8,
+      "metadata_quality": 5,
+      "community_signal": 0,
+      "other": 7
+    },
+    "total_score": 65,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "论文讨论量子记忆代理的热力学第二定律、非平衡自由能与序贯功提取，并提供解析最优策略与经典-量子记忆比较；虽与黑洞热力学的直接关联有限，但热力学第二定律与自由能框架相关，值得进一步阅读。",
+    "title_zh": "用量子记忆预测的热力学价值",
+    "abstract_zh": "热力学第二定律将经典主体的预测信息与其提取功的能力联系起来。为研究量子情形下的这一联系，我们将主体建模为一个换能器，它依次处理具有关联的量子系统，并可在记忆中保留量子信息。对于使输出热化的换能器，我们表明，以 $k_{\\mathrm{B}}T$ 为单位，平均功价值相对于最优无记忆处理的增益等于记忆中保留的量子预测信息，而相对于量子最优值的差距等于丢失的量子预测信息。平均功价值由非平衡自由能的时间平均下降给出，并具有两种操作解释：其一是学习后接单次功提取步骤，其二是从并行的源-换能器对中顺序提取功。对于以非正交纯量子比特态编码对称二元马尔可夫链的源，我们解析推导了经典记忆所能达到的最优平均功价值。该最优值由一种自适应贝叶斯策略达到，该策略在每一步最大化关于下一输入的信息预测。我们还发现，一位经典记忆足以达到该最优值。最后，我们表明，将这一位策略的测量延迟一步，可使单量子比特换能器超越所有有限经典记忆换能器，尽管该源的时序关联完全来自经典动力学。",
+    "keywords_en": [
+      "quantum thermodynamics",
+      "predictive information",
+      "quantum memory",
+      "work extraction",
+      "nonequilibrium free energy",
+      "transducer",
+      "Markov chain",
+      "Bayesian strategy"
+    ],
+    "keywords_zh": [
+      "量子热力学",
+      "预测信息",
+      "量子记忆",
+      "功提取",
+      "非平衡自由能",
+      "换能器",
+      "马尔可夫链",
+      "贝叶斯策略"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-18T07:16:17.636559Z"
+  },
+  "published_at": "2026-12-19T13:09:34.926430Z"
+}
