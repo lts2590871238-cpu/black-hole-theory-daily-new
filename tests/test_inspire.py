@@ -141,3 +141,39 @@ def test_inspire_keeps_earlier_pages_after_timeout(settings) -> None:
     records, pages = client.fetch(datetime(2026, 7, 10, tzinfo=UTC))
     assert len(records) == len(pages) == 1
     assert any("incomplete" in warning for warning in client.warnings)
+
+
+def test_saturated_inspire_query_splits_date_ranges(settings, monkeypatch) -> None:
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return datetime(2026, 7, 12, tzinfo=UTC)
+
+    monkeypatch.setattr("theory_daily.fetch_inspire.datetime", Clock)
+
+    class SplitSession:
+        def __init__(self):
+            self.queries = []
+
+        def get(self, *_args, **kwargs):
+            query = kwargs["params"]["q"]
+            self.queries.append(query)
+            if query == "de 2026-07-11->2026-07-12":
+                return Response(200, {"hits": {"hits": [_hit()], "total": 2}})
+            if query == "de 2026-07-11":
+                return Response(200, {"hits": {"hits": [_hit()], "total": 1}})
+            second = _hit()
+            second["id"] = "second"
+            second["metadata"]["earliest_date"] = "2026-07-12"
+            return Response(200, {"hits": {"hits": [second], "total": 1}})
+
+    settings.pipeline.inspire_page_size = 1
+    settings.pipeline.max_inspire_pages = 1
+    session = SplitSession()
+    client = InspireClient(
+        settings, session=session, sleeper=lambda _: None  # type: ignore[arg-type]
+    )
+    records, _ = client.fetch(datetime(2026, 7, 11, tzinfo=UTC))
+    assert {item.inspire_id for item in records} == {"12345", "second"}
+    assert len(session.queries) == 3
+    assert client.warnings == []

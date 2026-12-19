@@ -64,6 +64,17 @@ def validate_dist(dist: Path, *, expected_base_url: str | None = None) -> list[s
         except json.JSONDecodeError as exc:
             errors.append(f"invalid papers.json: {exc}")
 
+    # Check XML syntax even when called without a configured base URL.
+    feed_path = dist / "feed.xml"
+    feed = None
+    if feed_path.is_file():
+        try:
+            feed = ET.parse(feed_path).getroot()
+            if feed.tag != "{http://www.w3.org/2005/Atom}feed":
+                errors.append("invalid Atom feed root")
+        except ET.ParseError as exc:
+            errors.append(f"invalid Atom feed XML: {exc}")
+
     if expected_base_url:
         base_url = expected_base_url.rstrip("/")
         repo = os.getenv("GITHUB_REPOSITORY", "")
@@ -76,17 +87,12 @@ def validate_dist(dist: Path, *, expected_base_url: str | None = None) -> list[s
                 )
         if "example." in base_url:
             errors.append("site URL still points to an example domain")
-        feed_path = dist / "feed.xml"
-        if feed_path.is_file():
-            try:
-                feed = ET.parse(feed_path).getroot()
-                namespace = "{http://www.w3.org/2005/Atom}"
-                if feed.findtext(f"{namespace}id") != base_url:
-                    errors.append("Atom feed has an incorrect site ID")
-                self_link = feed.find(f"{namespace}link[@rel='self']")
-                if self_link is None or self_link.get("href") != f"{base_url}/feed.xml":
-                    errors.append("Atom feed has an incorrect self URL")
-            except ET.ParseError as exc:
-                errors.append(f"invalid Atom feed XML: {exc}")
+        if feed is not None:
+            namespace = "{http://www.w3.org/2005/Atom}"
+            if feed.findtext(f"{namespace}id") != base_url:
+                errors.append("Atom feed has an incorrect site ID")
+            self_link = feed.find(f"{namespace}link[@rel='self']")
+            if self_link is None or self_link.get("href") != f"{base_url}/feed.xml":
+                errors.append("Atom feed has an incorrect self URL")
 
     return errors

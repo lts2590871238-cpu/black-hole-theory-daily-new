@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import logging
+import re
 import shutil
 from collections import defaultdict
 from datetime import UTC, date, datetime, tzinfo
@@ -17,6 +19,14 @@ from theory_daily.config import Settings, TopicsConfig
 from theory_daily.models import PaperCollection, PublishedPaper
 from theory_daily.retention import archive_cutoff_date, read_published
 from theory_daily.storage import write_json
+
+LOGGER = logging.getLogger(__name__)
+# ElementTree escapes markup but does not reject forbidden XML 1.0 characters.
+_INVALID_XML = re.compile(r"[^\x09\x0A\x0D\x20-\uD7FF\uE000-\uFFFD\U00010000-\U0010FFFF]")
+
+
+def _xml_text(value: str) -> str:
+    return _INVALID_XML.sub("\uFFFD", value)
 
 
 def _timezone(value: str) -> tzinfo:
@@ -43,7 +53,7 @@ def _environment(root: Path, timezone: str) -> Environment:
 
 def _write(path: Path, content: str) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(content, encoding="utf-8")
+    path.write_text(_xml_text(content), encoding="utf-8")
 
 
 def _feed(settings: Settings, papers: list[PublishedPaper], generated: datetime) -> str:
@@ -65,6 +75,18 @@ def _feed(settings: Settings, papers: list[PublishedPaper], generated: datetime)
         for author_name in paper.authors:
             author = ET.SubElement(entry, "author")
             ET.SubElement(author, "name").text = author_name
+    # Sanitize every text node and attribute, including legacy records and
+    # future fields. Keep original metadata in papers.json and the archive.
+    for element in feed.iter():
+        before = element.text
+        if before is not None:
+            element.text = _xml_text(before)
+            if before != element.text:
+                LOGGER.warning("Replaced invalid XML character(s) in Atom %s", element.tag)
+        if element.tail is not None:
+            element.tail = _xml_text(element.tail)
+        for name, value in element.attrib.items():
+            element.set(name, _xml_text(value))
     return ET.tostring(feed, encoding="unicode", xml_declaration=True)
 
 
@@ -143,7 +165,9 @@ def build_site(
     return output
 
 
-def load_published_papers(root: Path) -> list[PublishedPaper]:
+def load_published_papers(
+    root: Path, *, errors: list[str] | None = None
+) -> list[PublishedPaper]:
     papers: list[PublishedPaper] = []
     folder = root / "data" / "papers"
     records: dict[str, Path] = {}
@@ -152,5 +176,18 @@ def load_published_papers(root: Path) -> list[PublishedPaper]:
     for path in sorted(folder.glob("*.json")):
         records[path.name] = path
     for path in records.values():
-        papers.append(read_published(path))
+        try:
+            papers.append(read_published(path))
+        except (OSError, ValueError, EOFError) as exc:
+            if errors is None:
+                raise
+            message = f"Unreadable historical paper {path.name}; retained on disk: {exc}"
+            errors.append(message)
+            LOGGER.warning(message)
+            backup = path.with_name(path.name + ".gz")
+            if path.suffix == ".json" and backup.is_file():
+                try:
+                    papers.append(read_published(backup))
+                except (OSError, ValueError, EOFError) as backup_exc:
+                    errors.append(f"Unreadable backup {backup.name}: {backup_exc}")
     return papers

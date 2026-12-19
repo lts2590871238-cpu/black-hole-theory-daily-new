@@ -35,14 +35,22 @@ def _text(entry: object, name: str, default: str = "") -> str:
 
 
 def parse_atom(content: bytes | str) -> list[RawArxivRecord]:
+    records, _ = _parse_atom_page(content)
+    return records
+
+
+def _parse_atom_page(content: bytes | str) -> tuple[list[RawArxivRecord], int]:
     feed = feedparser.parse(content)
-    if feed.bozo and not feed.entries:
-        raise ValueError(f"invalid arXiv Atom response: {feed.bozo_exception}")
+    if not feed.version.startswith("atom") or feed.bozo:
+        error = getattr(feed, "bozo_exception", "not an Atom feed")
+        raise ValueError(f"invalid arXiv Atom response: {error}")
     records: list[RawArxivRecord] = []
     for entry in feed.entries:
         try:
             entry_id = _text(entry, "id")
-            identifier = entry_id.rsplit("/", 1)[-1]
+            identifier = entry_id.split("/abs/", 1)[-1]
+            if not identifier or "/" not in entry_id:
+                raise ValueError("missing arXiv identifier")
             version_match = _VERSION.search(identifier)
             version = int(version_match.group("version")) if version_match else 1
             categories = [tag.term for tag in getattr(entry, "tags", []) if tag.term]
@@ -79,7 +87,7 @@ def parse_atom(content: bytes | str) -> list[RawArxivRecord]:
             )
         except (AttributeError, KeyError, TypeError, ValueError) as exc:
             LOGGER.warning("Skipping malformed arXiv entry: %s", exc)
-    return records
+    return records, len(feed.entries)
 
 
 class ArxivClient:
@@ -102,24 +110,23 @@ class ArxivClient:
         self, topics: TopicsConfig, since: datetime
     ) -> tuple[list[RawArxivRecord], list[bytes]]:
         self.warnings.clear()
-        category_query = " OR ".join(f"cat:{category}" for category in topics.allowed_categories)
-        # Preserve the original category-wide feed and supplement it with targeted
-        # searches so niche gravity papers are not lost behind the global page cap.
-        queries = [f"({category_query})"] + [
-            f"({category_query}) AND ({focus})" for focus in topics.arxiv_focus_queries
-        ]
+        # If the combined query hits its page budget, split it into smaller
+        # category groups rather than repeating the identical truncated query.
+        queries: list[tuple[list[str], str | None]] = [(topics.allowed_categories, None)]
+        queries.extend((topics.allowed_categories, focus) for focus in topics.arxiv_focus_queries)
         collected: dict[str, RawArxivRecord] = {}
         raw_pages: list[bytes] = []
         page_size = self.settings.pipeline.arxiv_page_size
-        for query_index, search_query in enumerate(queries):
-            # Focused searches usually cover a small number of records; bound
-            # their cost without changing the existing category-wide pagination.
-            max_pages = (
-                self.settings.pipeline.arxiv_max_pages
-                if query_index == 0
-                else min(3, self.settings.pipeline.arxiv_max_pages)
-            )
+        for query_index, (categories, focus) in enumerate(queries):
+            category_query = " OR ".join(f"cat:{category}" for category in categories)
+            search_query = f"({category_query})"
+            if focus:
+                search_query += f" AND ({focus})"
+            max_pages = self.settings.pipeline.arxiv_max_pages
             for page in range(max_pages):
+                if len(raw_pages) >= 100:
+                    self.warnings.append("arXiv total page budget reached; retry next run")
+                    return list(collected.values()), raw_pages
                 params: dict[str, str | int] = {
                     "search_query": search_query,
                     "start": page * page_size,
@@ -134,7 +141,7 @@ class ArxivClient:
                         timeout=(10, self.settings.pipeline.request_timeout_seconds),
                     )
                     response.raise_for_status()
-                    page_records = parse_atom(response.content)
+                    page_records, entry_count = _parse_atom_page(response.content)
                 except (RequestException, ValueError) as exc:
                     if not raw_pages:
                         raise
@@ -153,8 +160,14 @@ class ArxivClient:
                         ), raw_pages
                     break
                 raw_pages.append(response.content)
-                if not page_records:
+                if entry_count == 0:
                     break
+                if len(page_records) < entry_count:
+                    message = (
+                        f"arXiv page contains {entry_count - len(page_records)} invalid entries"
+                    )
+                    self.warnings.append(message)
+                    LOGGER.warning(message)
                 for record in page_records:
                     if record.updated_at < since:
                         continue
@@ -165,11 +178,19 @@ class ArxivClient:
                         > (previous.updated_at, previous.version)
                     ):
                         collected[key] = record
-                reached_cutoff = min(record.updated_at for record in page_records) < since
-                if reached_cutoff or len(page_records) < page_size:
+                reached_cutoff = bool(page_records) and min(
+                    record.updated_at for record in page_records
+                ) < since
+                if reached_cutoff or entry_count < page_size:
                     break
                 if page + 1 < max_pages:
                     self.sleeper(self.settings.pipeline.arxiv_request_interval_seconds)
+                elif len(categories) > 1:
+                    middle = len(categories) // 2
+                    queries.extend([(categories[:middle], focus), (categories[middle:], focus)])
+                    LOGGER.info(
+                        "arXiv query %s saturated; splitting category groups", query_index + 1
+                    )
                 else:
                     message = f"arXiv query {query_index + 1} reached its page limit before cutoff"
                     self.warnings.append(message)

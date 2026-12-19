@@ -165,6 +165,8 @@ class PipelineState(StrictModel):
     last_successful_run: datetime | None = None
     processed_cache_keys: list[str] = Field(default_factory=list)
     latest_site_build: datetime | None = None
+    last_arxiv_fetch: datetime | None = None
+    last_inspire_fetch: datetime | None = None
 
 
 class RunReport(StrictModel):

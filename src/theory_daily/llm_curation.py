@@ -219,7 +219,7 @@ def _decision(
         primary_topic=payload.primary_topic,
         secondary_topics=payload.secondary_topics,
         scores=scores,
-        total_score=payload.total_score,
+        total_score=scores.total,  # derive exactly from validated component scores
         reject_reason_zh=payload.reject_reason_zh,
         selection_reason_zh=payload.selection_reason_zh,
         title_zh=payload.title_zh,
@@ -266,9 +266,14 @@ def curate_with_cache(
     key = cache_key(paper, runtime, settings, config_fingerprint)
     path = root / "data" / "cache" / "llm" / f"{key}.json"
     if path.exists():
-        decision = read_model(path, CurationDecision)
-        validate_translation(paper, decision)
-        return decision, True
+        try:
+            decision = read_model(path, CurationDecision)
+            validate_translation(paper, decision)
+            return decision, True
+        except (OSError, ValueError):
+            # A stale or invalid decision is not a permanent failure. Replace it
+            # only after a fresh model response passes validation.
+            pass
     payload = client.evaluate(paper_payload(paper, result))
     decision = _decision(payload, runtime, settings)
     validate_translation(paper, decision)

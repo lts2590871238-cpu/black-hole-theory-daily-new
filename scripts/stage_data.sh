@@ -15,7 +15,7 @@ if [[ "${1:-}" == "--recovery-only" ]]; then
     exit 0
 fi
 
-for path in data/papers data/cache/llm data/review_queue data/state.json ':(glob)data/reports/*.json'; do
+for path in data/papers data/cache/llm data/cache/terminal data/review_queue data/state.json ':(glob)data/reports/*.json'; do
     if [[ -n "$(git ls-files -- "$path")" || -n "$(git ls-files --others --exclude-standard -- "$path")" ]]; then
         git add -A -- "$path"
     fi

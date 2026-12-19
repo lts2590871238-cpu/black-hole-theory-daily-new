@@ -92,25 +92,42 @@ def _prioritize_candidates(
     ]
 
 
+def _newer(paper: NormalizedPaper, previous: NormalizedPaper) -> bool:
+    if paper.arxiv_version is not None and previous.arxiv_version is not None:
+        if paper.arxiv_version != previous.arxiv_version:
+            return paper.arxiv_version > previous.arxiv_version
+    elif paper.arxiv_version is not None:
+        return True
+    return paper.updated_at > previous.updated_at
+
+
 def _pending_candidate(root: Path, paper: NormalizedPaper) -> bool:
-    """Do not spend the daily model budget on unchanged old results."""
+    """Skip unchanged terminal results; a pending revision remains eligible."""
     filename = _filename(paper.canonical_key)
-    existing = paper_path(root, filename)
-    if existing is None:
-        existing = root / "data" / "review_queue" / filename
-    if not existing.exists():
-        return True
-    try:
-        previous = read_published(existing)
-    except (ValidationError, OSError, ValueError):
-        # Unscored review-queue records are intentionally retried.
-        return True
-    if paper.arxiv_version is not None and (
-        previous.paper.arxiv_version is None
-        or paper.arxiv_version > previous.paper.arxiv_version
-    ):
-        return True
-    return paper.updated_at > previous.paper.updated_at
+    queue = root / "data" / "review_queue" / filename
+    if queue.exists():
+        try:
+            value = json.loads(queue.read_text(encoding="utf-8"))
+            if "queue_reason" in value:
+                queued = NormalizedPaper.model_validate(value["paper"])
+                # A failed item waits before retrying, but a new version bypasses delay.
+                retry_after = value.get("retry_after")
+                if not _newer(paper, queued) and retry_after:
+                    return datetime.now(UTC) >= datetime.fromisoformat(retry_after)
+                return True
+        except (OSError, ValueError, TypeError, KeyError):
+            return True
+    terminal = root / "data" / "cache" / "terminal" / filename
+    for existing in (paper_path(root, filename), queue, terminal):
+        if existing is None or not existing.exists():
+            continue
+        try:
+            previous = read_published(existing)
+        except (ValidationError, OSError, ValueError, EOFError):
+            continue
+        if not _newer(paper, previous.paper):
+            return False
+    return True
 
 
 def _load_pending_queue(root: Path, report: RunReport) -> list[NormalizedPaper]:
@@ -126,16 +143,49 @@ def _load_pending_queue(root: Path, report: RunReport) -> list[NormalizedPaper]:
 
 
 def _queue_pending(
-    root: Path, paper: NormalizedPaper, result: FilterResult, reason: str
+    root: Path, paper: NormalizedPaper, result: FilterResult, reason: str,
+    *, failed: bool = False,
 ) -> None:
+    path = root / "data" / "review_queue" / _filename(paper.canonical_key)
+    attempts = 0
+    retry_after = None
+    if path.exists():
+        try:
+            old = json.loads(path.read_text(encoding="utf-8"))
+            if "queue_reason" in old and not _newer(
+                paper, NormalizedPaper.model_validate(old["paper"])
+            ):
+                attempts = int(old.get("attempts", 0))
+                retry_after = old.get("retry_after")
+        except (OSError, ValueError, TypeError, KeyError):
+            pass
+    if failed:
+        attempts += 1
+        # Bounded exponential cooldown: one permanently hard abstract cannot
+        # block all fresh papers, but it is never silently discarded.
+        delay = timedelta(hours=min(24, 2**min(attempts, 5)))
+        retry_after = (datetime.now(UTC) + delay).isoformat()
     write_json(
-        root / "data" / "review_queue" / _filename(paper.canonical_key),
+        path,
         {
             "paper": paper.model_dump(mode="json"),
             "filter_result": result.model_dump(mode="json"),
             "queue_reason": reason,
+            "attempts": attempts,
+            "retry_after": retry_after,
         },
     )
+
+
+def _source_since(
+    started: datetime, days: int, checkpoint: datetime | None, report: RunReport
+) -> datetime:
+    rolling = started - timedelta(days=days)
+    since = min(rolling, checkpoint - timedelta(hours=6)) if checkpoint else rolling
+    oldest = started - timedelta(days=max(days, 30))
+    if since < oldest:
+        report.errors.append("Incomplete-source recovery window exceeds 30 days; bounded fetch")
+    return max(since, oldest)
 
 
 def update(
@@ -160,25 +210,23 @@ def update(
     report = RunReport(started_at=started)
     state = load_state(root)
     days = since_days or settings.pipeline.since_days
-    rolling_since = started - timedelta(days=days)
-    if state.last_successful_run:
-        since = min(rolling_since, state.last_successful_run - timedelta(hours=6))
-    else:
-        since = rolling_since
-    # Keep recovery bounded after a long source outage or repeated page limits.
-    # An unresolved queue is independent of this time window.
-    oldest_supported = started - timedelta(days=max(days, 30))
-    if since < oldest_supported:
-        report.errors.append("Incomplete-source recovery window exceeds 30 days; bounded fetch")
-        since = oldest_supported
+    arxiv_since = _source_since(
+        started, days, state.last_arxiv_fetch or state.last_successful_run, report
+    )
+    inspire_since = _source_since(
+        started, days, state.last_inspire_fetch or state.last_successful_run, report
+    )
+    arxiv_complete = inspire_complete = False
+    candidates: list[tuple[NormalizedPaper, FilterResult]] = []
     try:
         available_sources = 0
         arxiv_records: list[RawArxivRecord] = []
         try:
             arxiv_client = ArxivClient(settings)
-            arxiv_records, arxiv_raw_pages = arxiv_client.fetch(topics, since)
+            arxiv_records, arxiv_raw_pages = arxiv_client.fetch(topics, arxiv_since)
             report.errors.extend(arxiv_client.warnings)
             save_raw_responses(root, arxiv_raw_pages, started)
+            arxiv_complete = not arxiv_client.warnings
             report.fetched_arxiv = len(arxiv_records)
             available_sources += 1
         except Exception as exc:  # source degradation is intentional
@@ -189,9 +237,10 @@ def update(
         inspire_records: list[RawInspireRecord] = []
         try:
             inspire_client = InspireClient(settings)
-            inspire_records, inspire_pages = inspire_client.fetch(since)
+            inspire_records, inspire_pages = inspire_client.fetch(inspire_since)
             report.errors.extend(inspire_client.warnings)
             save_raw_pages(root, inspire_pages, started)
+            inspire_complete = not inspire_client.warnings
             report.fetched_inspire = len(inspire_records)
             available_sources += 1
         except Exception as exc:  # source degradation is intentional
@@ -242,13 +291,19 @@ def update(
             shutil.rmtree(rejected_dir)
         rejected_dir.mkdir(parents=True, exist_ok=True)
 
-        candidates = []
         for paper in merged:
             result = filter_paper(paper, topics, settings)
             if result.passed:
                 candidates.append((paper, result))
                 continue
             report.rejected += 1
+            pending = root / "data" / "review_queue" / _filename(paper.canonical_key)
+            if pending.exists():
+                try:
+                    if "queue_reason" in json.loads(pending.read_text(encoding="utf-8")):
+                        pending.unlink()
+                except (OSError, ValueError, EOFError):
+                    pass
             write_json(
                 root / "data" / "rejected" / _filename(paper.canonical_key),
                 {
@@ -273,7 +328,7 @@ def update(
             except Exception as exc:
                 failures += 1
                 report.errors.append(f"{paper.canonical_key}: 评分或翻译失败：{exc}")
-                _queue_pending(root, paper, result, "评分或翻译失败；后续自动重试")
+                _queue_pending(root, paper, result, "评分或翻译失败；后续自动重试", failed=True)
                 report.review_queue += 1
                 continue
             if cached:
@@ -282,7 +337,12 @@ def update(
                 report.llm_calls += 1
             filename = _filename(paper.canonical_key)
             current = paper_path(root, filename)
-            first_published = read_published(current).published_at if current else datetime.now(UTC)
+            first_published = datetime.now(UTC)
+            if current:
+                try:
+                    first_published = read_published(current).published_at
+                except (OSError, ValueError, EOFError):
+                    report.errors.append(f"Repairing unreadable paper {filename} from source")
             published = PublishedPaper(
                 paper=paper,
                 filter_result=result,
@@ -302,29 +362,36 @@ def update(
                 report.review_queue += 1
             else:
                 write_json(root / "data" / "rejected" / filename, published)
+                write_json(root / "data" / "cache" / "terminal" / filename, published)
                 (root / "data" / "review_queue" / filename).unlink(missing_ok=True)
                 report.rejected += 1
 
         for paper, result in candidates[runtime.max_llm_papers :]:
             report.review_queue += 1
             _queue_pending(root, paper, result, "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理")
-        if candidates and failures == min(len(candidates), runtime.max_llm_papers):
-            raise RuntimeError("本次所有模型评分均失败；为保护上一版站点，本次不构建或部署")
-
+        papers = load_published_papers(root, errors=report.errors)
+        if candidates and failures == min(len(candidates), runtime.max_llm_papers) and not papers:
+            raise RuntimeError("本次所有模型评分均失败且没有可发布的历史数据")
+        # Keep valid published history accessible during per-paper / provider failures.
+        # A fresh build is explicitly degraded, never presented as a complete refresh.
+        maintain_retention(root, started, errors=report.errors)
         staging = root / "work" / "dist-staging"
         report.status = "degraded" if report.errors else "success"
         build_site(
-            root, load_published_papers(root), settings, topics,
+            root, papers, settings, topics,
             output=staging, update_status=report.status,
         )
         validation_errors = validate_dist(staging, expected_base_url=settings.site.base_url)
         if validation_errors:
             raise RuntimeError("静态输出验证失败：" + "; ".join(validation_errors))
         _publish_staging(root, staging)
-        maintain_retention(root, started)
         completed = datetime.now(UTC)
         # The rolling overlap remains active even if a source was incomplete.
         # Do not misrepresent a degraded run as a fully successful checkpoint.
+        if arxiv_complete:
+            state.last_arxiv_fetch = started
+        if inspire_complete:
+            state.last_inspire_fetch = started
         if not report.errors:
             state.last_successful_run = completed
         state.latest_site_build = completed
@@ -334,6 +401,13 @@ def update(
         write_json(root / "data" / "reports" / f"{started:%Y%m%dT%H%M%SZ}.json", report)
         return report
     except Exception as exc:
+        # The failed-run Git recovery deliberately does not publish changed papers.
+        # Preserve their original inputs as pending work even if no longer fetched.
+        for paper, result in candidates:
+            try:
+                _queue_pending(root, paper, result, "发布失败；保留候选等待重试")
+            except (OSError, ValueError, EOFError) as queue_exc:
+                report.errors.append(f"Could not preserve {paper.canonical_key}: {queue_exc}")
         report.completed_at = datetime.now(UTC)
         report.status = "failed"
         report.errors.append(str(exc))

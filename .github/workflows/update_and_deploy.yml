@@ -61,10 +61,6 @@ jobs:
         if: github.event_name == 'push'
         run: python -m theory_daily.cli validate
 
-      - name: Build publishable history for pushes
-        if: github.event_name == 'push'
-        run: python -m theory_daily.cli build
-
       - name: Run official daily update
         id: daily_update
         env:

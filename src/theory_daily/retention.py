@@ -64,6 +64,7 @@ def maintain_retention(
     *,
     days: int = ARCHIVE_AFTER_DAYS,
     timezone: str = "Asia/Shanghai",
+    errors: list[str] | None = None,
 ) -> None:
     """Prune old fetch snapshots and compress old papers by local calendar date."""
     cutoff = archive_cutoff_date(now, days=days, timezone=timezone)
@@ -89,6 +90,11 @@ def maintain_retention(
     published = root / "data" / "papers"
     if published.exists():
         for path in published.glob("*.json"):
-            paper = read_published(path)
-            if paper.paper.submitted_at.astimezone(local_zone).date() < cutoff:
-                _compress(path)
+            try:
+                paper = read_published(path)
+                if paper.paper.submitted_at.astimezone(local_zone).date() < cutoff:
+                    _compress(path)
+            except (OSError, ValueError, EOFError) as exc:
+                if errors is None:
+                    raise
+                errors.append(f"Retention skipped {path.name}; original retained: {exc}")

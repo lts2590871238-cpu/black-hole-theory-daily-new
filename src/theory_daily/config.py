@@ -80,7 +80,7 @@ class RuntimeConfig(BaseModel):
     provider: Literal["openai", "deepseek"]
     model: str
     reasoning_effort: str
-    max_llm_papers: int
+    max_llm_papers: int = Field(ge=1)
     api_key_env: str
     base_url: str | None = None
 

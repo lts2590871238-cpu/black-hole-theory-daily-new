@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 
-from theory_daily.models import NormalizedPaper
+from theory_daily.models import NormalizedPaper, SourceProvenance
 from theory_daily.normalize import normalize_doi, normalized_title
 
 
@@ -25,10 +25,24 @@ class _DisjointSet:
 
 
 def _merge(group: list[NormalizedPaper]) -> NormalizedPaper:
-    arxiv = next((paper for paper in group if paper.abs_url is not None), None)
-    inspire = next((paper for paper in group if paper.inspire_id is not None), None)
-    base = (arxiv or group[0]).model_copy(deep=True)
-    base.source_provenance = [item for paper in group for item in paper.source_provenance]
+    arxiv = max(
+        (paper for paper in group if paper.abs_url is not None),
+        key=lambda paper: (paper.arxiv_version or 0, paper.updated_at),
+        default=None,
+    )
+    inspire = max(
+        (paper for paper in group if paper.inspire_id is not None),
+        key=lambda paper: paper.updated_at,
+        default=None,
+    )
+    base = (arxiv or max(group, key=lambda paper: paper.updated_at)).model_copy(deep=True)
+    provenance: dict[tuple[str, str], SourceProvenance] = {}
+    for paper in group:
+        for item in paper.source_provenance:
+            key = (item.source, item.record_id)
+            if key not in provenance or item.fetched_at > provenance[key].fetched_at:
+                provenance[key] = item
+    base.source_provenance = list(provenance.values())
     if arxiv:
         base.abstract_en = arxiv.abstract_en
         base.title_en = arxiv.title_en
@@ -65,7 +79,9 @@ def deduplicate(papers: list[NormalizedPaper]) -> list[NormalizedPaper]:
         doi = normalize_doi(paper.doi)
         if doi:
             keys.append(("doi", doi))
-        keys.append(("title", normalized_title(paper.title_en)))
+        title = normalized_title(paper.title_en)
+        if title:
+            keys.append(("title", title))
         for key in keys:
             previous = indexes.get(key)
             if previous is not None:

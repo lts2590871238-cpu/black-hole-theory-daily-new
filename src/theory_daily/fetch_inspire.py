@@ -3,10 +3,13 @@
 from __future__ import annotations
 
 import logging
+import math
 import re
 import time
 from collections.abc import Callable
-from datetime import UTC, date, datetime
+from contextlib import suppress
+from datetime import UTC, date, datetime, timedelta
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from typing import Any
 
@@ -49,7 +52,10 @@ def parse_inspire_date(value: Any) -> date | None:
     if not text:
         return None
     if _YEAR.fullmatch(text):
-        return date(int(text), 1, 1)
+        try:
+            return date(int(text), 1, 1)
+        except ValueError:
+            return None
     if _YEAR_MONTH.fullmatch(text):
         try:
             return date.fromisoformat(f"{text}-01")
@@ -141,6 +147,7 @@ class InspireClient:
             settings.pipeline.user_agent,
             settings.pipeline.retry_attempts,
             settings.pipeline.backoff_seconds,
+            retry_status=False,  # status retries are handled in _get
         )
         self.sleeper = sleeper
         self.warnings: list[str] = []
@@ -156,78 +163,110 @@ class InspireClient:
                 return response
             if attempt < attempts - 1:
                 retry_after = response.headers.get("Retry-After")
-                delay = (
-                    float(retry_after)
-                    if retry_after
-                    else self.settings.pipeline.backoff_seconds * 2**attempt
-                )
-                self.sleeper(delay)
+                delay = self.settings.pipeline.backoff_seconds * 2**attempt
+                if retry_after:
+                    try:
+                        delay = float(retry_after)
+                    except ValueError:
+                        with suppress(TypeError, ValueError, OverflowError):
+                            retry_at = parsedate_to_datetime(retry_after)
+                            delay = (retry_at - datetime.now(UTC)).total_seconds()
+                # Do not sleep indefinitely. A long Retry-After means back off
+                # until a later scheduled run rather than ignoring the limit.
+                if not math.isfinite(delay) or delay > 60:
+                    response.raise_for_status()
+                self.sleeper(max(0, delay))
         response.raise_for_status()
         raise RuntimeError("unreachable")
 
     def fetch(self, since: datetime) -> tuple[list[RawInspireRecord], list[dict[str, Any]]]:
         self.warnings.clear()
-        records: list[RawInspireRecord] = []
+        records: dict[str, RawInspireRecord] = {}
         pages: list[dict[str, Any]] = []
         cutoff = since.date()
-        for page in range(1, self.settings.pipeline.max_inspire_pages + 1):
-            try:
-                response = self._get(
-                    {
-                        "sort": "mostrecent",
-                        "size": self.settings.pipeline.inspire_page_size,
-                        "page": page,
-                        "fields": (
-                            "titles,abstracts,authors,collaborations,document_type,arxiv_eprints,dois,"
-                            "citation_count,citation_count_without_self_citations,earliest_date,"
-                            "publication_info,documents"
-                        ),
-                    }
-                )
-                payload = response.json()
-                hits = payload["hits"]["hits"]
-                if not isinstance(hits, list):
-                    raise ValueError("INSPIRE hits is not a list")
-            except (RequestException, KeyError, TypeError, ValueError) as exc:
-                if not pages:
-                    raise
-                message = f"INSPIRE page {page} incomplete: {type(exc).__name__}: {exc}"
-                self.warnings.append(message)
-                LOGGER.warning("%s; retaining successful pages", message)
-                break
-            pages.append(payload)
-            if not hits:
-                break
-            old_records = 0
-            for hit in hits:
+        # Bound queries by the actual "earliest date" field. If a range
+        # saturates, divide it into disjoint smaller ranges until it fits.
+        # This avoids fetching only the newest 800 records forever.
+        ranges = [(cutoff, max(cutoff, datetime.now(UTC).date()))]
+        for lower, upper in ranges:
+            query = f"de {lower.isoformat()}->{upper.isoformat()}"
+            if lower == upper:
+                query = f"de {lower.isoformat()}"
+            for page in range(1, self.settings.pipeline.max_inspire_pages + 1):
+                if len(pages) >= 60:
+                    self.warnings.append("INSPIRE total page budget reached; retry next run")
+                    return list(records.values()), pages
                 try:
-                    record = parse_record(hit)
-                except ValidationError as exc:
-                    LOGGER.warning(
-                        "Skipping invalid INSPIRE record id=%s: %s",
-                        hit.get("id", "unknown"),
-                        exc,
+                    response = self._get(
+                        {
+                            "q": query,
+                            "sort": "mostrecent",
+                            "size": self.settings.pipeline.inspire_page_size,
+                            "page": page,
+                            "fields": (
+                                "titles,abstracts,authors,collaborations,document_type,arxiv_eprints,"
+                                "dois,citation_count,citation_count_without_self_citations,"
+                                "earliest_date,publication_info,documents"
+                            ),
+                        }
                     )
-                    continue
-                except (KeyError, TypeError, ValueError) as exc:
-                    LOGGER.warning(
-                        "Skipping malformed INSPIRE record id=%s: %s",
-                        hit.get("id", "unknown"),
-                        exc,
+                    payload = response.json()
+                    hits = payload["hits"]["hits"]
+                    if not isinstance(hits, list):
+                        raise ValueError("INSPIRE hits is not a list")
+                except (RequestException, KeyError, TypeError, ValueError) as exc:
+                    if not pages:
+                        raise
+                    message = (
+                        f"INSPIRE range {query}, page {page} incomplete: "
+                        f"{type(exc).__name__}: {exc}"
                     )
-                    continue
-                if record.earliest_date < cutoff:
-                    old_records += 1
-                    continue
-                records.append(record)
-            # One old hit does not prove that the entire page is old.
-            if old_records == len(hits) or len(hits) < self.settings.pipeline.inspire_page_size:
-                break
-            if page == self.settings.pipeline.max_inspire_pages:
-                message = "INSPIRE reached its page limit before cutoff"
-                self.warnings.append(message)
-                LOGGER.warning(message)
-        return records, pages
+                    self.warnings.append(message)
+                    LOGGER.warning("%s; retaining successful pages", message)
+                    return list(records.values()), pages
+                pages.append(payload)
+                if not hits:
+                    break
+                for hit in hits:
+                    try:
+                        if not isinstance(hit, dict):
+                            raise ValueError("INSPIRE hit is not an object")
+                        record = parse_record(hit)
+                    except (ValidationError, AttributeError, KeyError, TypeError,
+                            ValueError, OverflowError) as exc:
+                        LOGGER.warning("Skipping malformed INSPIRE record: %s", exc)
+                        # Bad source records are isolated; the remaining page is still useful.
+                        continue
+                    if not lower <= record.earliest_date <= upper:
+                        continue
+                    records[record.inspire_id] = record
+                total = payload["hits"].get("total")
+                if isinstance(total, dict):
+                    total = total.get("value")
+                saturated = (
+                    page == self.settings.pipeline.max_inspire_pages
+                    or (
+                        isinstance(total, int)
+                        and total > self.settings.pipeline.max_inspire_pages
+                        * self.settings.pipeline.inspire_page_size
+                    )
+                )
+                if len(hits) < self.settings.pipeline.inspire_page_size or (
+                    isinstance(total, int)
+                    and page * self.settings.pipeline.inspire_page_size >= total
+                ):
+                    break
+                if saturated:
+                    if lower < upper:
+                        midpoint = lower + (upper - lower) // 2
+                        ranges.extend([(lower, midpoint), (midpoint + timedelta(days=1), upper)])
+                        LOGGER.info("INSPIRE range %s saturated; splitting date ranges", query)
+                    else:
+                        message = f"INSPIRE reached its page limit for {query}"
+                        self.warnings.append(message)
+                        LOGGER.warning(message)
+                    break
+        return list(records.values()), pages
 
 
 def save_raw_pages(

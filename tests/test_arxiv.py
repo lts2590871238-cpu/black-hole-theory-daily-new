@@ -151,3 +151,32 @@ def test_focused_search_deduplicates_records(settings, topics) -> None:
         sleeper=lambda _seconds: None,
     ).fetch(topics, datetime(2026, 7, 10, tzinfo=UTC))
     assert len(records) == 1
+
+
+def test_saturated_arxiv_query_splits_categories(settings, topics) -> None:
+    class SplitSession(FocusedSearchSession):
+        def get(self, *_args: object, **kwargs: Any) -> Response:
+            self.calls.append(kwargs["params"])
+            query = kwargs["params"]["search_query"]
+            if " OR " in query:
+                return Response((FIXTURES / "arxiv.xml").read_bytes())
+            return Response(b'<feed xmlns="http://www.w3.org/2005/Atom"></feed>')
+
+    settings.pipeline.arxiv_page_size = 1
+    settings.pipeline.arxiv_max_pages = 1
+    settings.pipeline.arxiv_request_interval_seconds = 0
+    topics.allowed_categories = ["gr-qc", "hep-th"]
+    topics.arxiv_focus_queries = []
+    session = SplitSession()
+    client = ArxivClient(
+        settings, session=session, sleeper=lambda _: None  # type: ignore[arg-type]
+    )
+    records, pages = client.fetch(topics, datetime(2026, 7, 10, tzinfo=UTC))
+    assert len(records) == 1
+    assert len(pages) == 3
+    assert client.warnings == []
+
+
+def test_arxiv_legacy_identifier_retains_category() -> None:
+    fixture = (FIXTURES / "arxiv.xml").read_text().replace("2607.00001v2", "hep-th/9901001v2")
+    assert parse_atom(fixture)[0].arxiv_id == "hep-th/9901001v2"
