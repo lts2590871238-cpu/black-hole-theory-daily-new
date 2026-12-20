@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "arxiv:2609.16383",
@@ -52,8 +53,62 @@
     "reasons": [],
     "deterministic_score": 50
   },
-  "queue_reason": "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理",
-  "attempts": 0,
-  "retry_after": null,
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": false,
+    "primary_topic": "pta",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 14,
+      "methodological_rigor": 10,
+      "novelty": 11,
+      "clarity": 8,
+      "metadata_quality": 5,
+      "community_signal": 0,
+      "other": 3
+    },
+    "total_score": 51,
+    "reject_reason_zh": "该文的主题是粒子物理暗物质模型，仅在预言中提及随机引力波背景并称可由LISA观测；其引力波内容并非脉冲星计时阵列（PTA）研究，也未系统讨论随机引力波背景对PTA观测的影响，因此不属于本索引相关范围。",
+    "selection_reason_zh": "不相关：尽管候选主题标记为pta，但全文核心是SU(3)暗区拓扑缺陷暗物质、质量谱、Boltzmann方程及暗声学振荡，与脉冲星计时阵列研究没有实质关联。",
+    "title_zh": "带暗希格斯三重态的拓扑整数绕数暗物质：稳定性源于$\\pi_2(\\mathrm{SU}(3)/\\mathrm{SO}(3)) = \\mathbb{Z}$",
+    "abstract_zh": "我们提出一个暗物质模型，其中对称性破缺模式SU(3)_dark -> SO(3)_dark x Z_2产生由pi_2(SU(3)/[SO(3) x Z_2]) = Z分类的绝对稳定点状拓扑缺陷。由此产生的暗八重态中最轻的中性成员chi^0，其质量为M(chi^0) = 165.67 GeV，仅通过动力学混合门户（g_f = 10^-3）和引力与标准模型场耦合。一个暗希格斯三重态Delta_dark具有真空期望值v_Delta = 17 GeV和Yukawa耦合y_chi = 0.10，产生树级质量劈裂Delta M(chi^+ - chi^0) = 1.70 GeV，开启衰变chi^+ -> chi^0 + phi^+并确保chi^0是唯一稳定的残余粒子。一个纳入暗数量子数T_dark的扩展Gell-Mann-Okubo质量算符预言三个与尺度无关的质量比，r_21 = M(chi^++)/M(chi^0) = 1.089 +/- 0.005、r_31 = M(Sigma^0_dark)/M(chi^0) = 1.163 +/- 0.006以及r_41 = M(Lambda_dark)/M(chi^0) = 1.260 +/- 0.008，可在FCC-ee上检验。八个包含共湮灭的耦合Boltzmann方程给出在M_0 = 208.67 GeV时的Omega_DM h^2 = 0.120。自相互作用截面满足从矮星系到子弹星系团的所有天体物理限制。该模型预言在f_* = 1.65 mHz的随机引力波背景（LISA，SNR = 8.5）以及在r_DAO = 2.3 +/- 0.4 Mpc的暗声学振荡（SKA）。",
+    "keywords_en": [
+      "dark matter",
+      "topological defects",
+      "dark Higgs triplet",
+      "SU(3) dark sector",
+      "kinetic mixing",
+      "Gell-Mann-Okubo mass relation",
+      "Boltzmann equations",
+      "co-annihilation",
+      "self-interaction cross section",
+      "stochastic gravitational-wave background",
+      "dark acoustic oscillations",
+      "LISA",
+      "SKA",
+      "FCC-ee"
+    ],
+    "keywords_zh": [
+      "暗物质",
+      "拓扑缺陷",
+      "暗希格斯三重态",
+      "SU(3)暗区",
+      "动力学混合",
+      "Gell-Mann-Okubo质量关系",
+      "Boltzmann方程",
+      "共湮灭",
+      "自相互作用截面",
+      "随机引力波背景",
+      "暗声学振荡",
+      "LISA",
+      "SKA",
+      "FCC-ee"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-20T02:02:53.990194Z"
+  },
+  "published_at": "2026-10-08T02:46:52.611921Z"
 }

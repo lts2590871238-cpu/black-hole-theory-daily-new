@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 1,
+    "other": 6
+  },
+  "total_score": 64,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文直接研究(2+1)维全局双曲时空中的因果结构识别，以光线的球面所构成的“天球链接”为出发点，并用纽结不变量方法给出可区分的判据；与广义相对论基础中的因果结构主题高度相关，且兼具理论证明与有限计算验证。",
+  "title_zh": "通过辛 quandles 检测因果性",
+  "abstract_zh": "我们研究辛 quandles 着色是否能揭示由“天球链接”所编码的因果结构，这些链接由通过(2+1)维全局双曲时空的光线空间中两个事件的所有光线的球面形成。测试对象是两个 Hopf 链接的连通和 $H$（因果无关的事件）以及无限族 Allen-Swenberg 链接 $L_n$，Alexander-Conway 多项式无法将后者与 $H$ 区分开。我们使用增强型 quandle 计数多项式，其中每个着色按其颜色生成的子 quandle 的大小加权。对于 16 元辛 quandle $T=(\\mathbb{Z}/4)^2$，我们证明对每个 $n\\ge 1$ 有 $|\\mathrm{Hom}(Q(L_n),T)| = 640 + 96\\cdot 16^n$，而 $|\\mathrm{Hom}(Q(H),T)| = 736$，并确定每个 $L_n$ 的增强多项式。因此，仅普通 quandle 计数不变量就已能将 $H$ 与每个 Allen-Swenberg 链接区分开，并且也能将各个 Allen-Swenberg 链接彼此区分开。对于 $(\\mathbb{Z}/2)^4$ 以及一个 8 元退化辛 quandle $(\\mathbb{Z}/2)^3$（$176+48\\cdot 16^n$ 对比 $224$），也存在类似的闭公式，并且 quandle $(\\mathbb{Z}_7)^2$ 也能将该 $H$ 与整个族分开。在 $(\\mathbb{Z}_p)^2$ 上，增强多项式至多比计数不变量多携带一个数，并且它是否能将 $L_1$ 与 $H$ 分开取决于 $p$：对 $p=7,11,17,19,23,31$ 可以，对 $p=2,3,5,13$ 则不可以。证明结合了对该族的精确转移矩阵描述与经认证的有限计算。",
+  "keywords_en": [
+    "causality",
+    "symplectic quandle",
+    "quandle coloring",
+    "sky links",
+    "global hyperbolicity",
+    "knot invariant",
+    "Alexander-Conway polynomial",
+    "transfer matrix"
+  ],
+  "keywords_zh": [
+    "因果性",
+    "辛 quandle",
+    "quandle 着色",
+    "天球链接",
+    "全局双曲性",
+    "纽结不变量",
+    "Alexander-Conway 多项式",
+    "转移矩阵"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T02:04:12.508462Z"
+}

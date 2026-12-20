@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "holography_condensed_matter",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 18,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 8,
+    "community_signal": 2,
+    "other": 7
+  },
+  "total_score": 77,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文属于全息凝聚态/全息输运方向，研究全息 Einstein-Maxwell-Dilaton 模型中的输运系数与能量损失，并给出新的数值提取方法、贝叶斯不确定性传播及与重离子数据估计的对比，理论深度、方法严谨性和新颖性均较强，值得进一步阅读。",
+  "title_zh": "热密且重子富集的 QGP 全息输运与能量损失的不确定性量化",
+  "abstract_zh": "我们研究了全息 Einstein-Maxwell-Dilaton（EMD）模型相图上的若干输运系数，该模型描述具有 $N_f=2+1$ 种味道的热密 QCD。我们的结果来自该模型在 C++ 中的开源实现，该实现作为 MUSES Framework 内的一个模块公开可用。该代码包含一种新的数值方法，用于从全息模型的近边界渐近行为中提取热力学量，此处首次引入，与早先的实现相比极大改进了数值稳定性和性能。得益于这一改进技术，我们能够对全息模型的许多实现进行计算，这些实现从受零化学势处格点 QCD 结果约束的贝叶斯后验分布中采样。这使我们能够将格点 QCD 的误差棒传播到宽温度与重子化学势窗口内的输运系数预测中，覆盖 crossover 区域、预测临界点附近以及一阶相变线。物理观测量包括重子电导率和热导率、重子扩散、剪切黏度和体黏度、喷注淬火参数、重夸克拖曳力以及 Langevin 扩散系数。在零重子密度处，我们将结果与 JETSCAPE Collaboration 从重离子数据中提取的估计进行比较，并发现二者吻合良好。",
+  "keywords_en": [
+    "holographic transport",
+    "QGP",
+    "Einstein-Maxwell-Dilaton",
+    "transport coefficients",
+    "Bayesian uncertainty quantification",
+    "lattice QCD",
+    "jet quenching",
+    "heavy-quark drag"
+  ],
+  "keywords_zh": [
+    "全息输运",
+    "QGP",
+    "Einstein-Maxwell-Dilaton",
+    "输运系数",
+    "贝叶斯不确定性量化",
+    "格点 QCD",
+    "喷注淬火",
+    "重夸克拖曳"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T02:02:24.873550Z"
+}

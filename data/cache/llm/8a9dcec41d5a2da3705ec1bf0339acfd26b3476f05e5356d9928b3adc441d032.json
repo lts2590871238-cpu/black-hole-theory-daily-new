@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 25,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 5,
+    "community_signal": 2,
+    "other": 5
+  },
+  "total_score": 73,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文直接研究Kerr黑洞引力扰动（s=2）的准正规模拟谱，构造非自伴特征值问题并在超球面紧致化与Chebyshev配点框架下进行数值分析；内容属于广义相对论基础与黑洞谱稳定性研究，理论深度和数值方法信号较强，白洞/引力波背景明确，建议读者进一步查看。",
+  "title_zh": "Kerr时空中引力扰动的伪谱",
+  "abstract_zh": "我们研究Kerr黑洞在自旋权重 $s=2$ 的引力扰动下的伪谱，这是引力波天文学中最受关注的情形。在采用二维Chebyshev配点的超球面紧致化框架中，我们将准正规模问题表述为非自伴特征值问题。对于 $s\\neq0$，场 $Ψ^{(s)}$ 与 $Ψ^{(-s)}$ 相互独立，因此守恒流方法无法给出单场能量范数。我们借助Teukolsky--Starobinsky恒等式克服这一困难；这些恒等式将 $Ψ^{(-2)}$ 与 $Ψ^{(2)}$ 上的四阶算子联系起来，并在对称化后给出 $H^2$ 能量范数。结合已知的 $s=0$ 情形下的 $H^1$ 范数，这提示了 $H^{|s|}$ 的模式，并已在 $s=0$ 和 $s=2$ 中得到验证。所有结果均采用与 $ω$ 无关的双场层级。我们发现，在 $L^2\\to H^1\\to H^2$ 的每一步中，伪谱收紧 $1.1$ 至 $3.5$ 个数量级，但在每一种范数下仍然很大。$s=+2$ 与 $s=-2$ 的算子是同谱的但并非同伪谱：在十四个探测点中的十二个上，$ψ_0$ 的预解式在 $H^2$ 范数下比 $ψ_4$ 的大 $0.19$ 至 $0.82$ 个数量级，而在沿QNM线最远的两个探测点上，排序反转 $0.18$ 至 $0.19$ 个数量级。引力伪谱在窗口最小值处超过标量伪谱 $0.5$ 至 $5.2$ 个数量级，并在 $ωM=0.47-0.17\\,i$ 处于 $L^2$ 范数下超过 $5.9$ 个数量级；而沿阻尼方向，$s=2$ 的预解式是非单调的，$s=0$ 的预解式则是光滑的。因此，QNM谱不稳定性是Kerr的普遍特征，并且对引力扰动更强。",
+  "keywords_en": [
+    "Kerr spacetime",
+    "pseudospectrum",
+    "quasinormal modes",
+    "gravitational perturbations",
+    "spectral instability"
+  ],
+  "keywords_zh": [
+    "Kerr时空",
+    "伪谱",
+    "准正规模",
+    "引力扰动",
+    "谱不稳定性"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T02:03:02.329973Z"
+}

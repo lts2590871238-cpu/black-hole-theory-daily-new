@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 17,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 3,
+    "other": 6
+  },
+  "total_score": 75,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文直接面向脉冲星计时数据与连续引力波观测，提出可线性扩展的高斯过程似然方法，用于检验自转噪声平稳性；问题界定、两类模型对比以及可证伪预测的讨论均较清晰，与脉冲星计时阵列及连续引力波研究相关，建议点击进一步阅读。",
+  "title_zh": "脉冲星计时中内禀与观测诱发的自转非平稳性",
+  "abstract_zh": "在双组分模型中，中子星的自转噪声是否平稳，取决于恒星角动量是在内部守恒，还是通过分别作用于地壳与超流体的独立随机力矩在外部交换。该问题以两个组分的角速度提出，而射电脉冲星计时仅通过拟合确定性计时模型后的自转相位来观测地壳。我们发展了一种高斯过程方法，直接用此类相位数据检验自转噪声平稳性。从奇异非平稳双组分模型与最小平稳双组分模型的精确解析相位均值和协方差出发，我们表明地壳相位协方差具有半可分结构，并构造出一个随观测数量线性缩放的似然函数，其中计时模型被解析边缘化。我们分析来自这两个模型的模拟相位数据，分别使用全状态观测和仅地壳观测，并在微分得到局部自转频率后进行分析。积分、去除计时模型和微分既不会创造也不会消除平稳与非平稳自转噪声之间的区别，但会决定在有限、含噪数据集中能保留多少区别。当两个组分都被观测时，两个模型可被决定性地区分，且生成参数能够被恢复。当仅观测地壳时，两个模型在大部分参数空间中都同样好地描述观测相位，贝叶斯因子为量级一且受先验限制。尽管如此，最小模型通过一个由超流体惯性分数决定的单一因子，将隐藏的超流体相位与观测到的地壳相位联系起来，因此对该分数的独立估计（例如来自星震/glitch）会将其转化为一个可证伪的预测，可由对内部的连续引力波观测来检验。",
+  "keywords_en": [
+    "pulsar timing",
+    "spin noise stationarity",
+    "neutron star",
+    "Gaussian process",
+    "two-component model",
+    "continuous gravitational waves"
+  ],
+  "keywords_zh": [
+    "脉冲星计时",
+    "自转噪声平稳性",
+    "中子星",
+    "高斯过程",
+    "双组分模型",
+    "连续引力波"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T02:03:42.885612Z"
+}
