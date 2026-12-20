@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 15,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 8,
+    "community_signal": 3,
+    "other": 4
+  },
+  "total_score": 64,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文对先进LIGO与Virgo前三轮观测数据进行全日、全频段各向异性随机引力波背景搜索，提出并应用逐频段PyStoch辐射计成图方法，给出像素-频率对的95%置信度应变上限，并展示结果可组合恢复宽带方向性与各向同性结果。方法与结果完整且与随机引力波背景/脉冲星计时阵列相关主题匹配，建议点击阅读。",
+  "title_zh": "针对先进LIGO与先进Virgo前三轮观测运行的持续引力波全日全频段方向性搜索",
+  "abstract_zh": "我们展示了利用先进LIGO和先进Virgo探测器前三轮观测运行数据，对anisotropic随机引力波背景进行首次全日全频段（ASAF）搜索的结果。此前已针对LIGO-Virgo探测器的所有观测运行发布了持续随机背景宽带各向异性的上限图。然而，宽带分析可能遗漏窄带信号，因为当窄带信号与其他频率的探测器输出组合时，其信噪比可能显著降低。数据折叠与计算高效的{\\tt PyStoch}分析管线使我们能够在每个频率 bin 上执行辐射计成图。我们在均匀平铺天空的3072个{\\tt{HEALPix}}等面积像素上，以及20-1726~Hz范围内宽度为$1/32$~Hz的每个频率 bin 上进行搜索，但可能包含仪器伪影的 bin 除外并予以挖除。我们在所分析的频率 bin 中未发现窄带引力波信号存在的统计显著证据。因此，我们对每个像素-频率对的引力波应变给出$95\\%$置信度上限，上限范围为$(0.030 - 9.6) \\times10^{-24}$。此外，我们概述了一种识别候选像素-频率对的方法，这些候选对可交由更敏感（且可能计算成本高昂）的搜索（例如基于匹配滤波的分析）进一步跟踪，以寻找更微弱的近单色相干信号。ASAF分析本质上不依赖于任何描述功率谱分布或空间分布的模型。我们证明，ASAF结果可以适当地跨频率和天空方向组合，从而成功恢复宽带方向性与各向同性结果。",
+  "keywords_en": [
+    "stochastic gravitational-wave background",
+    "anisotropy",
+    "all-sky all-frequency search",
+    "radiometer map-making",
+    "PyStoch",
+    "LIGO-Virgo"
+  ],
+  "keywords_zh": [
+    "随机引力波背景",
+    "各向异性",
+    "全日全频段搜索",
+    "辐射计成图",
+    "PyStoch",
+    "LIGO-Virgo"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T15:21:15.225283Z"
+}
