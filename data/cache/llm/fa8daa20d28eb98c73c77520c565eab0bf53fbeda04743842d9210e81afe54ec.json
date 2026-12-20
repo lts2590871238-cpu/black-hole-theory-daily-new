@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 19,
+    "methodological_rigor": 15,
+    "novelty": 12,
+    "clarity": 9,
+    "metadata_quality": 8,
+    "community_signal": 2,
+    "other": 5
+  },
+  "total_score": 70,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文提出利用精确脉冲星距离信息的相干脉冲星计时阵成像方法，直接讨论角分辨率与探测灵敏度增益，主题与PTA方向高度吻合，方法描述具体且给出了明确的解析标度关系，适合点击进一步阅读。",
+  "title_zh": "利用相干PTA实现衍射极限定位",
+  "abstract_zh": "当前的脉冲星计时阵（PTA）分析是相位不相干的，因而未能充分利用脉冲星距离信息，从而错失了角分辨率的提升以及对单个引力波（GW）源探测灵敏度可能达到的两倍增益。在本工作中，我们作为对先前工作[D. L. Jow, How many pixels are there in a polarized pulsar timing array map?, Phys. Rev. D 113, 043034 (2026)]测量稠密各向同性PTA角分辨率的扩展，研究了精确脉冲星距离测量对角分辨率的影响。我们提出一种相干成像技术，利用精确的脉冲星距离测量来达到单个源的衍射极限分辨率：<math display=\"inline\"><mi>δ</mi><msub><mi>θ</mi><mrow><mi>diff</mi></mrow></msub><mo>×</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo>/</mo><mi>SNR</mi><mo stretchy=\"false\">)</mo><mo>≈</mo><mn>1</mn><mtext> </mtext><mtext> </mtext><mi>arcmin</mi></math>，其中<math display=\"inline\"><mi>δ</mi><msub><mi>θ</mi><mrow><mi>diff</mi></mrow></msub><mo>=</mo><msub><mi>λ</mi><mi>GW</mi></msub><mo>/</mo><mi>r</mi></math>为衍射角，SNR指源的探测强度。达到这一水平的角分辨率后，识别电磁对应体可能变得可行，从而支持多信使后续观测。我们表明，对于SNR = 10（这可能是当前采用相干分析的灵敏度水平），达到衍射极限需要大约十颗等间距且距离约为300秒差距的脉冲星。此外，角分辨率随已知脉冲星距离数量呈<math display=\"inline\"><mo>∼</mo><mo stretchy=\"false\">(</mo><mn>1</mn><mo>/</mo><mi>SNR</mi><msup><mo stretchy=\"false\">)</mo><mrow><msub><mi>N</mi><mrow><mi>dist</mi></mrow></msub><mo>/</mo><mn>2</mn></mrow></msup></math>的急剧变化标度。因此，每增加一颗具有高信噪比计时和精确距离测量的脉冲星，就可能将PTA分辨率提高一个数量级。计时最佳的一颗毫秒脉冲星（PSR <math display=\"inline\"><mi mathvariant=\"normal\">J</mi><mn>0437</mn><mo>-</mo><mn>4715</mn></math>）的距离已被约束到亚秒差距水平。因此我们认为，充分纳入脉冲星距离信息的PTA数据相干分析正当其时。",
+  "keywords_en": [
+    "pulsar timing array",
+    "gravitational waves",
+    "angular resolution",
+    "millisecond pulsars",
+    "coherent analysis",
+    "diffraction limit"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵",
+    "引力波",
+    "角分辨率",
+    "毫秒脉冲星",
+    "相干分析",
+    "衍射极限"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T10:28:43.000190Z"
+}

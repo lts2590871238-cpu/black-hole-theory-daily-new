@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "arxiv:2609.05875",
@@ -68,8 +69,48 @@
     "reasons": [],
     "deterministic_score": 70
   },
-  "queue_reason": "超过本次 MAX_LLM_PAPERS_PER_RUN，留待下次处理",
-  "attempts": 0,
-  "retry_after": null,
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": false,
+    "primary_topic": "holography_condensed_matter",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 8,
+      "methodological_rigor": 12,
+      "novelty": 10,
+      "clarity": 8,
+      "metadata_quality": 5,
+      "community_signal": 2,
+      "other": 2
+    },
+    "total_score": 47,
+    "reject_reason_zh": "该论文属于凝聚态实验研究（FeSeTe/FeSeS中的向列量子临界与奇异金属输运），并不涉及引力和修改引力理论，也不属于全息凝聚态方法的应用；其主题与索引支持的引力/时空修改理论方向无关。",
+    "selection_reason_zh": "",
+    "title_zh": "纯向列量子临界超导体中扩展的奇异金属区",
+    "abstract_zh": "高温超导往往起源于奇异金属态，在这种状态中，电阻率在一个异常宽广的温度范围内表现出线性于温度的依赖关系。主流观点认为，磁临界涨落导致了奇异金属性，并提高了超导转变温度。在此，我们利用高脉冲磁场，在非磁性FeSe$_{1-x}$Te$_{x}$的超导穹顶之下发现了隐藏的奇异金属基态；该材料包含一个纯电子向列性的量子临界点（QCP），其特征是自发旋转对称性破缺。与常规量子临界性不同，这种奇异金属态并不出现在奇异QCP上方的扇形区域中，而是跨越了宽广的成分范围；在该范围内，配对相互作用被非磁性向列临界涨落所增强。这与干净得多的FeSe$_{1-x}$S$_{x}$体系形成鲜明对比，后者在向列QCP上方显示出量子临界扇形区，这表明向列涨落由无序诱导的空间随机性很可能将FeSe$_{1-x}$Te$_{x}$的QCP扩大为扩展的临界区域，正如相关的混合量子蒙特卡洛模拟所提示的那样。这些观测凸显了由纯向列临界涨落、奇异金属性与无序之间独特相互作用所促进的超导性，为各类关联材料中非费米液体输运的出现提供了新见解。",
+    "keywords_en": [
+      "strange metal",
+      "nematic quantum critical point",
+      "superconductivity",
+      "FeSeTe",
+      "non-Fermi liquid",
+      "quantum criticality",
+      "disorder"
+    ],
+    "keywords_zh": [
+      "奇异金属",
+      "向列量子临界点",
+      "超导性",
+      "FeSeTe",
+      "非费米液体",
+      "量子临界性",
+      "无序"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-20T10:26:31.329927Z"
+  },
+  "published_at": "2026-09-10T01:15:12.806298Z"
 }

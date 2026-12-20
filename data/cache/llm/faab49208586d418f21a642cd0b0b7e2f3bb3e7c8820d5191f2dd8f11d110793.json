@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 15,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 1,
+    "other": 6
+  },
+  "total_score": 62,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文直接针对脉冲星计时阵列与脉冲星计时噪声分析，提出逐历元色散量高斯过程建模框架，并给出窄带/宽带模拟验证，符合 PTA 主题；方法学与新颖性信号尚可，但缺少实测数据应用与公开代码等可核验信息。",
+  "title_zh": "PSRDISP：一种在单脉冲星噪声分析中使用逐历元色散量对色散过程建模的新方法",
+  "abstract_zh": "我们提出 PSRDISP，这是一种利用高精度逐历元色散量（DM）估计、基于高斯过程的方法，对脉冲星计时数据集中的确定性色散过程与随机色散过程进行建模的新方法。与应用于脉冲到达时间（ToA）的频率分辨数据的传统单脉冲星噪声分析方法不同，该技术应用于由这些 ToA 导出的逐历元 DM。它也可以应用于与宽带 ToA 同时测量的宽带 DM。因此，该框架为表征单脉冲星色散过程提供了一种不依赖具体范式的途径。该方法有望在表征这些色散效应的同时，尽量减少消色散红噪声过程的影响。我们使用注入了真实噪声的模拟窄带和宽带数据集，以代表性算例来验证所讨论的技术。我们发现，恢复结果与注入结果高度一致，并且不依赖于估计技术。我们的方法适用于能够获得精确逐历元 DM 估计的脉冲星计时实验，例如印度脉冲星计时阵列。该技术可作为验证单脉冲星噪声分析的有力诊断工具，这对于脉冲星计时阵列等精密脉冲星计时实验至关重要。",
+  "keywords_en": [
+    "pulsar timing array",
+    "dispersion measure",
+    "Gaussian process",
+    "single-pulsar noise analysis",
+    "pulsar timing"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "色散量",
+    "高斯过程",
+    "单脉冲星噪声分析",
+    "脉冲星计时"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T10:28:18.859037Z"
+}

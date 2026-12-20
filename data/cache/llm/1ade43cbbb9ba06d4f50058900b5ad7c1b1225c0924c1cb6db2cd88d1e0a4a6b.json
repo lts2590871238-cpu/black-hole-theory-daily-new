@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 17,
+    "novelty": 10,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 7
+  },
+  "total_score": 63,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文直接研究脉冲星计时阵列（PTA）数据分析中的太阳风/日球层时延建模问题，评估三维时变 IPS-UCSD 模型与球对称模型对引力波参数恢复的影响，属于 PTA 主题下具有明确方法论价值的工作；方法包含实测数据应用与模拟检验，结论清晰且包含对模型局限性的讨论。",
+  "title_zh": "面向 MeerKAT 脉冲星计时阵列 4.5 年数据集的行星际闪烁信息约束日球层建模",
+  "abstract_zh": "日球层密度变化会给毫秒脉冲星脉冲到达时间带来延迟。对这些变化建模不当可能影响脉冲星计时阵列（PTA）的引力波探测与参数表征。目前，PTA 通常采用随时间变化的球对称日球层模型，该模型无法刻画日球层的完整空间与时间复杂性。为此，我们研究是否可以利用来自行星际闪烁（IPS）测量的内日球层三维时变模型——IPS-UCSD 模型——在 PTA 分析中缓解太阳风的影响。我们将 IPS-UCSD 模型应用于 MeerKAT PTA 4.5 年数据集，评估其能否校正日球层密度变化，以及与球对称模型相比对引力波灵敏度的影响。我们发现该模型不能准确校正日球层引起的计时畸变，从而导致恢复的引力波参数出现偏差。通过模拟，我们表明球对称日球层模型同样无法完全捕捉类似 IPS-UCSD 模型中的日球层密度变化。然而，如果同时对星际色散量（DM）变化建模，那么日球层模型误差会被 DM 变化部分吸收，从而减少对引力波信号的污染。因此我们发现，只要其他信号分量也被建模，随时间变化的球对称模型足以在典型 PTA 射电频率下缓解日球层时延对恢复引力波结果的影响。我们提出，未来可以利用计时精度最高的脉冲星来改进数据驱动的日球层密度模型。",
+  "keywords_en": [
+    "pulsar timing array",
+    "solar wind",
+    "heliospheric modelling",
+    "interplanetary scintillation",
+    "dispersion measure",
+    "gravitational waves",
+    "MeerKAT"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "太阳风",
+    "日球层建模",
+    "行星际闪烁",
+    "色散量",
+    "引力波",
+    "MeerKAT"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T10:28:25.328786Z"
+}

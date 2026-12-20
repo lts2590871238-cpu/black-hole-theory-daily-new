@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 18,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 8
+  },
+  "total_score": 66,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文对连续引力波定时模型进行系统性验证，推导并检验定时误差与信号功率损失的主导阶关系，比较LALSuite与PINT的太阳系及双星定时效应，并测试474颗脉冲星的轨道参数，属于脉冲星定时与连续引力波探测相关的高方法学价值工作。",
+  "title_zh": "验证连续引力波定时模型精度：LALSuite与PINT的比较",
+  "abstract_zh": "我们展示了对 \\lalsuite{} 连续引力波定时模型与 \\pint{}（一个现代高精度脉冲星定时软件包）进行系统性验证的结果。精确的定时模型对于跟踪信号相位至关重要，从而对于探测和准确表征连续引力波也至关重要。为了量化定时不准确性的影响，我们推导并验证了主导阶关系 $μ\\approx (2πf)^2\\stddtau^2$，其中 $μ$ 是信号功率的分数损失，$f$ 是信号频率，$\\stddtau^2$ 是定时误差的方差。随后，我们将 \\lalsuite{} 定时模型中的太阳系组分和双星组分与 \\pint{} 中相应模型进行比较。采用原始的 \\lalsuite{} Einstein延迟实现时，总差异由该组分主导，其 $\\stddtau\\simeq\\SI{2.3}{\\micro\\second}$（在 $f=\\SI{1000}{\\hertz}$ 时对应 $μ\\simeq\\SI{0.02}{\\percent}$）。采用较新的 Einstein延迟实现时，总差异（在一年内）降至 $\\stddtau\\lesssim\\SI{31}{\\nano\\second}$（或在 $f=\\SI{1000}{\\hertz}$ 时 $μ\\lesssim\\num{4e-8}$），并且由 \\Romer{} 延迟中的天文台贡献主导，原因是 \\lalsuite{} 使用了近似的地球自转模型。我们另外使用来自 \\num{474} 颗已编目双星脉冲星的轨道参数测试了双星延迟，并验证了 \\lalsuite{} 源时间导数的自洽性。最后，我们推导并讨论了信号穿过太阳内部时的 \\lalsuite{} Shapiro延迟，这是一种仅与引力波相关的情形。",
+  "keywords_en": [
+    "continuous gravitational waves",
+    "pulsar timing",
+    "timing model",
+    "LALSuite",
+    "PINT",
+    "Einstein delay",
+    "Romer delay",
+    "binary pulsars",
+    "Shapiro delay"
+  ],
+  "keywords_zh": [
+    "连续引力波",
+    "脉冲星定时",
+    "定时模型",
+    "LALSuite",
+    "PINT",
+    "Einstein延迟",
+    "Romer延迟",
+    "双星脉冲星",
+    "Shapiro延迟"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T10:26:25.357460Z"
+}
