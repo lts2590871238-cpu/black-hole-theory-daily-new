@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-20T07:07:30.574461Z",
+  "completed_at": "2026-12-20T07:12:17.552772Z",
+  "status": "degraded",
+  "fetched_arxiv": 1247,
+  "fetched_inspire": 1409,
+  "normalized": 2656,
+  "deduplicated": 2115,
+  "candidates": 231,
+  "selected": 52,
+  "new_selected": 0,
+  "pending_candidates": 131,
+  "review_queue": 75,
+  "rejected": 1888,
+  "llm_calls": 57,
+  "cached_decisions": 0,
+  "errors": [
+    "arxiv:2512.17208: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 232 个非空白字符",
+    "arxiv:2606.12901: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 305 个非空白字符",
+    "doi:10.1007/s10714-026-03612-4: 评分或翻译失败：中文摘要疑似被压缩或省略：至少需要 400 个非空白字符"
+  ]
+}

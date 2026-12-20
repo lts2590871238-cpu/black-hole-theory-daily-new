@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 12,
+    "methodological_rigor": 18,
+    "novelty": 13,
+    "clarity": 9,
+    "metadata_quality": 6,
+    "community_signal": 2,
+    "other": 8
+  },
+  "total_score": 68,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文针对脉冲星计时阵列（PTA）中纳赫兹引力波背景的贝叶斯模型比较，提出结合归一化流、嵌套采样与边缘化PTA似然的高效证据计算方法，并在解析靶标与模拟PTA数据上验证；主题属于pta，方法学严谨且新颖性较高，值得研究人员点击阅读。",
+  "title_zh": "快速且流利：使用归一化流和嵌套采样的引力波背景贝叶斯模型比较",
+  "abstract_zh": "2023年，世界各地脉冲星计时阵列（PTA）合作组织宣布有证据表明存在纳赫兹引力波背景（GWB）。在提高探测显著性之外，下一个主要目标是刻画GWB并识别其来源。PTA分析中常用的模型比较指标是贝叶斯因子（BF）。然而，PTA文献中使用的BF计算方法（如乘积空间采样和热力学积分）在所比较的模型不相似或非嵌套时计算代价高昂或效率低下。在本工作中，我们引入一种PTA模型比较方法，结合归一化流、嵌套采样以及对所有非GWB参数进行边缘化的PTA似然。这些流使用新开发的Python包coppuccino进行训练，该包学习数据的copula：即变换到均匀边缘分布后的依赖结构。我们在解析靶标和模拟PTA数据上验证了该方法，在误差范围内恢复了解析证据，并在将BF作为注入模型的二分类器时达到了0.996的曲线下面积（AUC）得分。其结果是，得到一种在消费级硬件上几分钟内即可对任意GWB谱模型执行贝叶斯模型比较的方法。",
+  "keywords_en": [
+    "pulsar timing array",
+    "gravitational-wave background",
+    "Bayesian model comparison",
+    "normalizing flows",
+    "nested sampling",
+    "copula",
+    "Bayes factor"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "引力波背景",
+    "贝叶斯模型比较",
+    "归一化流",
+    "嵌套采样",
+    "copula",
+    "贝叶斯因子"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T07:09:40.804069Z"
+}

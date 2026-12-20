@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 16,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 1,
+    "other": 7
+  },
+  "total_score": 72,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文直接研究超massive black hole双星产生的引力波背景及其在脉冲星计时阵列中的计时残差统计，属于PTA主题；摘要给出了重尾分布、矩发散、方差平均高斯近似和因子化似然结构等明确理论结果，并提供了Python实现，理论与方法信号较强，适合进一步阅读。",
+  "title_zh": "超大质量黑洞引力波背景的重尾非高斯性",
+  "abstract_zh": "我们研究由一群旋近的超大质量黑洞（SMBH）双星产生的引力波（GW）背景的非高斯特征。我们表明，SMBH引力波振幅分布（GWAD）具有一个普适的重幂律尾部 $\\propto A^{-4}$，而低振幅尾部取决于SMBH并合率以及双星的能量损失机制。由此产生的计时残差分布继承了这个重尾。因此，三阶及更高阶的系综平均统计矩发散，限制了它们作为非高斯性度量的有用性；并且，来自SMBH双星的引力波背景表现出单响源原则，根据该原则，最强的信号更可能由少数响亮源引起。我们确认，方差平均高斯近似准确描述了计时残差统计。该近似为一种因子化似然结构提供了依据，该结构将标准高斯过程PTA后验与非高斯群体先验相结合，使得能够以一致的方式将非高斯效应纳入SMBH模型推断。我们提供了一个快速且灵活的Python实现，用于根据给定的SMBH并合率或GWAD计算计时残差的分布。",
+  "keywords_en": [
+    "pulsar timing array",
+    "gravitational wave background",
+    "supermassive black hole binaries",
+    "non-Gaussianity",
+    "heavy-tailed distribution",
+    "timing residuals",
+    "likelihood inference"
+  ],
+  "keywords_zh": [
+    "脉冲星计时阵列",
+    "引力波背景",
+    "超大质量黑洞双星",
+    "非高斯性",
+    "重尾分布",
+    "计时残差",
+    "似然推断"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-20T07:11:46.459569Z"
+}

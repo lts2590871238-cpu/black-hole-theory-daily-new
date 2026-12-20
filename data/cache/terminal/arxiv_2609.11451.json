@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2609.11451",
+    "arxiv_id": "2609.11451",
+    "arxiv_version": null,
+    "inspire_id": "3202440",
+    "doi": null,
+    "title_en": "Self-guided certification of nonlocality in quantum networks",
+    "abstract_en": "Bell's theorem shows that quantum theory is incompatible with local hidden-variable models. In recent years, research on nonlocality has moved beyond Bell's original scenario to quantum networks, where multiple independent sources distribute physical systems among distant parties, giving rise to correlations certified by nonlinear rather than standard Bell inequalities. Here, we introduce a self-guided protocol that variationally optimizes each party's measurement to maximize the violation of a network Bell inequality, with the violation evaluated efficiently at each step via local Pauli classical shadows and the search driven by the Complex Simultaneous Perturbation Stochastic Approximation (CSPSA) algorithm. Once converged, the measurement settings it returns are implemented directly and the inequality is re-evaluated without shadows. This two-stage structure separates a device-dependent search from a certificate that depends only on the observed statistics and on the causal structure of the network. We validate the protocol by numerically simulating it on the triangle network using the Wagon-Wheel inequality, recovering the violation achieved by the Fritz distribution, and extending the certification to non-maximally entangled and noisy states.",
+    "authors": [
+      "Cortés, Jean",
+      "Pereira, Luciano",
+      "Delgado, Aldo"
+    ],
+    "categories": [],
+    "submitted_at": "2026-09-10T00:00:00Z",
+    "updated_at": "2026-09-12T03:05:24.530929Z",
+    "document_types": [
+      "article"
+    ],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
+    "abs_url": null,
+    "pdf_url": null,
+    "inspire_url": "https://inspirehep.net/literature/3202440",
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "inspire",
+        "record_id": "3202440",
+        "fetched_at": "2026-09-16T01:30:12.699704Z",
+        "url": "https://inspirehep.net/literature/3202440"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "general_relativity_foundations"
+    ],
+    "high_weight_hits": [
+      "causal structure"
+    ],
+    "medium_weight_hits": [],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 25
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": false,
+    "primary_topic": "general_relativity_foundations",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 8,
+      "methodological_rigor": 12,
+      "novelty": 8,
+      "clarity": 8,
+      "metadata_quality": 4,
+      "community_signal": 0,
+      "other": 2
+    },
+    "total_score": 42,
+    "reject_reason_zh": "该文研究量子网络中的非局域性认证与网络贝尔不等式，属于量子信息基础，与广义相对论基础仅因“causal structure”一词产生表面匹配，不涉及时空因果结构、引力或场论基础，亦不属于度规仿射引力、帕拉蒂尼引力或修改引力范畴。",
+    "selection_reason_zh": "",
+    "title_zh": "量子网络中非局域性的自引导认证",
+    "abstract_zh": "贝尔定理表明，量子理论与局域隐变量模型不相容。近年来，非局域性研究已超越贝尔最初的场景，转向量子网络：在其中，多个独立源将物理系统分发给相距遥远的各方，产生由非线性而非标准贝尔不等式所认证的关联。本文引入一种自引导协议，该协议通过变分方式优化各方的测量以最大化对网络贝尔不等式的违反，其中每一步的违反量通过局域泡利经典阴影高效评估，并由复数同时扰动随机逼近（CSPSA）算法驱动搜索。一旦收敛，其返回的测量设置会被直接实施，并在不使用阴影的情况下重新评估该不等式。这种两阶段结构将依赖器件的搜索与仅依赖观测统计量和网络因果结构的认证分离开来。我们通过在三角网络上使用 Wagon-Wheel 不等式进行数值模拟来验证该协议，复现了 Fritz 分布所达到的违反，并将认证扩展到非最大纠缠态与含噪声态。",
+    "keywords_en": [
+      "quantum nonlocality",
+      "quantum networks",
+      "Bell inequalities",
+      "self-guided certification",
+      "classical shadows",
+      "CSPSA"
+    ],
+    "keywords_zh": [
+      "量子非局域性",
+      "量子网络",
+      "贝尔不等式",
+      "自引导认证",
+      "经典阴影",
+      "CSPSA"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-20T07:11:21.472660Z"
+  },
+  "published_at": "2026-09-15T01:38:36.887144Z"
+}
