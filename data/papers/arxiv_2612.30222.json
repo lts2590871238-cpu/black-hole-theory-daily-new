@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.30222",
@@ -33,13 +34,13 @@
       {
         "source": "arxiv",
         "record_id": "2612.30222",
-        "fetched_at": "2026-12-21T07:55:52.280349Z",
+        "fetched_at": "2026-12-21T12:19:01.613421Z",
         "url": "https://arxiv.org/abs/2612.30222v1"
       },
       {
         "source": "inspire",
         "record_id": "3245773",
-        "fetched_at": "2026-12-21T07:55:52.280349Z",
+        "fetched_at": "2026-12-21T12:19:01.613421Z",
         "url": "https://inspirehep.net/literature/3245773"
       }
     ],
@@ -61,8 +62,52 @@
     "reasons": [],
     "deterministic_score": 35
   },
-  "queue_reason": "评分或翻译失败；后续自动重试",
-  "attempts": 1,
-  "retry_after": "2026-12-21T09:58:15.990741+00:00",
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "general_relativity_foundations",
+    "secondary_topics": [
+      "black_hole_thermodynamics"
+    ],
+    "scores": {
+      "theory_depth": 21,
+      "methodological_rigor": 14,
+      "novelty": 9,
+      "clarity": 8,
+      "metadata_quality": 7,
+      "community_signal": 0,
+      "other": 4
+    },
+    "total_score": 63,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "论文在广义不确定性原理诱导的度规形变框架下研究史瓦西黑洞的热力学拓扑、光子球与阴影，涉及拓扑流方法、光子球拓扑电荷、EHT 观测约束和量子引力效应检验，属于广义相对论基础与黑洞热力学/光学结构的交叉议题；主题匹配度与理论深度均达到入选标准。",
+    "title_zh": "广义不确定性原理下史瓦西黑洞的热力学拓扑、光子球与阴影",
+    "abstract_zh": "在本文中，基于广义不确定性原理（GUP）诱导的时空度规形变，我们研究了形变史瓦西黑洞的热力学拓扑、光子球与阴影，并采用段氏拓扑流方法探讨GUP修正参数对光子球拓扑的影响。我们的结果表明，与标准史瓦西黑洞相比，形变黑洞的事件视界位置和ADM质量保持不变，而光子球半径和黑洞阴影尺寸均随GUP修正参数的增大而单调减小，呈现出明显的量子引力光学偏移。进一步分析表明，在这一GUP修正框架内，形变史瓦西黑洞及其光子球的总拓扑荷均保持为$W=-1$，未发生拓扑相变。这表明黑洞的热力学相空间和光学结构中的拓扑性质对量子引力修正具有显著的稳定性。最后，通过与银河系中心黑洞Sgr A*的事件视界望远镜（EHT）观测数据进行比较，本研究为GUP参数建立了新的观测约束界限。这项工作为在强引力场区域检验量子引力效应提供了理论基础和观测途径。",
+    "keywords_en": [
+      "generalized uncertainty principle",
+      "Schwarzschild black hole",
+      "thermodynamic topology",
+      "photon sphere",
+      "black hole shadow",
+      "topological current",
+      "quantum gravity",
+      "event horizon telescope"
+    ],
+    "keywords_zh": [
+      "广义不确定性原理",
+      "史瓦西黑洞",
+      "热力学拓扑",
+      "光子球",
+      "黑洞阴影",
+      "拓扑流",
+      "量子引力",
+      "事件视界望远镜"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-21T12:21:08.412402Z"
+  },
+  "published_at": "2026-12-21T12:21:08.412843Z"
 }
