@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 16,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 8,
+    "community_signal": 2,
+    "other": 6
+  },
+  "total_score": 66,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该论文提出可微参数化的双黑洞初始数据求解器，涉及ADM质量、角动量等广义相对论基础概念，并给出约束残差认证、解析导数和数值验证，具有较高的方法学价值；但主题更偏向数值相对论与计算实现，而非引力理论基础或修改引力理论的核心结构。",
+  "title_zh": "可微参数化的双黑洞初始数据模型：I. 共形平坦的Bowen-York punctures",
+  "abstract_zh": "引力波天文学依赖于对照双黑洞数值相对论模拟校准的波形模型，而这些模拟必须稠密地覆盖参数空间。作为将完整双黑洞时空建模为物理参数的可微函数的第一步，我们提出了一种可微的参数化初始数据求解器，它结合了稀疏网格谱插值与针对一族双黑洞构型的牛顿精化。插值仅为底层椭圆求解器提供初始猜测。随后，几次牛顿迭代会对每个插值解进行精化，直到其离散约束残差满足 $\\|R\\|^{(u)}_\\infty\\le10^{-11}$，从而保证每个返回的初始数据集在该容差下得到认证。我们的JAX实现提供了初始数据对物理参数的解析导数，使基于梯度的参数瞄准、优化和敏感性分析成为可能。我们为准圆形、共形平坦的Bowen--York punctures构建了四维对齐自旋模型和八维一般自旋模型，将它们的初始数据与TwoPunctures进行验证，并将其应用于瞄准物理ADM质量和角动量以及有效势偏心率减小。压缩后的八维模型占用295 MiB，基于梯度的瞄准最多经过三次认证求解即可达到每个目标，而黑盒循环最多需要十四次。",
+  "keywords_en": [
+    "binary black hole initial data",
+    "Bowen-York puncture",
+    "conformally flat initial data",
+    "differentiable solver",
+    "spectral interpolation",
+    "Newton refinement",
+    "ADM mass",
+    "angular momentum",
+    "eccentricity reduction",
+    "numerical relativity"
+  ],
+  "keywords_zh": [
+    "双黑洞初始数据",
+    "Bowen-York puncture",
+    "共形平坦初始数据",
+    "可微求解器",
+    "谱插值",
+    "牛顿精化",
+    "ADM质量",
+    "角动量",
+    "偏心率减小",
+    "数值相对论"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-21T02:19:34.544046Z"
+}

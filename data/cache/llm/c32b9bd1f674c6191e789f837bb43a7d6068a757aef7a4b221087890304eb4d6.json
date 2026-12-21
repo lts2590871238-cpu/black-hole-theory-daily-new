@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [
+    "black_hole_thermodynamics"
+  ],
+  "scores": {
+    "theory_depth": 22,
+    "methodological_rigor": 16,
+    "novelty": 11,
+    "clarity": 9,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 70,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文在n维爱因斯坦引力中比较了阴影半径与光子球半径的下界，明确给出辅助函数假设、WEC条件下的推导及反例构造，属于广义相对论基础中强场时空几何的严谨理论分析，并附带质量依赖上界的讨论；虽然引用数据为空，但作为较新的预印本不因此扣分。",
+  "title_zh": "在$n$维爱因斯坦引力中，阴影半径下界比光子球半径下界更稳健",
+  "abstract_zh": "光子球和黑洞阴影是强场时空两个密切相关的几何特征：光子球是由圆形零测地线族叶化的超曲面，而阴影边界由零测地线俘获的临界碰撞参数决定。对于$n$维（$n\\ge4$）爱因斯坦引力中具有各向异性物质的静态、球对称、渐近平坦黑洞，我们推导了阴影半径和光子球半径的下界，并比较了它们的物质假设。假设辅助函数$Ξ(r)$在视界与光子球之间满足$-ρ\\leΞ\\le p_r$和$(r^2Ξ)'\\ge0$，我们建立$r_γ\\ge[(n-1)/2]^{1/(n-3)}r_H$，其中$r_H$是事件视界。将阴影半径写为$r_{\\mathrm{sh}}=[\\max_{r>r_H}U(r)]^{-1/2}$，其中$U(r)$是零有效势，我们仅使用$ρ\\ge0$和$ρ+p_r\\ge0$（二者均由弱能量条件（WEC）蕴含）得到$r_{\\mathrm{sh}}/r_H\\ge[(n-1)/2]^{1/(n-3)}\\sqrt{(n-1)/(n-3)}$。该阴影下界与光子球的数量无关，也不要求光子球下界证明中所用的额外物质条件。在这个意义上，阴影半径的下界比光子球半径的下界更稳健。一个满足WEC的四维构型——在应力张量层面表述，未指定物质拉格朗日量或已确立的动力学稳定性——具有单一的外部光子球，并遵守阴影下界，却违反光子球下界不等式，从而即使两个半径都与同一光子球相关，也展示了这种区别。在附录~A中，我们还推导了在WEC、强能量条件以及适当渐近衰减假设下的质量依赖上界。",
+  "keywords_en": [
+    "photon sphere",
+    "black hole shadow",
+    "null geodesic",
+    "weak energy condition",
+    "Einstein gravity",
+    "strong-field spacetime",
+    "shadow radius",
+    "lower bound"
+  ],
+  "keywords_zh": [
+    "光子球",
+    "黑洞阴影",
+    "零测地线",
+    "弱能量条件",
+    "爱因斯坦引力",
+    "强场时空",
+    "阴影半径",
+    "下界"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-21T02:19:27.623329Z"
+}

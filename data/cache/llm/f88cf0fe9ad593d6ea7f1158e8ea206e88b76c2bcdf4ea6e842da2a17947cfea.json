@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "black_hole_thermodynamics",
+  "secondary_topics": [
+    "general_relativity_foundations"
+  ],
+  "scores": {
+    "theory_depth": 26,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 6,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 73,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文针对Kerr-AdS黑洞热力学第一定律在渐近旋转参考系中失效的问题，基于Kerr-Schild形式与Barnich-Compère方法构造守恒量并给出可积性条件，直接涉及黑洞热力学与广义相对论基础，理论深度和方法性信号较强，值得点击阅读。",
+  "title_zh": "运用Kerr-Schild形式处理Kerr-反de Sitter中荷的可积性",
+  "abstract_zh": "Gibbons、Perry和Pope（GPP）发现，Kerr-反de Sitter（Kerr-AdS）的黑洞热力学第一定律在渐近非旋转参考系中成立，但在渐近旋转参考系中不成立。Hajian和Sheikh-Jabbari（HSJ）等人将第一定律与同Killing向量$\\chi$相联系的Hamiltonian荷$H_\\chi$联系起来。正如HSJ所示，第一定律在GPP的旋转参考系中失效，原因在于其时间平移Killing向量具有不可积的$H_\\chi$。我将Barnich和Compère的方法推广到真空Kerr-Schild时空，为每个$\\chi$赋予一个守恒量$H^I_\\chi$，在Kerr-AdS中它由某个$(D-2)$-形式的积分给出（该形式与文献中的超势相关），积分区域为包围黑洞的任意闭合曲面。在Kerr-AdS的（固定$\\Lambda$）解空间内作变分$\\delta$时，我证明$\\delta H_\\chi=\\delta H^I_\\chi- H^I_{\\hat\\delta\\chi}$，其中$\\hat\\delta\\chi^a$是$\\chi^a$在保持反de Sitter（AdS）背景固定的坐标下的变分。因此，$H_\\chi$可积当且仅当$H^I_{\\hat\\delta\\chi}$是一个全变分。这一可积性条件与例如HSJ的条件相关，并涵盖已知情形：对于GPP的非旋转参考系，$\\hat\\delta\\chi^a = 0$且$H_\\chi= H^I_\\chi$；而对于其旋转参考系，由于$\\hat\\delta\\chi^a\\neq 0$且$H^I_{\\hat\\delta\\chi}$不是全变分，$H_\\chi$不可积。这从几何上解释了第一定律为何在非旋转参考系中成立：其Killing向量的方向相对于AdS背景是固定的。其他例子：Alternative Thermodynamic Theory向量有$\\hat\\delta\\chi^a\\neq 0$但$H^I_{\\hat\\delta\\chi} = 0$。对于$\\chi= 2\\pi\\zeta/\\kappa$（其中$\\zeta$与视界零生成元相切，$\\kappa$为表面引力），$H^I_{\\hat\\delta\\chi}$等于欧几里得作用量的变分。",
+  "keywords_en": [
+    "Kerr-AdS",
+    "Kerr-Schild form",
+    "black hole thermodynamics",
+    "first law",
+    "Hamiltonian charges",
+    "integrability",
+    "Killing vectors",
+    "superpotentials",
+    "Euclidean action"
+  ],
+  "keywords_zh": [
+    "Kerr-AdS",
+    "Kerr-Schild形式",
+    "黑洞热力学",
+    "第一定律",
+    "Hamiltonian荷",
+    "可积性",
+    "Killing向量",
+    "超势",
+    "欧几里得作用量"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-21T02:19:08.553179Z"
+}

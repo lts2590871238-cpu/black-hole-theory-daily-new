@@ -4,8 +4,8 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.17280",
     "arxiv_id": "2612.17280",
-    "arxiv_version": 1,
-    "inspire_id": "3241156",
+    "arxiv_version": 2,
+    "inspire_id": null,
     "doi": null,
     "title_en": "Reconstructing Cosmological Gravitational Wave Backgrounds with DECIGO under Foreground Uncertainty",
     "abstract_en": "We present Fisher matrix forecasts for DECIGO parameter reconstruction of stochastic gravitational wave backgrounds from first-order phase transitions, scalar-induced gravitational waves, and cosmic strings. For each source, we compare instrument-only forecasts with forecasts that include a binary-neutron-star foreground and its correlated contribution to the cross-correlation variance, and we separately assess the effects that arise from marginalizing over the foreground's local merger rate density $R_0$. This decomposition allows us to isolate the loss of sensitivity caused by the foreground's presence from the additional degradation in parameter precision that arises when its normalization is unknown and must be jointly fitted. Across all benchmarks normalized to a signal-to-noise ratio of $ρ=10$ in the absence of any foreground, including the binary-neutron-star foreground reduces the signal-to-noise ratio substantially. The penalty from marginalizing over $R_0$ is however strongly source-dependent. These results show that comparable detection significance need not imply comparable parameter precision, as the impact of the foreground uncertainty on source reconstruction depends strongly on spectral morphology and characteristic frequency, and must therefore be assessed on a source-by-source basis.",
@@ -18,31 +18,23 @@
       "astro-ph.CO",
       "astro-ph.IM"
     ],
-    "submitted_at": "2026-12-10T00:00:00Z",
-    "updated_at": "2026-12-12T06:16:07.219061Z",
-    "document_types": [
-      "article"
-    ],
+    "submitted_at": "2026-12-10T18:45:40Z",
+    "updated_at": "2026-12-17T19:37:42Z",
+    "document_types": [],
     "journal_ref": null,
     "publication_info": [],
-    "citation_count": 0,
-    "citation_count_without_self_citations": 0,
-    "abs_url": "https://arxiv.org/abs/2612.17280v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.17280v1",
-    "inspire_url": "https://inspirehep.net/literature/3241156",
-    "is_update": false,
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.17280v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.17280v2",
+    "inspire_url": null,
+    "is_update": true,
     "source_provenance": [
       {
         "source": "arxiv",
         "record_id": "2612.17280",
-        "fetched_at": "2026-12-14T05:18:52.621375Z",
-        "url": "https://arxiv.org/abs/2612.17280v1"
-      },
-      {
-        "source": "inspire",
-        "record_id": "3241156",
-        "fetched_at": "2026-12-14T05:18:52.621375Z",
-        "url": "https://inspirehep.net/literature/3241156"
+        "fetched_at": "2026-12-21T02:17:09.057666Z",
+        "url": "https://arxiv.org/abs/2612.17280v2"
       }
     ],
     "is_demo": false
@@ -68,44 +60,44 @@
     "primary_topic": "pta",
     "secondary_topics": [],
     "scores": {
-      "theory_depth": 12,
-      "methodological_rigor": 16,
+      "theory_depth": 14,
+      "methodological_rigor": 15,
       "novelty": 9,
       "clarity": 9,
-      "metadata_quality": 6,
+      "metadata_quality": 7,
       "community_signal": 0,
-      "other": 5
+      "other": 6
     },
-    "total_score": 57,
+    "total_score": 60,
     "reject_reason_zh": "",
-    "selection_reason_zh": "该文用Fisher矩阵对DECIGO重建随机引力波背景（一级相变、标量诱导引力波、宇宙弦）作预测，并系统分解双中子星前景及其并合率密度边缘化带来的灵敏度与参数精度损失，方法清晰、结论有实用价值，适合点击阅读。",
-    "title_zh": "在前景不确定性下用DECIGO重建宇宙学引力波背景",
-    "abstract_zh": "我们给出DECIGO对来自一级相变、标量诱导引力波和宇宙弦的随机引力波背景进行参数重建的Fisher矩阵预测。对每种源，我们比较仅含仪器的预测与包含双中子星前景及其对互相关方差相关贡献的预测，并单独评估对前景局部并合率密度$R_0$进行边缘化所产生的影响。这种分解使我们能够把前景存在造成的灵敏度损失，与前景归一化未知、必须联合拟合时产生的参数精度额外退化区分开来。在所有在无任何前景时归一化到信噪比$ρ=10$的基准情形中，加入双中子星前景都会显著降低信噪比。然而，对$R_0$进行边缘化所带来的惩罚强烈依赖于源。这些结果表明，可比的探测显著性并不必然意味着可比的参数精度，因为前景不确定性对源重建的影响强烈依赖于谱形态和特征频率，因此必须逐源进行评估。",
+    "selection_reason_zh": "该文以Fisher矩阵系统评估DECIGO对随机引力波背景的参数重建，明确分离了双中子星前景的存在效应与前景归一化未知需联合拟合带来的额外退化，并指出探测显著度与参数精度不能等同，具有较高的方法学价值和清晰的问题设定，适合点击阅读。",
+    "title_zh": "前景不确定下用DECIGO重建宇宙学引力波背景",
+    "abstract_zh": "我们给出了DECIGO对来自一阶相变、标量诱导引力波和宇宙弦的随机引力波背景进行参数重建的Fisher矩阵预测。对于每一种源，我们比较了仅考虑仪器的预测与包含双中子星前景及其对互相关方差相关贡献的预测，并分别评估了对前景局域并合率密度 $R_0$ 进行边缘化所产生的影响。这种分解使我们能够将前景存在导致的灵敏度损失，与前景归一化未知且必须联合拟合时出现的参数精度额外退化区分开来。在所有在无前景情况下归一化到信噪比 $ρ=10$ 的基准中，包含双中子星前景都会显著降低信噪比。然而，对 $R_0$ 进行边缘化所带来的代价强烈依赖于源。这些结果表明，可比的探测显著度并不意味着可比的参数精度，因为前景不确定性对源重建的影响强烈依赖于谱形态和特征频率，因此必须逐源进行评估。",
     "keywords_en": [
-      "stochastic gravitational wave background",
       "DECIGO",
+      "stochastic gravitational wave background",
       "Fisher matrix",
-      "foreground uncertainty",
-      "binary neutron star",
-      "first-order phase transition",
+      "binary neutron star foreground",
+      "first-order phase transitions",
       "scalar-induced gravitational waves",
-      "cosmic strings"
+      "cosmic strings",
+      "parameter reconstruction"
     ],
     "keywords_zh": [
-      "随机引力波背景",
       "DECIGO",
+      "随机引力波背景",
       "Fisher矩阵",
-      "前景不确定性",
-      "双中子星",
-      "一级相变",
+      "双中子星前景",
+      "一阶相变",
       "标量诱导引力波",
-      "宇宙弦"
+      "宇宙弦",
+      "参数重建"
     ],
     "translation_warning": "",
     "model": "deepseek:deepseek-v4-flash",
     "prompt_version": "curation-2026-11-13.1",
     "schema_version_used": "curation-schema-1.0",
-    "created_at": "2026-12-11T12:08:29.103724Z"
+    "created_at": "2026-12-21T02:19:19.124745Z"
   },
   "published_at": "2026-12-11T12:08:29.104196Z"
 }
