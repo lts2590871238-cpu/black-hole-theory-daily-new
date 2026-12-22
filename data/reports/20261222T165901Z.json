@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-22T16:59:01.103312Z",
+  "completed_at": "2026-12-22T17:01:36.007058Z",
+  "status": "degraded",
+  "fetched_arxiv": 1010,
+  "fetched_inspire": 1520,
+  "normalized": 2530,
+  "deduplicated": 2126,
+  "candidates": 109,
+  "selected": 15,
+  "new_selected": 3,
+  "pending_candidates": 15,
+  "review_queue": 0,
+  "rejected": 2017,
+  "llm_calls": 4,
+  "cached_decisions": 11,
+  "errors": [
+    "arXiv query 4 page 7 incomplete: HTTPError: 429 Client Error: Too Many Requests for url: https://export.arxiv.org/api/query?search_query=%28cat%3Agr-qc+OR+cat%3Ahep-th+OR+cat%3Aastro-ph.HE%29&start=600&max_results=100&sortBy=lastUpdatedDate&sortOrder=descending"
+  ]
+}
