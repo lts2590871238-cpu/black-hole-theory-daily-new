@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 20,
+    "methodological_rigor": 16,
+    "novelty": 12,
+    "clarity": 8,
+    "metadata_quality": 6,
+    "community_signal": 2,
+    "other": 6
+  },
+  "total_score": 70,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文提出利用高功率调幅连续波月球激光测距作为μHz随机引力波背景探测器，直接涉及脉冲星计时阵列所对应的随机引力波背景探测主题，并给出具体的灵敏度预报与观测策略，因此值得进一步阅读。",
+  "title_zh": "高功率调幅连续波月球激光测距作为 μHz 随机引力波背景探测器",
+  "abstract_zh": "高功率调幅连续波月球激光测距（AM-CW LLR）是一种被提议的随机引力波背景（SGWB）实验，用于测量引力波驱动的地月轨道漂移与扩散。其观测量是由一个单独分辨的单个空心角锥后向反射器（HCCR）返回的 GHz 调制包络的相干相位，该相位被转换为绝对距离，并通过其随时间变化的均值和协方差进行分析。响应出现在月球轨道谐波处；主导的低偏心率通道中心位于 $f_2=0.847245\\,μ{\\rm Hz}$，而五年宽带预报适用于在该共振附近、在分辨率尺度 $T_{\\rm obs}^{-1}=6.34\\,$nHz 上光滑的谱。一个标量 1-kW、1064-nm 链路模型给出 $5.893\\times10^3$ 个探测到的光子 s$^{-1}$，以及在 100 s 内、可忽略背景下的 88.8-124.3$\\,μ$m 光子贡献，而预报采用 80 和 50$\\,μ$m 的预计总距离精度。在协方差主导的弱信号区间，$Ω_{\\rm gw}^{95}\\proptoσ_R^2ν_{\\rm Eff}^{-1}T_{\\rm obs}^{-4}$。使用已发表的地月响应归一化，条件性五年 95% 阈值为：对于 80$\\,μ$m 和 $500\\,{\\rm yr}^{-1}$，为 $1.86\\times10^{-7}~D_{\\rm tot}$；对于 50$\\,μ$m 和 $1500\\,{\\rm yr}^{-1}$，为 $2.42\\times10^{-8}D_{\\rm tot}$，其中 $D_{\\rm tot}$ 是全分析阈值除以单位因子响应锚定预报。如果端到端校准、采样和边缘化给出 $D_{\\rm tot}\\le D_{\\rm max}\\simeq1.1473$，那么更高性能的观测活动在五年内达到 $Ω_{\\rm gw}=7.08\\times10^{-8}$ 的名义源统计阈值。这些可测量的性能和信息保留要求将高功率 AM-CW LLR 定义为在 $0.85\\,μ{\\rm Hz}$ 地月共振处的一项定量 SGWB 实验。",
+  "keywords_en": [
+    "stochastic gravitational-wave background",
+    "lunar laser ranging",
+    "Earth-Moon orbit",
+    "amplitude-modulated continuous-wave",
+    "phase measurement",
+    "corner-cube retroreflector",
+    "orbital harmonics",
+    "sensitivity forecast"
+  ],
+  "keywords_zh": [
+    "随机引力波背景",
+    "月球激光测距",
+    "地月轨道",
+    "调幅连续波",
+    "相位测量",
+    "角锥后向反射器",
+    "轨道谐波",
+    "灵敏度预报"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-22T08:01:43.363497Z"
+}
