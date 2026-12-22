@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "pta",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 14,
+    "methodological_rigor": 17,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 63,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文以Gaia DR4类星体自行观测构建1.59百万元样本，系统处理天体测量不确定度、天区覆盖与残余系统误差，并用矢量球谐与Hellings–Downs相关两种方法开展随机引力波背景搜索与注入-恢复模拟；与脉冲星计时阵列所共同考察的低频随机引力波背景及相关性方法高度相关，方法学细节充分，值得点击进一步阅读。",
+  "title_zh": "利用Gaia DR4开展低频随机引力波背景搜索：天体测量系统误差与灵敏度",
+  "abstract_zh": "对遥远类星体的天体测量观测为在极低频段搜寻引力波（GWs）提供了一种互补途径。Gaia测量的自行（PMs）可以揭示由引力波引起的大尺度角关联，但其解释需要谨慎处理天体测量不确定度、天区覆盖以及残余系统误差。我们研究Gaia DR4中类星体的大尺度自行场，并评估其对随机引力波背景（SGWB）的灵敏度。我们构建了一个包含159万个类星体的样本，并开发了一种像素化方案，该方案保留了单个自行测量的完整协方差信息。我们对单源数据和像素化数据分别应用两种互补方法：矢量球谐（VSH）与Hellings–Downs相关（HDC）。使用平面波引力波信号进行的蒙特卡洛注入-恢复模拟评估了振幅与方向的可恢复性。VSH分析给出的全局旋转与滑移估计与先前的测定结果一致。两种方法都揭示了一个大尺度四极分量，由HDC对应到特征应变 $h_c\\sim1.2\\times10^{-11}$。VSH估计与之处于同一量级，像素化数据为 $h_c\\sim0.5\\times10^{-11}$，单源数据为 $\\sim1.3\\times10^{-11}$。像素化降低了所恢复的四极功率，同时保留了其主要角结构。模拟表明，约 $10^{-11}$ 量级的振幅能够在至少50%的实现中实现可靠的振幅恢复以及在 $10^\\circ$ 以内的主轴方向确定。这些结果证明了将像素化、VSH与HDC方法结合起来用于Gaia天体测量引力波搜索的潜力。",
+  "keywords_en": [
+    "stochastic gravitational-wave background",
+    "Gaia astrometry",
+    "quasar proper motions",
+    "Hellings-Downs correlation",
+    "vector spherical harmonics",
+    "astrometric systematics"
+  ],
+  "keywords_zh": [
+    "随机引力波背景",
+    "Gaia天体测量",
+    "类星体自行",
+    "Hellings–Downs相关",
+    "矢量球谐",
+    "天体测量系统误差"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-22T03:59:55.428494Z"
+}
