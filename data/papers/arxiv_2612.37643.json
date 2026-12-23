@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.37643",
@@ -33,13 +34,13 @@
       {
         "source": "arxiv",
         "record_id": "2612.37643",
-        "fetched_at": "2026-12-23T11:48:25.344711Z",
+        "fetched_at": "2026-12-23T16:45:11.131509Z",
         "url": "https://arxiv.org/abs/2612.37643v1"
       },
       {
         "source": "inspire",
         "record_id": "3246711",
-        "fetched_at": "2026-12-23T11:48:25.344711Z",
+        "fetched_at": "2026-12-23T16:45:11.131509Z",
         "url": "https://inspirehep.net/literature/3246711"
       }
     ],
@@ -59,8 +60,34 @@
     "reasons": [],
     "deterministic_score": 25
   },
-  "queue_reason": "评分或翻译失败；后续自动重试",
-  "attempts": 1,
-  "retry_after": "2026-12-23T13:52:09.946846+00:00",
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "black_hole_thermodynamics",
+    "secondary_topics": [
+      "general_relativity_foundations"
+    ],
+    "scores": {
+      "theory_depth": 26,
+      "methodological_rigor": 17,
+      "novelty": 12,
+      "clarity": 8,
+      "metadata_quality": 9,
+      "community_signal": 2,
+      "other": 2
+    },
+    "total_score": 76,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文研究三维真空爱因斯坦引力中因果菱形（causal diamonds）在任意宇宙学常数下的零锥/特征初值量子化，涉及引力熵的粘合论证及旋转 BTZ 黑洞态密度与对数修正，主题契合黑洞热力学，并兼具广义相对论基础（正则量子化/特征形式）的方法论深度，值得点读。",
+    "title_zh": "零锥量子化与三维引力中的态数计数",
+    "abstract_zh": "我们研究了具有任意宇宙学常数的三维真空爱因斯坦引力中因果菱形的量子化。遵循在相交零超曲面上的引力特征表述，我们允许其公共类空圆的几何发生涨落，并在焦散形成之前将零生成元终止于类空帽上。我们求解了特征约束，导出了约化的辛形式，并确定了边界数据允许圆盘填充所需的整体条件。随后我们在圆形解的邻域内构造了一种量子化，并检验对引力时钟的上界是否足以限制可及态的数量。我们发现，每一个非平凡的时钟扇区都保持为无限维的，即使附加一个关于法向联络对横向约束的积分贡献的任意小的正上界也是如此。我们解释了这一结果如何与不存在局域引力自由度相容，并考察了它对于支撑引力熵的粘合论证的含义。最后，我们将所得的洛伦兹处方与旋转 BTZ 黑洞的半经典态密度进行比较，并确定熵的对数修正如何依赖于系综的选择。",
+    "keywords_en": [],
+    "keywords_zh": [],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-23T16:48:31.088196Z"
+  },
+  "published_at": "2026-12-23T16:48:31.088712Z"
 }
