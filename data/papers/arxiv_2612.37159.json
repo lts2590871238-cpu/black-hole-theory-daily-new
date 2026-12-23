@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.37159",
+    "arxiv_id": "2612.37159",
+    "arxiv_version": 1,
+    "inspire_id": "3246699",
+    "doi": null,
+    "title_en": "From photonic crystal to differential geometry: metric-free discrete electrodynamics of a cylindrical fiber Bragg grating",
+    "abstract_en": "We discuss the geometric formulation of a cylindrical fiber Bragg grating in terms of the exterior algebra. First we write Maxwell equations in the premetric form and express the material relations as $G=Y\\star_g F$, where $g$ is the optical metric and $Y$ is the admittance. Then, by taking the affine connection of the laboratory to be flat and torsion-free, we describe the dielectric medium in terms of symmetric teleparallel geometry. For a static non-magnetic medium we obtain $W=Q-4P=\\frac{1}{2}\\mathrm{d}\\ln\\varepsilon$, where $Q$ and $P$ are the first and second traces of non-metricity, respectively. We show that $W$ is Weyl invariant when the affine connection is kept fixed and use it to rewrite the source-free Maxwell equations for smooth profiles. For a piecewise-constant permittivity this 1-form is supported at the material interfaces. Next we study the discrete formulation of the same problem on the cylindrical Yee lattice. By using the fields obtained from finite-difference time-domain simulations of a 200-period grating we reconstruct the discrete Hodge operators. The discrete Faraday and Ampère laws are satisfied to relative residuals below $5\\times10^{-7}$. We find anisotropic averaging at radial interfaces and point sampling at axial interfaces. Finally we compare the numerical spectrum of the fundamental mode with coupled-mode theory and find that the dip-based estimates of the coupling constant agree with its value to within $0.6\\,\\%$.",
+    "authors": [
+      "Gökay Gökcan",
+      "Hasan Oğuz",
+      "Ertan Kök",
+      "Muzaffer Adak"
+    ],
+    "categories": [
+      "physics.optics",
+      "gr-qc",
+      "math-ph",
+      "physics.comp-ph"
+    ],
+    "submitted_at": "2026-12-22T00:00:00Z",
+    "updated_at": "2026-12-23T08:52:33.485944Z",
+    "document_types": [
+      "article"
+    ],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
+    "abs_url": "https://arxiv.org/abs/2612.37159v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.37159v1",
+    "inspire_url": "https://inspirehep.net/literature/3246699",
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.37159",
+        "fetched_at": "2026-12-23T11:48:25.344711Z",
+        "url": "https://arxiv.org/abs/2612.37159v1"
+      },
+      {
+        "source": "inspire",
+        "record_id": "3246699",
+        "fetched_at": "2026-12-23T11:48:25.344711Z",
+        "url": "https://inspirehep.net/literature/3246699"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "metric_affine_gravity",
+      "modified_gravity"
+    ],
+    "high_weight_hits": [
+      "symmetric teleparallel"
+    ],
+    "medium_weight_hits": [
+      "affine connection",
+      "non-metricity"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 45
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "metric_affine_gravity",
+    "secondary_topics": [
+      "modified_gravity"
+    ],
+    "scores": {
+      "theory_depth": 22,
+      "methodological_rigor": 16,
+      "novelty": 12,
+      "clarity": 8,
+      "metadata_quality": 8,
+      "community_signal": 1,
+      "other": 7
+    },
+    "total_score": 74,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文以微分几何（外代数、预度规麦克斯韦方程、仿射联络与对称远平行几何）系统刻画圆柱光纤布拉格光栅，明确处理非度规性张量的迹并引入 Weyl 不变的 1-形式 W，属于度量-仿射几何框架下的应用性研究；虽以光子学问题为落点，但核心几何构造与 metric_affine_gravity 主题相关，因此值得点击进一步阅读。",
+    "title_zh": "从光子晶体到微分几何：圆柱光纤布拉格光栅的无度规离散电动力学",
+    "abstract_zh": "我们以外部代数的语言讨论圆柱光纤布拉格光栅的几何表述。首先我们将麦克斯韦方程写成预度规形式，并将材料关系表述为 $G=Y\\star_g F$，其中 $g$ 是光学度规，$Y$ 是导纳。然后，通过取实验室的仿射联络为平坦且无挠，我们用对称远平行几何来描述该电介质。对于静态非磁性介质，我们得到 $W=Q-4P=\\frac{1}{2}\\mathrm{d}\\ln\\varepsilon$，其中 $Q$ 和 $P$ 分别是非度规性张量的第一迹和第二迹。我们证明，当仿射联络保持固定时 $W$ 是 Weyl 不变的，并用它来对光滑分布改写无源麦克斯韦方程。对于分段常数介电常数，这个 1-形式支集在材料界面上。接下来，我们研究同一问题在圆柱 Yee 格点上的离散表述。利用对 200 周期光栅的时域有限差分模拟所得到的场，我们重构离散 Hodge 算子。离散法拉第定律与安培定律满足，相对残差低于 $5\\times10^{-7}$。我们发现在径向界面上存在各向异性平均，而在轴向界面上则是点采样。最后，我们将基模的数值谱与耦合模理论进行比较，发现基于凹陷估计的耦合常数与真值的一致程度在 $0.6\\,\\%$ 以内。",
+    "keywords_en": [
+      "symmetric teleparallel geometry",
+      "non-metricity",
+      "affine connection",
+      "premetric electrodynamics",
+      "exterior algebra",
+      "Weyl invariance",
+      "Yee lattice",
+      "discrete Hodge operators",
+      "fiber Bragg grating",
+      "coupled-mode theory"
+    ],
+    "keywords_zh": [
+      "对称远平行几何",
+      "非度规性",
+      "仿射联络",
+      "预度规电动力学",
+      "外代数",
+      "Weyl 不变性",
+      "Yee 格点",
+      "离散 Hodge 算子",
+      "光纤布拉格光栅",
+      "耦合模理论"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-23T11:52:02.335019Z"
+  },
+  "published_at": "2026-12-23T11:52:02.335531Z"
+}
