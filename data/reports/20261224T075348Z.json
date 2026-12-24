@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-24T07:53:48.115539Z",
+  "completed_at": "2026-12-24T07:57:56.130928Z",
+  "status": "degraded",
+  "fetched_arxiv": 1570,
+  "fetched_inspire": 1532,
+  "normalized": 3102,
+  "deduplicated": 2400,
+  "candidates": 144,
+  "selected": 16,
+  "new_selected": 8,
+  "pending_candidates": 18,
+  "review_queue": 2,
+  "rejected": 2256,
+  "llm_calls": 14,
+  "cached_decisions": 3,
+  "errors": [
+    "arxiv:2612.39140: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 1 column 422 [type=json_invalid, input_value='{\"relevant\":true,\"primar...ranslation_warning\":\"\"}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+  ]
+}

@@ -4,11 +4,11 @@
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.21104",
     "arxiv_id": "2612.21104",
-    "arxiv_version": 1,
-    "inspire_id": "3242289",
+    "arxiv_version": 2,
+    "inspire_id": null,
     "doi": null,
     "title_en": "Proof of Bartnik's cosmological splitting conjecture",
-    "abstract_en": "Bartnik conjectured that a globally hyperbolic spacetime with compact Cauchy hypersurfaces, which is timelike geodesically complete and satisfies the timelike convergence condition, splits isometrically as a product of a line with a compact Riemannian manifold. We prove this conjecture. By previous work on Cauchy Busemann functions, a counterexample would contain a non-empty future cosmological horizon, separated from the past one by a cosmological wall. The known rigidity results for null hypersurfaces through null lines need null geodesic completeness, which is not among Bartnik's assumptions. We replace it by timelike completeness through a volume argument: timelike midpoints of maximal segments fill a definite fraction of the volume, and they escape to infinity together with their endpoints. This yields a focusing theorem for null fronts without null completeness, and, combined with a null maximum principle requiring the expansion inequalities only at points of second differentiability, a variant of Galloway's null splitting theorem under global hyperbolicity, the timelike convergence condition and timelike geodesic completeness. On an early Cauchy hypersurface the horizon is then smooth, with marginal cuts. A stability argument produces an inner collar of non-positive expansion, and a deformation of this collar in the product of the spacetime with a spacelike line, tested against the lift of a calibrated timelike ray, gives the final contradiction.",
+    "abstract_en": "We prove Bartnik's conjecture: a globally hyperbolic spacetime with compact Cauchy hypersurfaces, which is timelike geodesically complete and satisfies the timelike convergence condition, splits isometrically as a product of a line with a compact Riemannian manifold. The methods are based on the theory of Cauchy Busemann functions and on the study of the cosmological horizon which a counterexample would contain. The lack of null geodesic completeness among the assumptions is overcome by working in the product of the spacetime with a spacelike line, whose non-horizontal null geodesics project to timelike geodesics of the spacetime. These methods lead to further results for globally hyperbolic spacetimes. Assuming only a lower bound on the timelike Ricci curvature, we prove a variant of Galloway's null splitting theorem, in which null completeness is replaced by timelike completeness, and a version of Penrose's singularity theorem, which concludes timelike, besides null, geodesic incompleteness. Under the timelike convergence condition, we also obtain a version of the Hawking--Penrose theorem in which no genericity condition is assumed and the incomplete geodesic is timelike, the only exceptions being the products above.",
     "authors": [
       "Ettore Minguzzi",
       "Argam Ohanyan",
@@ -18,31 +18,23 @@
       "math.DG",
       "gr-qc"
     ],
-    "submitted_at": "2026-12-13T00:00:00Z",
-    "updated_at": "2026-12-16T14:32:16.047030Z",
-    "document_types": [
-      "article"
-    ],
+    "submitted_at": "2026-12-13T19:44:06Z",
+    "updated_at": "2026-12-23T17:58:53Z",
+    "document_types": [],
     "journal_ref": null,
     "publication_info": [],
-    "citation_count": 0,
-    "citation_count_without_self_citations": 0,
-    "abs_url": "https://arxiv.org/abs/2612.21104v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.21104v1",
-    "inspire_url": "https://inspirehep.net/literature/3242289",
-    "is_update": false,
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.21104v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.21104v2",
+    "inspire_url": null,
+    "is_update": true,
     "source_provenance": [
       {
         "source": "arxiv",
         "record_id": "2612.21104",
-        "fetched_at": "2026-12-16T15:37:36.134687Z",
-        "url": "https://arxiv.org/abs/2612.21104v1"
-      },
-      {
-        "source": "inspire",
-        "record_id": "3242289",
-        "fetched_at": "2026-12-16T15:37:36.134687Z",
-        "url": "https://inspirehep.net/literature/3242289"
+        "fetched_at": "2026-12-24T07:53:48.115539Z",
+        "url": "https://arxiv.org/abs/2612.21104v2"
       }
     ],
     "is_demo": false
@@ -54,63 +46,66 @@
       "general_relativity_foundations"
     ],
     "high_weight_hits": [
-      "global hyperbolicity"
+      "geodesic incompleteness",
+      "singularity theorem"
     ],
     "medium_weight_hits": [
       "null geodesic"
     ],
     "negative_hits": [],
     "reasons": [],
-    "deterministic_score": 35
+    "deterministic_score": 60
   },
   "decision": {
     "schema_version": "1.0",
     "relevant": true,
     "primary_topic": "general_relativity_foundations",
-    "secondary_topics": [],
+    "secondary_topics": [
+      "modified_gravity"
+    ],
     "scores": {
-      "theory_depth": 30,
-      "methodological_rigor": 18,
-      "novelty": 15,
+      "theory_depth": 28,
+      "methodological_rigor": 17,
+      "novelty": 14,
       "clarity": 9,
       "metadata_quality": 8,
-      "community_signal": 3,
-      "other": 9
+      "community_signal": 2,
+      "other": 6
     },
-    "total_score": 92,
+    "total_score": 84,
     "reject_reason_zh": "",
-    "selection_reason_zh": "该文直接处理广义相对论基础中的全局双曲性、时间测地完备性、时间收敛条件与宇宙学分裂猜想，证明 Bartnik 猜想，并以体积论证、零曲面聚焦定理、零最大原理及稳定性论证形成完整的理论链条，具有较高理论深度和原创性，值得点击进一步阅读。",
-    "title_zh": "Bartnik 宇宙学分裂猜想的证明",
-    "abstract_zh": "Bartnik 曾猜想：一个具有紧致 Cauchy 超曲面、时间测地完备且满足时间收敛条件的全局双曲时空，等距分裂为一条直线与一个紧致黎曼流形的乘积。我们证明了这一猜想。根据此前关于 Cauchy Busemann 函数的工作，一个反例会包含一个非空的未来宇宙学视界，并由一道宇宙学墙与过去视界分隔。已知的关于通过零线的零超曲面的刚性结果需要零测地完备性，而这不是 Bartnik 的假设之一。我们通过一个体积论证以时间完备性替代它：极大线段的时间中点填充一个确定比例的体积，并且它们连同其端点一起逃逸到无穷远。这给出了无需零完备性的零前沿聚焦定理，并与一个仅在二阶可微点要求膨胀不等式的零最大原理相结合，得到 Galloway 零分裂定理的一个变体，其假设为全局双曲性、时间收敛条件以及时间测地完备性。于是，在一个早期 Cauchy 超曲面上，视界是光滑的，并具有边缘割线。一个稳定性论证产生一个具有非正膨胀的内侧领域，而在时空与一条类空直线的乘积中对这个领域作形变，并用一条校准时间射线的提升来检验，最终给出矛盾。",
+    "selection_reason_zh": "该论文直接处理广义相对论基础中的全局因果结构、测地完备性、奇点定理与分裂定理，具有较高的理论深度与方法结构性，属于基础性理论贡献；对关心时空几何与奇点概念的读者值得进一步阅读。",
+    "title_zh": "Bartnik 宇宙分裂猜想的证明",
+    "abstract_zh": "我们证明 Bartnik 的猜想：一个具有紧 Cauchy 超曲面、类时测地完备且满足类时收敛条件的全局双曲时空，等距分裂为一条直线与一个紧黎曼流形的乘积。方法基于 Cauchy Busemann 函数理论，以及对反例所会包含的宇宙视界的研究。假设中缺乏零测地完备性这一问题，通过在该时空与一条类空直线的乘积中工作来克服，其中非水平的零测地线投影为时空本身的类时测地线。这些方法还进一步给出关于全局双曲时空的若干结果。仅假设类时 Ricci 曲率有一个下界，我们证明了 Galloway 零分裂定理的一个变体，其中零完备性被类时完备性替代；并证明 Penrose 奇点定理的一个版本，其结论除了零测地不完备外还给出类时测地不完备。在类时收敛条件下，我们还得到一个 Hawking--Penrose 定理的版本，其中不假设一般性条件，且不完备的测地线是类时的，唯一的例外是上述乘积时空。",
     "keywords_en": [
       "Bartnik conjecture",
       "cosmological splitting",
-      "global hyperbolicity",
-      "timelike geodesic completeness",
-      "timelike convergence condition",
+      "Cauchy hypersurface",
+      "Busemann functions",
       "cosmological horizon",
-      "null focusing theorem",
-      "null maximum principle",
+      "timelike geodesic completeness",
       "null splitting theorem",
-      "Cauchy hypersurface"
+      "singularity theorems",
+      "geodesic incompleteness",
+      "global hyperbolicity"
     ],
     "keywords_zh": [
       "Bartnik 猜想",
-      "宇宙学分裂",
-      "全局双曲性",
-      "时间测地完备性",
-      "时间收敛条件",
-      "宇宙学视界",
-      "零聚焦定理",
-      "零最大原理",
+      "宇宙分裂",
+      "Cauchy 超曲面",
+      "Busemann 函数",
+      "宇宙视界",
+      "类时测地完备性",
       "零分裂定理",
-      "Cauchy 超曲面"
+      "奇点定理",
+      "测地不完备性",
+      "全局双曲性"
     ],
     "translation_warning": "",
     "model": "deepseek:deepseek-v4-flash",
     "prompt_version": "curation-2026-11-13.1",
     "schema_version_used": "curation-schema-1.0",
-    "created_at": "2026-12-15T06:52:29.697189Z"
+    "created_at": "2026-12-24T07:57:05.409031Z"
   },
   "published_at": "2026-12-15T06:52:29.697665Z"
 }
