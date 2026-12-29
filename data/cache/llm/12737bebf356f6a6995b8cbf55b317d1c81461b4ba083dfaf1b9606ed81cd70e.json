@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "general_relativity_foundations",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 20,
+    "methodological_rigor": 18,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 7,
+    "community_signal": 0,
+    "other": 6
+  },
+  "total_score": 70,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "该文面向广义相对论自身的极端质量比旋近自洽演化问题，明确在史瓦西时空、超曲面紧致化至未来类光无穷远的条件下构建并验证(1+1)维时域有效源数值框架，包含后绝热阶误差控制、 puncture/有效源构造、Chebyshev 源表和固定轨道基准与多分辨率收敛测试；理论设定和数值验证体系具体，适合点开进一步阅读。",
+  "title_zh": "史瓦西时空中标量电荷旋近的长期自洽自力演化：$(1+1)$维时域有效源框架",
+  "abstract_zh": "我们给出一个$(1+1)$维时域有效源框架的数值方法及验证，用于史瓦西时空中标量电荷旋近的自洽演化，并作为我们关于首次后绝热（1PA）失相（dephasing）的 Letter 的技术配套。为了显式积分该耦合系统，我们将有效源加速度响应保留到有效质量比$η$的一阶。沿缓慢演化的准圆旋近，该线性化系统保留了完整的1PA轨道相位，而被省略的源项和窗函数的选择都只进入2PA阶。在该1PA理论框架内，我们在一个到达未来类光无穷远且无外边界反射的超曲面紧致化网格上，演化解耦的球谐模式。我们通过截断商环方法构造五阶加速 puncture 及其$C^{1}$有效源，以避免符号表达式膨胀。为保持长期演化效率，我们预先计算角向投影并存入两级 Chebyshev 源表，运行时不再执行角向投影。我们进一步用与离散化相容的频域定常解初始化每个模式，以消除启动瞬态。我们通过固定轨道基准、源缩放测试、力表误差分析和多分辨率收敛扫描来验证该方案的各个组成部分。在$η= 0.01$（$T=15000M$）下跨越$98.55$个强场轨道时，我们估计自洽轨道相位中的多极截断误差为$3.23 \\times 10^{-6}\\ \\mathrm{rad}$。沿同一旋近，被省略的加速度项产生$-1.78\\times10^{-6}\\ \\mathrm{rad}$的相位误差。",
+  "keywords_en": [
+    "self-force",
+    "scalar-charge inspirals",
+    "Schwarzschild spacetime",
+    "effective-source method",
+    "post-adiabatic approximation",
+    "numerical relativity",
+    "hyperboloidal compactification"
+  ],
+  "keywords_zh": [
+    "自力",
+    "标量电荷旋近",
+    "史瓦西时空",
+    "有效源方法",
+    "后绝热近似",
+    "数值相对论",
+    "超曲面紧致化"
+  ],
+  "translation_warning": "",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-29T09:05:52.309000Z"
+}

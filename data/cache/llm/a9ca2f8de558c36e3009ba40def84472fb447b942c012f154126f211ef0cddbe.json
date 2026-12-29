@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "relevant": true,
+  "primary_topic": "black_hole_thermodynamics",
+  "secondary_topics": [],
+  "scores": {
+    "theory_depth": 24,
+    "methodological_rigor": 16,
+    "novelty": 11,
+    "clarity": 8,
+    "metadata_quality": 9,
+    "community_signal": 0,
+    "other": 5
+  },
+  "total_score": 73,
+  "reject_reason_zh": "",
+  "selection_reason_zh": "论文在同一超导电路平台上统一描述动态卡西米尔效应与模拟霍金辐射，给出了亚光速、光速与超光速三种运动学区域的精确 Bogoliubov 变换，并求得近视界极限下的普适 Carlitz--Willey 形式与表面引力 κ=1/(2τ_s)，属于模拟黑洞与霍金辐射（black_hole_thermodynamics）主题。理论深度与方法论信号较强，值得点击阅读。",
+  "title_zh": "从动态卡西米尔效应到超导电路中的模拟霍金辐射",
+  "abstract_zh": "我们证明，一个以磁通可调 SQUID 端接的超导共面波导（CPW）——即动态卡西米尔实验所用的同一平台——在以单调的 Fermi--Dirac 速度斜坡 $\\dot L(t) = v_f/(1+e^{-t/τ_s})$ 驱动时，能够实现模拟霍金辐射，其中 $τ_s$ 是速度开启过程的特征时间尺度，$v_f$ 是最终速度。我们推导出全部三个运动学区域——亚光速（$α\\equiv v_f/v<1$）、光速（$α=1$）与超光速（$α>1$），其中 $v$ 是 CPW 的相速度——的精确 Bogoliubov 变换。在亚光速区域不存在视界；输出是一个双模压缩态，其谱在红外端有限，并在高频端呈指数抑制，类似于动态卡西米尔发射，但由单一斜坡而非周期调制驱动。当 $α>1$ 时，局部视界形成并带有平方根奇异性；同一 Bogoliubov 系数在 $ω=ω'$ 处出现一个共振极点，其系数与 $α$ 无关，而远离共振处谱表现出非热的幂律尾。当 $α\\to1^\\mp$ 时，亚光速与超光速两支均平滑收敛到同一光速不动点。在光速近视界极限下，核约化为普适的 Carlitz--Willey 形式 $|β_{ωω'}^{(0)}|^2 = \\frac{1}{2πκ\\,ω'}\\frac{1}{e^{2πω/κ}-1}$，其表面引力为 $κ=1/(2τ_s)$，从而确认动态卡西米尔发射与模拟霍金辐射是同一运动边界理论的轨迹极限。对于光速区域中实验可及参数（$L_{\\min}=1.2\\,\\mathrm{mm}$，$τ_s=20\\,\\mathrm{ps}$），霍金",
+  "keywords_en": [
+    "analogue gravity",
+    "Hawking radiation",
+    "dynamical Casimir effect",
+    "superconducting circuits",
+    "Bogoliubov transformation",
+    "SQUID",
+    "coplanar waveguide"
+  ],
+  "keywords_zh": [
+    "模拟引力",
+    "霍金辐射",
+    "动态卡西米尔效应",
+    "超导电路",
+    "Bogoliubov 变换",
+    "SQUID",
+    "共面波导"
+  ],
+  "translation_warning": "摘要原文在末尾句中截断（“……the Hawking”），中文翻译按原文截断处结束，未作补全。",
+  "model": "deepseek:deepseek-v4-flash",
+  "prompt_version": "curation-2026-11-13.1",
+  "schema_version_used": "curation-schema-1.0",
+  "created_at": "2026-12-29T09:04:08.442499Z"
+}

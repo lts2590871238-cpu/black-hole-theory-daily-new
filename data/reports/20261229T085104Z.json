@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "started_at": "2026-12-29T08:51:04.826347Z",
+  "completed_at": "2026-12-29T09:06:39.032475Z",
+  "status": "degraded",
+  "fetched_arxiv": 1091,
+  "fetched_inspire": 1054,
+  "normalized": 2145,
+  "deduplicated": 1672,
+  "candidates": 125,
+  "selected": 38,
+  "new_selected": 23,
+  "pending_candidates": 43,
+  "review_queue": 3,
+  "rejected": 1549,
+  "llm_calls": 31,
+  "cached_decisions": 10,
+  "errors": [
+    "arxiv:2612.43202: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: EOF while parsing an object at line 2 column 0 [type=json_invalid, input_value='{\\n', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid",
+    "arxiv:2612.44578: 评分或翻译失败：1 validation error for LLMDecisionPayload\n  Invalid JSON: invalid escape at line 1 column 1729 [type=json_invalid, input_value='{\"relevant\":true,\"primar...ranslation_warning\":\"\"}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.13/v/json_invalid"
+  ]
+}
