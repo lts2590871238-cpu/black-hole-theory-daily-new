@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "paper": {
     "schema_version": "1.0",
     "canonical_key": "arxiv:2612.44578",
@@ -31,7 +32,7 @@
       {
         "source": "arxiv",
         "record_id": "2612.44578",
-        "fetched_at": "2026-12-29T08:51:04.826347Z",
+        "fetched_at": "2026-12-29T13:01:58.280427Z",
         "url": "https://arxiv.org/abs/2612.44578v1"
       }
     ],
@@ -55,8 +56,50 @@
     "reasons": [],
     "deterministic_score": 85
   },
-  "queue_reason": "评分或翻译失败；后续自动重试",
-  "attempts": 1,
-  "retry_after": "2026-12-29T11:03:17.241268+00:00",
-  "schema_version": "1.0"
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "pta",
+    "secondary_topics": [
+      "general_relativity_foundations"
+    ],
+    "scores": {
+      "theory_depth": 24,
+      "methodological_rigor": 17,
+      "novelty": 12,
+      "clarity": 8,
+      "metadata_quality": 9,
+      "community_signal": 0,
+      "other": 6
+    },
+    "total_score": 76,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文以脉冲星计时阵列响应投影为核心，研究紧致空间拓扑在随机引力波背景中产生的离散谱与选择定则，属于PTA主题，并包含可供进一步阅读的明确理论框架和基准估计。",
+    "title_zh": "利用随机引力波背景探测宇宙拓扑：离散谱、立方选择规则与脉冲星计时阵列投影",
+    "abstract_zh": "紧致空间拓扑会限制Friedmann-Lemaître-Robertson-Walker宇宙中的张量本征模，并可能在随机引力波背景（SGWB）中留下印记。我们针对立方3-环面$T^3$建立了一套紧致空间张量模处理方法，并以3-球面$S^3$作为最大对称性的比较对象。为了恢复极化求和的无量纲原初张量功率的平坦连续极限，每个紧致态需要携带$2π^2/K^3$；对于$S^3$，横向无迹张量拉普拉斯本征值$q_n^2=(n^2-3)/R^2$不同于决定线频率和传递函数的动力学波数$K_n^2=(n^2-1)/R^2$。一个标准的高频传递包络在辐射进入模式的$Ω_{\\rm GW}(f)$中给出了近似恒定的平坦参考。对于等边$T^3$，具有群不变平均权重的完整$O_h$轨道为固定取向、轨道平均的强度模板给出了精确选择规则：$\\bar a_{\\ell m}$以及因此$C_\\ell^{\\rm tpl}$在$\\ell=1,2,3,5,7,9,\\ldots$时为零。中心化系综协方差和依赖于实现的角功率$\\widehat C_\\ell$在这些多极子处不必为零。允许的模板振幅取决于壳层和频率窗口，而不仅仅是对称性。我们在Earth-term近似下将立方模板投影到脉冲星计时阵列响应空间。对于$L=28\\,{\\rm Gpc}$和16.03年数据集的五个最低傅里叶频点，有限频点估计给出$ε_4\\leq1.29\\times10^{-8}$，而针对67脉冲星NANOGrav配置的条件固定有效噪声预测，在中心频率Earth-term模型中给出模式优化包络$ρ_4<4.40\\times10^{-16}$。精确的立方平均模板规则由此定义了一个低维拓扑通道，而该基准表明其基准原初振幅远低于当前灵敏度。",
+    "keywords_en": [
+      "pulsar timing array",
+      "stochastic gravitational-wave background",
+      "cosmic topology",
+      "discrete tensor spectrum",
+      "cubic selection rules",
+      "3-torus",
+      "Angular power spectrum"
+    ],
+    "keywords_zh": [
+      "脉冲星计时阵列",
+      "随机引力波背景",
+      "宇宙拓扑",
+      "离散张量谱",
+      "立方选择规则",
+      "3-环面",
+      "角功率谱"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-29T13:03:55.361920Z"
+  },
+  "published_at": "2026-12-29T13:03:55.362452Z"
 }
