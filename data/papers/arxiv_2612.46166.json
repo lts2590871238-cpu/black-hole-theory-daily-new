@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.46166",
+    "arxiv_id": "2612.46166",
+    "arxiv_version": 1,
+    "inspire_id": null,
+    "doi": null,
+    "title_en": "Phase-space analysis and observational constraints for a power-law model of $f(R)$ gravity",
+    "abstract_en": "In recent years, interest has grown in modified gravity theories as a way to better understand the late-time acceleration of the universe. This work studies the power-law model $f(R) = R - αR_C (R/R_C)^n$, with $0 < n < 1$.A dynamical system analysis finds two further fixed points that are linearly stable for parts of this range. Both lie at $R < 0$, where the model is not defined. Among the isolated fixed points, the de Sitter point is therefore the only physical attractor, and a saddle matter era precedes it.We then constrain the background expansion with cosmic chronometers, DESI DR2 baryon acoustic oscillations, and Pantheon+ supernovae. We sample the posterior with an ensemble sampler and cross-check the result with nested sampling.With a flat prior, we find $n < 0.20$ at $95\\%$ confidence, and the posterior peaks at $n \\simeq 0.11$. This limit does not depend on the bounds of the flat prior. With a logarithmic prior it tightens to $n < 0.17$.For every prior we considered, the Bayesian evidence ratio relative to $Λ$CDM is inconclusive. The data therefore do not significantly prefer this model.",
+    "authors": [
+      "Sayantan Dey"
+    ],
+    "categories": [
+      "gr-qc"
+    ],
+    "submitted_at": "2026-12-29T08:08:45Z",
+    "updated_at": "2026-12-29T08:08:45Z",
+    "document_types": [],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.46166v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.46166v1",
+    "inspire_url": null,
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.46166",
+        "fetched_at": "2026-12-30T03:34:16.798264Z",
+        "url": "https://arxiv.org/abs/2612.46166v1"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "modified_gravity"
+    ],
+    "high_weight_hits": [
+      "modified gravity"
+    ],
+    "medium_weight_hits": [
+      "f(r)"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 35
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "modified_gravity",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 24,
+      "methodological_rigor": 17,
+      "novelty": 10,
+      "clarity": 9,
+      "metadata_quality": 7,
+      "community_signal": 0,
+      "other": 7
+    },
+    "total_score": 74,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文研究 $f(R)=R-\\alpha R_C(R/R_C)^n$ 幂律修改引力模型的相空间稳定性与背景膨胀观测约束，结合宇宙计时器、DESI DR2 BAO 与 Pantheon+ 数据并进行贝叶斯模型比较；其理论分析与观测检验均较完整，属于修改引力主题，值得进一步阅读。",
+    "title_zh": "$f(R)$ 引力幂律模型的相空间分析与观测约束",
+    "abstract_zh": "近年来，人们越来越关注修改引力理论，以更好地理解宇宙晚期的加速膨胀。本文研究幂律模型 $f(R) = R - \\alpha R_C (R/R_C)^n$，其中 $0 < n < 1$。动力学系统分析发现两个额外的固定点，它们在该参数范围的部分区间内线性稳定。这两个固定点都位于 $R < 0$，而模型在该区域未定义。因此，在各孤立固定点中，de Sitter 点是唯一物理吸引子，并且其之前存在一个鞍点物质主导时期。随后，我们利用宇宙计时器、DESI DR2 重子声学振荡和 Pantheon+ 超新星数据限制背景膨胀。我们使用集合采样器对后验进行采样，并用嵌套采样交叉检验结果。采用平坦先验时，我们得到在 $95\\%$ 置信度下 $n < 0.20$，后验峰值位于 $n \\simeq 0.11$。这一限制不依赖于平坦先验的边界。采用对数先验时，限制收紧为 $n < 0.17$。对于我们考虑的所有先验，相对于 $Λ$CDM 的贝叶斯证据比均不明确。因此，数据并未显著偏好该模型。",
+    "keywords_en": [
+      "f(R) gravity",
+      "power-law f(R) models",
+      "dynamical systems analysis",
+      "cosmological constraints",
+      "cosmic chronometers",
+      "baryon acoustic oscillations",
+      "Pantheon+ supernovae",
+      "Bayesian evidence"
+    ],
+    "keywords_zh": [
+      "f(R) 引力",
+      "幂律 f(R) 模型",
+      "动力学系统分析",
+      "宇宙学约束",
+      "宇宙计时器",
+      "重子声学振荡",
+      "Pantheon+ 超新星",
+      "贝叶斯证据"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-30T03:36:26.106627Z"
+  },
+  "published_at": "2026-12-30T03:36:26.107103Z"
+}
