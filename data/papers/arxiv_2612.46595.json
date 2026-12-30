@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.46595",
+    "arxiv_id": "2612.46595",
+    "arxiv_version": 1,
+    "inspire_id": null,
+    "doi": null,
+    "title_en": "Optimal Statistic for Searching for Alternative Polarizations in Pulsar Timing Arrays: Distribution and Significance",
+    "abstract_en": "Pulsar timing arrays are capable of detecting nanohertz stochastic gravitational-wave backgrounds (SGWBs) and offer a direct test of gravitational-wave polarizations beyond general relativity. The spatial correlation patterns corresponding to these polarizations serve as the primary signature for identifying them within PTA data. However, even disregarding the influence of noise, the measured correlation will deviate from theoretical curves due to the cosmic variance arising from the stochastic nature of the SGWB. In this work, we investigate the significance of the frequentist approach to searching for alternative polarizations and the impact of cosmic variance upon it. We first derived the single-component optimal statistics in the whitened frequency domain, encompassing both the standard estimator and the minimum-variance estimator that accounts for signal-induced cosmic variance. Since the OS estimators are quadratic forms in a zero-mean Gaussian vector, they follow exact generalized chi-square distributions under the null hypothesis, which determines the frequentist statistical significance for searching for alternative polarizations. Its long tail implies that the significance associated with a high signal-to-noise ratio is overestimated when compared to a Gaussian distribution. The same signal-to-noise ratio value for different polarizations corresponds to different levels of significance. On the other hand, in the presence of a signal, the cosmic variance of the SGWB itself causes the chi-squared distribution of the statistic to be broader than expected. To enable quantitative assessment of the significance of various polarizations within an SGWB signal, we formulate exact $p$-values, false alarm rates, and detection rates calibrated to each polarization.",
+    "authors": [
+      "Yu Hu",
+      "Ji-Ming Yu",
+      "Cheng-Gang Shao"
+    ],
+    "categories": [
+      "gr-qc",
+      "astro-ph.IM"
+    ],
+    "submitted_at": "2026-12-29T13:34:03Z",
+    "updated_at": "2026-12-29T13:34:03Z",
+    "document_types": [],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.46595v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.46595v1",
+    "inspire_url": null,
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.46595",
+        "fetched_at": "2026-12-30T08:41:18.228770Z",
+        "url": "https://arxiv.org/abs/2612.46595v1"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "pta"
+    ],
+    "high_weight_hits": [
+      "pulsar timing array",
+      "pulsar timing arrays",
+      "stochastic gravitational wave background",
+      "stochastic gravitational-wave background"
+    ],
+    "medium_weight_hits": [
+      "alternative polarization",
+      "gravitational wave polarization",
+      "nanohertz",
+      "pulsar timing",
+      "spatial correlation"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 100
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "pta",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 22,
+      "methodological_rigor": 17,
+      "novelty": 11,
+      "clarity": 8,
+      "metadata_quality": 7,
+      "community_signal": 0,
+      "other": 6
+    },
+    "total_score": 71,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "论文研究脉冲星计时阵列中搜寻超越广义相对论的替代偏振时，frequentist最优统计量的分布、宇宙方差影响及显著性标定，属于PTA主题且方法学较清晰；新文零引用不作负面评价。",
+    "title_zh": "脉冲星计时阵列中搜寻替代偏振的最优统计量：分布与显著性",
+    "abstract_zh": "脉冲星计时阵列能够探测纳赫兹随机引力波背景（SGWBs），并提供对超越广义相对论的引力波偏振的直接检验。与这些偏振对应的空间相关模式是在PTA数据中识别它们的主要特征。然而，即使忽略噪声的影响，由于SGWBs的随机性质所引起的宇宙方差，测量得到的相关也会偏离理论曲线。在本工作中，我们研究了搜寻替代偏振的频率派方法的显著性以及宇宙方差对其的影响。我们首先推导了白化频率域中的单分量最优统计量，包括标准估计量以及考虑信号诱导宇宙方差的最小方差估计量。由于这些OS估计量是零均值高斯向量的二次型，它们在零假设下服从精确的广义卡方分布，这决定了对替代偏振搜寻的频率派统计显著性。其长尾意味着，与高斯分布相比，高信噪比所对应的显著性被高估了。不同偏振的相同信噪比数值对应于不同的显著性水平。另一方面，在存在信号时，SGWBs自身的宇宙方差会使统计量的卡方分布比预期更宽。为了能够定量评估SGWBs信号内各种偏振的显著性，我们构建了针对每种偏振校准的精确$p$值、虚警率和探测率。",
+    "keywords_en": [
+      "pulsar timing array",
+      "stochastic gravitational-wave background",
+      "gravitational-wave polarization",
+      "alternative polarization",
+      "optimal statistic",
+      "cosmic variance",
+      "statistical significance"
+    ],
+    "keywords_zh": [
+      "脉冲星计时阵列",
+      "随机引力波背景",
+      "引力波偏振",
+      "替代偏振",
+      "最优统计量",
+      "宇宙方差",
+      "统计显著性"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-30T08:43:24.753008Z"
+  },
+  "published_at": "2026-12-30T08:43:24.753441Z"
+}

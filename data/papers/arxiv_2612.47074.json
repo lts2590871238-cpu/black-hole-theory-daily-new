@@ -1,0 +1,98 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.47074",
+    "arxiv_id": "2612.47074",
+    "arxiv_version": 1,
+    "inspire_id": null,
+    "doi": null,
+    "title_en": "Finite-distance overlap reduction functions for astrometry and pulsar timing in an isotropic gravitational-wave background",
+    "abstract_en": "We derive the first unified real-space closed forms for astrometric and timing--astrometric overlap reduction functions at arbitrary angles and finite distances, retaining all star and pulsar terms. For an isotropic, parity-even background of luminal waves, the 24 timing, astrometric, and mixed kernels reduce by symmetry to 21 expressions with five elementary and five exponential-integral terms. Let $a_i=2πf L_i/c$. As sources recede at fixed $r=a_v/a_u>0$ and angle $0<γ<π$, the mixed scalar interference kernel grows logarithmically for a longitudinal redshift but tends to $\\sinγ/(12\\sqrt2)$ for a longitudinal deflection. At equal distances, emission coherence and overlap of enhanced longitudinal responses span angles of order $a_u^{-1}$ and $a_u^{-1/2}$, respectively. At fixed transverse phase $2\\sqrt{a_u a_v}\\sin(γ/2)>0$, reversing a finite radial phase difference $a_v-a_u$ preserves separation in wavelengths but conjugates the limiting tensor and breathing kernels for timing and for mixed correlations divided by $\\sinγ$. At fixed $r$ the longitudinal mixed peak grows as $\\sqrt{a_u}$ while its normalized height vanishes. After linearizing at nonzero separation, let $a_u\\to\\infty$ with $a_u(1-\\cosγ)\\toτ_0<\\infty$. The normalized longitudinal astrometric correlation approaches unity, yet only this sector retains a positive great-circle deflection difference kernel for $(r,τ_0)\\ne(1,0)$. For equal distances and $0<γ=o(a_u^{-1})$, the fixed-angle approximation underestimates the nonzero breathing contribution to the separation-change spectrum by a fraction approaching $3/8$. Piecewise evaluation meets an absolute tolerance of $10^{-10}$ in all 182 tests. After setup the median single-thread speedup over sky quadrature is 6.49.",
+    "authors": [
+      "Kun Zhou",
+      "Jin Li"
+    ],
+    "categories": [
+      "gr-qc"
+    ],
+    "submitted_at": "2026-12-29T18:05:25Z",
+    "updated_at": "2026-12-29T18:05:25Z",
+    "document_types": [],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": null,
+    "citation_count_without_self_citations": null,
+    "abs_url": "https://arxiv.org/abs/2612.47074v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.47074v1",
+    "inspire_url": null,
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.47074",
+        "fetched_at": "2026-12-30T08:41:18.228770Z",
+        "url": "https://arxiv.org/abs/2612.47074v1"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "pta"
+    ],
+    "high_weight_hits": [
+      "overlap reduction function"
+    ],
+    "medium_weight_hits": [
+      "pulsar timing"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 35
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "pta",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 22,
+      "methodological_rigor": 17,
+      "novelty": 13,
+      "clarity": 8,
+      "metadata_quality": 4,
+      "community_signal": 0,
+      "other": 7
+    },
+    "total_score": 71,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文给出了任意角度和有限距离下天体测量与脉冲星计时重叠约化函数的统一实空间闭式表达，并系统分析各极限行为及数值表现，主题明确属于脉冲星计时阵列关联与重叠约化函数研究；方法推导厚实、结果和精度验证清楚，值得点击阅读。",
+    "title_zh": "用于各向同性引力波背景中天体测量与脉冲星计时的有限距离重叠约化函数",
+    "abstract_zh": "我们首次推导出任意角度和有限距离下天体测量与计时–天体测量重叠约化函数的统一实空间闭式表达，并保留全部恒星项和脉冲星项。对于由光速传播波构成的各向同性、宇称偶背景，24个计时、天体测量及混合核通过对称性约化为21个表达式，其中包含五个初等项和五个指数积分项。令 $a_i=2πf L_i/c$。当源在固定 $r=a_v/a_u>0$ 和角度 $0<γ<π$ 下远离时，混合标量干涉核对纵向红移呈对数增长，但对纵向偏折趋于 $\\sinγ/(12\\sqrt2)$。在等距情形下，发射相干性与增强纵向响应的重叠分别跨越量级为 $a_u^{-1}$ 和 $a_u^{-1/2}$ 的角度。在固定横向相位 $2\\sqrt{a_u a_v}\\sin(γ/2)>0$ 时，反转有限径向相位差 $a_v-a_u$ 保持以波长为单位的分离不变，但会使计时以及除以 $\\sinγ$ 的混合相关性的极限张量核与呼吸核发生共轭。在固定 $r$ 时，纵向混合峰按 $\\sqrt{a_u}$ 增长，而其归一化高度趋于零。在非零分离处线性化后，令 $a_u\\to\\infty$ 且 $a_u(1-\\cosγ)\\toτ_0<\\infty$。归一化的纵向天体测量相关性趋近于1，但只有该扇区在 $(r,τ_0)\\ne(1,0)$ 时保留正的沿大圆偏折差核。对于等距且 $0<γ=o(a_u^{-1})$，固定角度近似会将呼吸效应对分离变化谱的非零贡献低估一个趋近于 $3/8$ 的比例。分段求值在全部182项测试中达到 $10^{-10}$ 的绝对容差。在设置完成后，相对于天球求积的单线程加速比中位数为6.49。",
+    "keywords_en": [
+      "pulsar timing arrays",
+      "overlap reduction function",
+      "astrometry",
+      "gravitational-wave background",
+      "finite-distance correlations",
+      "interferometry"
+    ],
+    "keywords_zh": [
+      "脉冲星计时阵列",
+      "重叠约化函数",
+      "天体测量",
+      "引力波背景",
+      "有限距离相关性",
+      "干涉测量"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2026-12-30T08:43:17.411349Z"
+  },
+  "published_at": "2026-12-30T08:43:17.411800Z"
+}
