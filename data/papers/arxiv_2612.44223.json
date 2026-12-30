@@ -5,7 +5,7 @@
     "canonical_key": "arxiv:2612.44223",
     "arxiv_id": "2612.44223",
     "arxiv_version": 1,
-    "inspire_id": null,
+    "inspire_id": "3248766",
     "doi": null,
     "title_en": "Long-Term Self-Consistent Self-Force Evolution of Scalar-Charge Inspirals in Schwarzschild Spacetime: A \\texorpdfstring{$(1+1)$}{(1+1)}-Dimensional Time-Domain Effective-Source Framework",
     "abstract_en": "We present the numerical methodology and validation of a $(1+1)$-dimensional time-domain effective-source framework for self-consistent scalar-charge inspirals in Schwarzschild spacetime, serving as the technical companion to our Letter on first post-adiabatic (1PA) dephasing. To integrate the coupled system explicitly, we retain the effective-source acceleration response through first order in the effective mass ratio $η$. Along slowly evolving quasicircular inspirals, this linearized system preserves the complete 1PA orbital phase, with both the omitted source terms and the choice of window function entering only at 2PA order. Within this 1PA theoretical framework, we evolve decoupled spherical-harmonic modes on a hyperboloidal compactified grid reaching future null infinity without outer boundary reflections. We construct a fifth-order accelerated puncture and its $C^{1}$ effective source via a truncated quotient-ring method, avoiding symbolic expression swell. To keep long-term evolutions efficient, we precompute the angular projections into two-tier Chebyshev source tables without runtime angular projections. We further initialize every mode from a co-discretized frequency-domain stationary solution to eliminate startup transients. We validate each ingredient of the scheme through fixed-orbit benchmarks, source-scaling tests, force-table error analysis, and multi-resolution convergence scans. Across $98.55$ strong-field orbits at $η= 0.01$ ($T=15000M$), we estimate a multipole-truncation error of $3.23 \\times 10^{-6}\\ \\mathrm{rad}$ in the self-consistent orbital phase. Along the same inspiral, the omitted acceleration terms produce a phase error of $-1.78\\times10^{-6}\\ \\mathrm{rad}$.",
@@ -19,23 +19,31 @@
       "astro-ph.HE",
       "hep-th"
     ],
-    "submitted_at": "2026-12-28T04:23:24Z",
-    "updated_at": "2026-12-28T04:23:24Z",
-    "document_types": [],
+    "submitted_at": "2026-12-28T00:00:00Z",
+    "updated_at": "2026-12-30T09:27:26.004913Z",
+    "document_types": [
+      "article"
+    ],
     "journal_ref": null,
     "publication_info": [],
-    "citation_count": null,
-    "citation_count_without_self_citations": null,
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
     "abs_url": "https://arxiv.org/abs/2612.44223v1",
     "pdf_url": "https://arxiv.org/pdf/2612.44223v1",
-    "inspire_url": null,
+    "inspire_url": "https://inspirehep.net/literature/3248766",
     "is_update": false,
     "source_provenance": [
       {
         "source": "arxiv",
         "record_id": "2612.44223",
-        "fetched_at": "2026-12-29T08:51:04.826347Z",
+        "fetched_at": "2026-12-30T12:14:46.267363Z",
         "url": "https://arxiv.org/abs/2612.44223v1"
+      },
+      {
+        "source": "inspire",
+        "record_id": "3248766",
+        "fetched_at": "2026-12-30T12:14:46.267363Z",
+        "url": "https://inspirehep.net/literature/3248766"
       }
     ],
     "is_demo": false
