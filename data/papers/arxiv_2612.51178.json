@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "paper": {
+    "schema_version": "1.0",
+    "canonical_key": "arxiv:2612.51178",
+    "arxiv_id": "2612.51178",
+    "arxiv_version": 1,
+    "inspire_id": "3249984",
+    "doi": null,
+    "title_en": "Electromagnetic Fields on Kerr Black Holes I: Gauge Field Reconstruction",
+    "abstract_en": "This paper presents analytical methods for solving Maxwell's equations around a Kerr black hole. As shown by Teukolsky and Fackerell & Ipser, these equations decouple when written in terms of the electromagnetic Newman--Penrose scalars (or \"Maxwell scalars\"). However, solving the decoupled equations independently need not yield a full solution of Maxwell's equations. Gauge field reconstruction addresses this problem by recovering the gauge field $A_μ$ from a single Maxwell scalar. This is the spin-1 analogue of the more familiar metric reconstruction studied in Berens et al. (2024). Here we adapt those results to electromagnetism, where the Fackerell--Ipser equation adds to the two usual radiation-gauge channels a third channel with no analogue in gravity. We further extend these results to a generic current density $J^μ$, for which no single channel suffices to reconstruct the full gauge field $A_μ$. We overcome this obstruction by decomposing the current into three separately conserved pieces, each compatible with one reconstruction channel. Superposing the three reconstructed fields yields a gauge field $A_μ$ sourced by the original current $J^μ$. This provides, for the first time, an explicit method for solving Maxwell's equations with generic sources in Kerr.",
+    "authors": [
+      "Roman Berens",
+      "Mirko R. Landivar Gareca",
+      "Alexandru Lupsasca"
+    ],
+    "categories": [
+      "gr-qc",
+      "hep-th"
+    ],
+    "submitted_at": "2026-12-31T00:00:00Z",
+    "updated_at": "2027-01-01T07:55:43.688330Z",
+    "document_types": [
+      "article"
+    ],
+    "journal_ref": null,
+    "publication_info": [],
+    "citation_count": 0,
+    "citation_count_without_self_citations": 0,
+    "abs_url": "https://arxiv.org/abs/2612.51178v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.51178v1",
+    "inspire_url": "https://inspirehep.net/literature/3249984",
+    "is_update": false,
+    "source_provenance": [
+      {
+        "source": "arxiv",
+        "record_id": "2612.51178",
+        "fetched_at": "2027-01-01T08:55:34.280015Z",
+        "url": "https://arxiv.org/abs/2612.51178v1"
+      },
+      {
+        "source": "inspire",
+        "record_id": "3249984",
+        "fetched_at": "2027-01-01T08:55:34.280015Z",
+        "url": "https://inspirehep.net/literature/3249984"
+      }
+    ],
+    "is_demo": false
+  },
+  "filter_result": {
+    "schema_version": "1.0",
+    "passed": true,
+    "candidate_topics": [
+      "general_relativity_foundations"
+    ],
+    "high_weight_hits": [],
+    "medium_weight_hits": [
+      "newman penrose",
+      "newman-penrose"
+    ],
+    "negative_hits": [],
+    "reasons": [],
+    "deterministic_score": 20
+  },
+  "decision": {
+    "schema_version": "1.0",
+    "relevant": true,
+    "primary_topic": "general_relativity_foundations",
+    "secondary_topics": [],
+    "scores": {
+      "theory_depth": 17,
+      "methodological_rigor": 14,
+      "novelty": 11,
+      "clarity": 9,
+      "metadata_quality": 8,
+      "community_signal": 0,
+      "other": 6
+    },
+    "total_score": 65,
+    "reject_reason_zh": "",
+    "selection_reason_zh": "该文在 Kerr 时空与 Newman–Penrose 形式框架下发展 Maxwell 方程的规范场重构方法，并处理一般电流源的三通道分解，具有明确的理论深度和方法学构造价值；主题归属于广义相对论基础，值得点击阅读。",
+    "title_zh": "Kerr 黑洞上的电磁场 I：规范场重构",
+    "abstract_zh": "本文给出了求解 Kerr 黑洞周围 Maxwell 方程的解析方法。正如 Teukolsky 以及 Fackerell & Ipser 所表明的，当用电磁 Newman--Penrose 标量（或“Maxwell 标量”）写出这些方程时，它们是退耦的。然而，独立求解这些退耦方程未必能得到 Maxwell 方程的完整解。规范场重构通过从单个 Maxwell 标量恢复规范场 $A_μ$ 来处理这一问题。这是 Berens 等人（2024）所研究的更熟悉的度规重构的自旋-1 类似物。这里我们将那些结果适配到电磁学情形；在该情形中，Fackerell--Ipser 方程在两个通常的辐射规范通道之外增加了第三个通道，而该通道在引力中没有类似物。我们进一步将这些结果推广到一般电流密度 $J^μ$；对于这种情形，没有单个通道足以重构完整的规范场 $A_μ$。我们通过将电流分解为三个分别守恒的部分来克服这一障碍，每一部分均与一个重构通道相容。将三个重构场叠加，得到由原始电流 $J^μ$ 作为源的规范场 $A_μ$。这首次提供了在 Kerr 时空中求解具有一般源的 Maxwell 方程的显式方法。",
+    "keywords_en": [
+      "Kerr black hole",
+      "Maxwell equations",
+      "Newman-Penrose scalars",
+      "gauge field reconstruction",
+      "Fackerell-Ipser equation",
+      "current decomposition"
+    ],
+    "keywords_zh": [
+      "Kerr 黑洞",
+      "Maxwell 方程",
+      "Newman-Penrose 标量",
+      "规范场重构",
+      "Fackerell-Ipser 方程",
+      "电流分解"
+    ],
+    "translation_warning": "",
+    "model": "deepseek:deepseek-v4-flash",
+    "prompt_version": "curation-2026-11-13.1",
+    "schema_version_used": "curation-schema-1.0",
+    "created_at": "2027-01-01T08:57:39.307712Z"
+  },
+  "published_at": "2027-01-01T08:57:39.308174Z"
+}
